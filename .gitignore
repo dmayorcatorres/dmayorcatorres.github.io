@@ -1,0 +1,8 @@
+_fuente/_site/
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+# Nunca subir documentos privados (CvLAC completo, documentos de identidad, datos personales)
+private/
+_fuente/private/

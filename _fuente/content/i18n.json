@@ -1,0 +1,382 @@
+{
+ "es": {
+  "lang_name": "Español",
+  "other_lang_label": "English",
+  "locale": "es_CO",
+  "skip": "Saltar al contenido",
+  "menu": "Menú",
+  "close": "Cerrar",
+  "nav_label": "Navegación principal",
+  "lang_switch_label": "Read this page in English",
+  "nav": {
+   "home": "Inicio",
+   "about": "Sobre mí",
+   "research": "Investigación",
+   "leadership": "Liderazgo TIC",
+   "projects": "Proyectos",
+   "publications": "Publicaciones",
+   "teaching": "Docencia",
+   "journey": "Trayectoria",
+   "collaborate": "Colaboración",
+   "cv": "Hoja de vida"
+  },
+  "pages": {
+   "home": {
+    "title": "Dagoberto Mayorca — Investigación científica, inteligencia artificial y liderazgo en TIC",
+    "description": "Sitio de Dagoberto Mayorca Torres: doctor en TIC (Universidad de Granada), investigador en inteligencia artificial aplicada a la salud y Jefe de Infraestructura Tecnológica y Sistemas de Información de la Universidad Mariana."
+   },
+   "about": {
+    "title": "Sobre mí",
+    "description": "La trayectoria de Dagoberto Mayorca: de la ingeniería física y la visión por computador a la inteligencia artificial y el liderazgo tecnológico universitario."
+   },
+   "research": {
+    "title": "Investigación e innovación científica",
+    "description": "Líneas de investigación de Dagoberto Mayorca: imagen electrocardiográfica, señales biomédicas, visión por computador, IA aplicada e innovación tecnológica."
+   },
+   "leadership": {
+    "title": "Liderazgo tecnológico y transformación digital",
+    "description": "Visión de Dagoberto Mayorca sobre gobierno de TI, infraestructura, sistemas de información, IA institucional y ciberseguridad en la educación superior."
+   },
+   "projects": {
+    "title": "Proyectos",
+    "description": "Proyectos científicos, tecnológicos y académicos de Dagoberto Mayorca: problema, método, contribución y resultados verificables."
+   },
+   "publications": {
+    "title": "Publicaciones y producción académica",
+    "description": "Artículos, ponencias, capítulos, libros, patente y software de Dagoberto Mayorca Torres, con filtros por año, tema y tipo y enlaces DOI."
+   },
+   "teaching": {
+    "title": "Docencia y formación de talento",
+    "description": "Docencia universitaria, dirección de trabajos de grado y de máster, y formación en inteligencia artificial de Dagoberto Mayorca."
+   },
+   "journey": {
+    "title": "Trayectoria",
+    "description": "Línea de tiempo de la formación, la investigación, la docencia y la evolución directiva de Dagoberto Mayorca."
+   },
+   "collaborate": {
+    "title": "Colaboración y contacto",
+    "description": "Cómo colaborar con Dagoberto Mayorca en investigación, proyectos internacionales, cooperación académica e innovación tecnológica."
+   },
+   "cv": {
+    "title": "Hoja de vida",
+    "description": "Hoja de vida académica y profesional de Dagoberto Mayorca Torres, con versiones descargables en español e inglés."
+   },
+   "404": {
+    "title": "Página no encontrada",
+    "description": "La página solicitada no existe o cambió de dirección con la renovación del sitio de Dagoberto Mayorca."
+   }
+  },
+  "ui": {
+   "read_more": "Leer más",
+   "see_all": "Ver todo",
+   "download_cv": "Descargar hoja de vida (PDF)",
+   "download_cv_en": "Download CV in English (PDF)",
+   "contact_me": "Escribir un correo",
+   "profiles": "Perfiles académicos",
+   "verify_profile": "Enlace por verificar",
+   "now": "Actualidad",
+   "present": "actualidad",
+   "filter_all": "Todo",
+   "filter_year": "Año",
+   "filter_topic": "Tema",
+   "filter_type": "Tipo",
+   "search": "Buscar por título, autor o revista",
+   "results": "resultados",
+   "result": "resultado",
+   "no_results": "No hay resultados con estos filtros.",
+   "clear": "Limpiar filtros",
+   "featured": "Destacadas",
+   "all_publications": "Toda la producción",
+   "problem": "Problema",
+   "purpose": "Propósito",
+   "method": "Metodología",
+   "contribution": "Mi contribución",
+   "results_label": "Resultados",
+   "impact": "Impacto",
+   "role": "Rol",
+   "partners": "Colaboración",
+   "ongoing": "En curso",
+   "director": "Director",
+   "codirector": "Codirector",
+   "jury": "Jurado",
+   "master": "Maestría",
+   "undergrad": "Pregrado",
+   "laureada": "Mención laureada",
+   "meritoria": "Mención meritoria",
+   "copy_citation": "Copiar cita",
+   "copied": "Cita copiada",
+   "doi": "DOI",
+   "open": "Abrir",
+   "footer_note": "Sitio personal. Las opiniones expresadas son personales y no representan necesariamente a las instituciones mencionadas.",
+   "last_update": "Última actualización",
+   "back_home": "Volver al inicio",
+   "top": "Volver arriba",
+   "print": "Imprimir",
+   "contact": "Contacto",
+   "email": "Correo",
+   "location": "Ubicación",
+   "official": "Título registrado",
+   "talk_kinds": {
+    "talk": "Ponencias",
+    "invited": "Conferencias invitadas y ponencias magistrales",
+    "poster": "Pósteres",
+    "organization": "Organización de eventos"
+   },
+   "accepted": "aceptada",
+   "original_lang": "Los títulos y nombres de eventos se conservan en su idioma original."
+  },
+  "pub_types": {
+   "journal": "Artículo en revista",
+   "conference": "Artículo en congreso",
+   "chapter": "Capítulo de libro",
+   "proceedings": "Capítulo en memorias",
+   "book": "Libro (compilación)",
+   "outreach": "Divulgación",
+   "workingpaper": "Documento de trabajo",
+   "patent": "Patente",
+   "software": "Software",
+   "prototype": "Prototipo industrial",
+   "technical": "Otra producción técnica"
+  },
+  "topics": {
+   "ecgi": "ECGI y cardiología computacional",
+   "biosignals": "Señales biomédicas",
+   "vision": "Visión por computador",
+   "ai": "IA y aprendizaje automático",
+   "iot": "IoT, edge y sistemas embebidos",
+   "biomech": "Biomecánica y rehabilitación",
+   "agro": "Agro y ambiente",
+   "education": "Educación y divulgación"
+  },
+  "areas": {
+   "health": "IA para la salud",
+   "ai": "IA confiable",
+   "engineering": "Ingeniería aplicada",
+   "education": "Innovación educativa",
+   "industry": "I+D en la industria"
+  },
+  "kinds": {
+   "leadership": "Liderazgo",
+   "education": "Formación",
+   "research": "Investigación",
+   "teaching": "Docencia",
+   "recognition": "Reconocimiento",
+   "innovation": "Innovación",
+   "industry": "Industria"
+  }
+ },
+ "en": {
+  "lang_name": "English",
+  "other_lang_label": "Español",
+  "locale": "en_US",
+  "skip": "Skip to content",
+  "menu": "Menu",
+  "close": "Close",
+  "nav_label": "Main navigation",
+  "lang_switch_label": "Leer esta página en español",
+  "nav": {
+   "home": "Home",
+   "about": "About",
+   "research": "Research",
+   "leadership": "ICT leadership",
+   "projects": "Projects",
+   "publications": "Publications",
+   "teaching": "Teaching",
+   "journey": "Journey",
+   "collaborate": "Collaborate",
+   "cv": "CV"
+  },
+  "pages": {
+   "home": {
+    "title": "Dagoberto Mayorca — Scientific research, artificial intelligence and ICT leadership",
+    "description": "Website of Dagoberto Mayorca Torres: PhD in ICT (University of Granada), researcher in artificial intelligence for health, and Head of Technology Infrastructure and Information Systems at Universidad Mariana."
+   },
+   "about": {
+    "title": "About",
+    "description": "Dagoberto Mayorca’s path: from engineering physics and computer vision to artificial intelligence and university technology leadership."
+   },
+   "research": {
+    "title": "Research and scientific innovation",
+    "description": "Research lines of Dagoberto Mayorca: electrocardiographic imaging, biomedical signals, computer vision, applied AI and technological innovation."
+   },
+   "leadership": {
+    "title": "Technology leadership and digital transformation",
+    "description": "Dagoberto Mayorca’s perspective on IT governance, infrastructure, information systems, institutional AI and cybersecurity in higher education."
+   },
+   "projects": {
+    "title": "Projects",
+    "description": "Scientific, technological and academic projects by Dagoberto Mayorca: problem, method, contribution and verifiable results."
+   },
+   "publications": {
+    "title": "Publications and scholarly output",
+    "description": "Journal articles, conference papers, book chapters, books, a patent and software by Dagoberto Mayorca Torres, filterable by year, topic and type, with DOI links."
+   },
+   "teaching": {
+    "title": "Teaching and talent development",
+    "description": "University teaching, bachelor’s and master’s thesis supervision, and artificial-intelligence training by Dagoberto Mayorca."
+   },
+   "journey": {
+    "title": "Journey",
+    "description": "Timeline of Dagoberto Mayorca’s education, research, teaching and leadership milestones."
+   },
+   "collaborate": {
+    "title": "Collaborate and contact",
+    "description": "How to collaborate with Dagoberto Mayorca on research, international projects, academic cooperation and technological innovation."
+   },
+   "cv": {
+    "title": "Curriculum vitae",
+    "description": "Academic and professional CV of Dagoberto Mayorca Torres, with downloadable versions in English and Spanish."
+   },
+   "404": {
+    "title": "Page not found",
+    "description": "The requested page does not exist or moved when Dagoberto Mayorca’s website was redesigned."
+   }
+  },
+  "ui": {
+   "read_more": "Read more",
+   "see_all": "See all",
+   "download_cv": "Download CV (PDF)",
+   "download_cv_en": "Descargar hoja de vida en español (PDF)",
+   "contact_me": "Send an email",
+   "profiles": "Scholarly profiles",
+   "verify_profile": "Link to be verified",
+   "now": "Now",
+   "present": "present",
+   "filter_all": "All",
+   "filter_year": "Year",
+   "filter_topic": "Topic",
+   "filter_type": "Type",
+   "search": "Search by title, author or venue",
+   "results": "results",
+   "result": "result",
+   "no_results": "No results match these filters.",
+   "clear": "Clear filters",
+   "featured": "Selected",
+   "all_publications": "Full record",
+   "problem": "Problem",
+   "purpose": "Purpose",
+   "method": "Method",
+   "contribution": "My contribution",
+   "results_label": "Results",
+   "impact": "Impact",
+   "role": "Role",
+   "partners": "Partners",
+   "ongoing": "Ongoing",
+   "director": "Supervisor",
+   "codirector": "Co-supervisor",
+   "jury": "Examiner",
+   "master": "Master’s",
+   "undergrad": "Bachelor’s",
+   "laureada": "Summa distinction",
+   "meritoria": "Magna distinction",
+   "copy_citation": "Copy citation",
+   "copied": "Citation copied",
+   "doi": "DOI",
+   "open": "Open",
+   "footer_note": "Personal website. Views expressed here are my own and do not necessarily represent the institutions mentioned.",
+   "last_update": "Last updated",
+   "back_home": "Back to home",
+   "top": "Back to top",
+   "print": "Print",
+   "contact": "Contact",
+   "email": "Email",
+   "location": "Location",
+   "official": "Registered title",
+   "talk_kinds": {
+    "talk": "Conference talks",
+    "invited": "Invited and keynote talks",
+    "poster": "Posters",
+    "organization": "Event organization"
+   },
+   "accepted": "accepted",
+   "original_lang": "Titles and event names are kept in their original language."
+  },
+  "pub_types": {
+   "journal": "Journal article",
+   "conference": "Conference paper",
+   "chapter": "Book chapter",
+   "proceedings": "Proceedings chapter",
+   "book": "Book (edited collection)",
+   "outreach": "Outreach",
+   "workingpaper": "Working paper",
+   "patent": "Patent",
+   "software": "Software",
+   "prototype": "Industrial prototype",
+   "technical": "Other technical output"
+  },
+  "topics": {
+   "ecgi": "ECGI & computational cardiology",
+   "biosignals": "Biomedical signals",
+   "vision": "Computer vision",
+   "ai": "AI & machine learning",
+   "iot": "IoT, edge & embedded systems",
+   "biomech": "Biomechanics & rehabilitation",
+   "agro": "Agriculture & environment",
+   "education": "Education & outreach"
+  },
+  "areas": {
+   "health": "AI for health",
+   "ai": "Trustworthy AI",
+   "engineering": "Applied engineering",
+   "education": "Educational innovation",
+   "industry": "Industry R&D"
+  },
+  "kinds": {
+   "leadership": "Leadership",
+   "education": "Education",
+   "research": "Research",
+   "teaching": "Teaching",
+   "recognition": "Recognition",
+   "innovation": "Innovation",
+   "industry": "Industry"
+  }
+ },
+ "routes": {
+  "home": {
+   "es": "/",
+   "en": "/en/"
+  },
+  "about": {
+   "es": "/sobre-mi/",
+   "en": "/en/about/"
+  },
+  "research": {
+   "es": "/investigacion/",
+   "en": "/en/research/"
+  },
+  "leadership": {
+   "es": "/liderazgo-tecnologico/",
+   "en": "/en/technology-leadership/"
+  },
+  "projects": {
+   "es": "/proyectos/",
+   "en": "/en/projects/"
+  },
+  "publications": {
+   "es": "/publicaciones/",
+   "en": "/en/publications/"
+  },
+  "teaching": {
+   "es": "/docencia/",
+   "en": "/en/teaching/"
+  },
+  "journey": {
+   "es": "/trayectoria/",
+   "en": "/en/journey/"
+  },
+  "collaborate": {
+   "es": "/colaboracion/",
+   "en": "/en/collaborate/"
+  },
+  "cv": {
+   "es": "/hoja-de-vida/",
+   "en": "/en/cv/"
+  }
+ },
+ "legacy_redirects": {
+  "/publications.html": "/en/publications/",
+  "/projects.html": "/en/projects/",
+  "/teaching.html": "/en/teaching/",
+  "/contact.html": "/en/collaborate/"
+ }
+}

@@ -1,0 +1,1482 @@
+[
+ {
+  "id": "journal-2026-dual-branch-spatiotemporal-wavelet-trans",
+  "type": "journal",
+  "year": 2026,
+  "authors": "D. Mayorca-Torres, A. J. León-Salas, D. H. Peluffo-Ordóñez, Y. Ommane",
+  "title": "Dual-branch spatiotemporal-wavelet transformer conditional GAN for electrocardiographic imaging data augmentation",
+  "venue": "Biomedical Signal Processing and Control (Elsevier), 123, 110622",
+  "doi": "10.1016/j.bspc.2026.110622",
+  "url": null,
+  "metrics": "Q1 SJR · Q2 JCR",
+  "topics": [
+   "ecgi",
+   "biosignals",
+   "ai"
+  ],
+  "lang": "en",
+  "featured": true
+ },
+ {
+  "id": "technical-2026-conceptos-t-cnicos-evaluaci-n-preliminar",
+  "type": "technical",
+  "year": 2026,
+  "authors": "D. Mayorca-Torres",
+  "title": "Conceptos técnicos (evaluación preliminar y de avance) del proyecto «Análisis automatizado de imágenes histopatológicas y variables clínicas para mejorar el apoyo en el diagnóstico en cáncer de mama»",
+  "venue": "Fundación para la Promoción de la Investigación y la Tecnología, conceptos n.º 5321 y 5.321-2 (2025–2026)",
+  "doi": null,
+  "url": null,
+  "metrics": null,
+  "topics": [
+   "ai",
+   "vision"
+  ],
+  "lang": "es"
+ },
+ {
+  "id": "journal-2025-evaluating-the-riscv-ec-a-comparative-an",
+  "type": "journal",
+  "year": 2025,
+  "authors": "V. Asanza, G. Montesdeoca, R. Estrada, D. Mayorca-Torres, M. H. Safhi, D. H. Peluffo-Ordóñez",
+  "title": "Evaluating the RISCV-EC: A comparative analysis of instruction efficiency and power performance for edge computing",
+  "venue": "SN Computer Science (Springer), 6(7), 769",
+  "doi": "10.1007/s42979-025-04309-2",
+  "url": null,
+  "metrics": "Q2 SJR",
+  "topics": [
+   "iot"
+  ],
+  "lang": "en"
+ },
+ {
+  "id": "journal-2025-systematic-review-of-computational-techn",
+  "type": "journal",
+  "year": 2025,
+  "authors": "D. Mayorca-Torres, A. J. León-Salas, D. H. Peluffo-Ordóñez",
+  "title": "Systematic review of computational techniques, dataset utilization, and feature extraction in electrocardiographic imaging",
+  "venue": "Medical & Biological Engineering & Computing (Springer), 63(5), 1289–1317",
+  "doi": "10.1007/s11517-024-03264-z",
+  "url": null,
+  "metrics": "Q2 SJR · Q2 JCR",
+  "topics": [
+   "ecgi"
+  ],
+  "lang": "en",
+  "featured": true
+ },
+ {
+  "id": "workingpaper-2025-comparative-evaluation-of-1d-deep-learni",
+  "type": "workingpaper",
+  "year": 2025,
+  "authors": "D. Mayorca-Torres, D. H. Peluffo-Ordóñez",
+  "title": "Comparative Evaluation of 1D Deep Learning Architectures for Electrocardiographic Imaging Reconstruction Using Time Series Extrinsic Regression",
+  "venue": "Documento de trabajo, Facultad de Computación, Universidad Politécnica Mohammed VI (Marruecos)",
+  "doi": null,
+  "url": null,
+  "metrics": null,
+  "topics": [
+   "ecgi",
+   "ai"
+  ],
+  "lang": "en"
+ },
+ {
+  "id": "conference-2023-neural-networks-on-noninvasive-electroca",
+  "type": "conference",
+  "year": 2023,
+  "authors": "D. Mayorca-Torres, A. J. León-Salas, D. H. Peluffo-Ordóñez",
+  "title": "Neural networks on noninvasive electrocardiographic imaging reconstructions: preliminary results",
+  "venue": "ICAETT 2022, Lecture Notes in Networks and Systems 619, 55–63. Springer",
+  "doi": "10.1007/978-3-031-25942-5_5",
+  "url": null,
+  "metrics": "Q4 SJR",
+  "topics": [
+   "ecgi",
+   "ai"
+  ],
+  "lang": "en",
+  "featured": true
+ },
+ {
+  "id": "conference-2023-recognition-and-classification-of-cardia",
+  "type": "conference",
+  "year": 2023,
+  "authors": "H. A. Ayala-Cucas, E. A. Mora-Piscal, D. Mayorca-Torres",
+  "title": "Recognition and classification of cardiac arrhythmias using discrete wavelet transform (DWT) and machine learning techniques",
+  "venue": "ICAETT 2022, Lecture Notes in Networks and Systems 619, 3–15. Springer",
+  "doi": "10.1007/978-3-031-25942-5_1",
+  "url": null,
+  "metrics": null,
+  "topics": [
+   "biosignals",
+   "ai"
+  ],
+  "lang": "en"
+ },
+ {
+  "id": "patent-2023-equipo-para-la-ense-anza-de-la-cinem-tic",
+  "type": "patent",
+  "year": 2023,
+  "authors": "D. Mayorca-Torres, D. M. Burbano-Martínez",
+  "title": "Equipo para la enseñanza de la cinemática",
+  "venue": "Patente de invención. Superintendencia de Industria y Comercio (Colombia), Resolución 81508 de 2023, expediente NC2022/0013286, vigente hasta 2042. Titular: Universidad Mariana",
+  "doi": null,
+  "url": null,
+  "metrics": null,
+  "topics": [
+   "education",
+   "iot"
+  ],
+  "lang": "es",
+  "featured": true
+ },
+ {
+  "id": "prototype-2023-modelo-computacional-para-la-reconstrucc",
+  "type": "prototype",
+  "year": 2023,
+  "authors": "D. Mayorca-Torres",
+  "title": "Modelo computacional para la reconstrucción 3D no invasiva de la actividad cardíaca",
+  "venue": "Prototipo industrial registrado en CvLAC (MinCiencias)",
+  "doi": null,
+  "url": null,
+  "metrics": null,
+  "topics": [
+   "biosignals",
+   "biomech"
+  ],
+  "lang": "es"
+ },
+ {
+  "id": "conference-2022-impact-of-ecg-signal-preprocessing-and-f",
+  "type": "conference",
+  "year": 2022,
+  "authors": "H. A. Ayala-Cucas, E. A. Mora-Piscal, D. Mayorca-Torres, D. H. Peluffo-Ordóñez, A. J. León-Salas",
+  "title": "Impact of ECG signal preprocessing and filtering on arrhythmia classification using machine learning techniques",
+  "venue": "IBERAMIA 2022, Lecture Notes in Artificial Intelligence 13788, 27–40. Springer",
+  "doi": "10.1007/978-3-031-22419-5_3",
+  "url": null,
+  "metrics": "Q3 SJR",
+  "topics": [
+   "biosignals",
+   "ai"
+  ],
+  "lang": "en"
+ },
+ {
+  "id": "conference-2022-parkinson-s-disease-diagnosis-through-el",
+  "type": "conference",
+  "year": 2022,
+  "authors": "S. Pozo-Ruiz, M. E. Morocho-Cayamcela, D. Mayorca-Torres, D. H. Peluffo-Ordóñez",
+  "title": "Parkinson's disease diagnosis through electroencephalographic signal processing and sub-optimal feature extraction",
+  "venue": "Lecture Notes in Networks and Systems 414, 118–127. Springer",
+  "doi": "10.1007/978-3-030-96293-7_12",
+  "url": null,
+  "metrics": null,
+  "topics": [
+   "biosignals",
+   "ai"
+  ],
+  "lang": "en"
+ },
+ {
+  "id": "journal-2022-propuesta-de-arquitectura-iot-orientada",
+  "type": "journal",
+  "year": 2022,
+  "authors": "C. J. Medina-Barahona, G. A. Mora, C. Calvache-Pabón, J. A. Salazar-Castro, H. A. Mora-Paz, D. Mayorca-Torres",
+  "title": "Propuesta de arquitectura IoT orientada a la creación de prototipos para su aplicación en plataformas educativas y de investigación",
+  "venue": "Revista Colombiana de Tecnologías de Avanzada (RCTA), 1(39), 118–125",
+  "doi": "10.24054/rcta.v1i39.1405",
+  "url": null,
+  "metrics": null,
+  "topics": [
+   "iot",
+   "education"
+  ],
+  "lang": "es"
+ },
+ {
+  "id": "prototype-2022-calibraci-n-de-un-sistema-de-captura-de",
+  "type": "prototype",
+  "year": 2022,
+  "authors": "D. Mayorca-Torres",
+  "title": "Calibración de un sistema de captura de movimiento con marcadores reflectivos",
+  "venue": "Prototipo industrial registrado en CvLAC (MinCiencias)",
+  "doi": null,
+  "url": null,
+  "metrics": null,
+  "topics": [
+   "vision",
+   "iot"
+  ],
+  "lang": "es"
+ },
+ {
+  "id": "prototype-2022-control-multimodal-del-brazo-rob-tico-op",
+  "type": "prototype",
+  "year": 2022,
+  "authors": "D. Mayorca-Torres",
+  "title": "Control multimodal del brazo robótico OpenBot V1",
+  "venue": "Prototipo industrial registrado en CvLAC (MinCiencias)",
+  "doi": null,
+  "url": null,
+  "metrics": null,
+  "topics": [
+   "vision",
+   "iot"
+  ],
+  "lang": "es"
+ },
+ {
+  "id": "prototype-2022-equipo-para-la-ense-anza-de-la-cinem-tic",
+  "type": "prototype",
+  "year": 2022,
+  "authors": "D. Mayorca-Torres",
+  "title": "Equipo para la enseñanza de la cinemática",
+  "venue": "Prototipo industrial registrado en CvLAC (MinCiencias)",
+  "doi": null,
+  "url": null,
+  "metrics": null,
+  "topics": [
+   "education"
+  ],
+  "lang": "es"
+ },
+ {
+  "id": "prototype-2022-reconocimiento-de-lengua-de-se-as-colomb",
+  "type": "prototype",
+  "year": 2022,
+  "authors": "D. Mayorca-Torres",
+  "title": "Reconocimiento de lengua de señas colombiana mediante dispositivos ópticos",
+  "venue": "Prototipo industrial registrado en CvLAC (MinCiencias)",
+  "doi": null,
+  "url": null,
+  "metrics": null,
+  "topics": [
+   "vision",
+   "iot"
+  ],
+  "lang": "es"
+ },
+ {
+  "id": "prototype-2022-sistema-de-apoyo-a-la-terapia-de-exposic",
+  "type": "prototype",
+  "year": 2022,
+  "authors": "D. Mayorca-Torres",
+  "title": "Sistema de apoyo a la terapia de exposición a la acrofobia mediante realidad virtual y signos vitales",
+  "venue": "Prototipo industrial registrado en CvLAC (MinCiencias)",
+  "doi": null,
+  "url": null,
+  "metrics": null,
+  "topics": [
+   "biosignals",
+   "biomech"
+  ],
+  "lang": "es"
+ },
+ {
+  "id": "book-2021-comunicaci-n-de-la-ciencia-en-la-era-dig",
+  "type": "book",
+  "year": 2021,
+  "authors": "D. Mayorca-Torres (comp./colab.)",
+  "title": "Comunicación de la ciencia en la era digital",
+  "venue": "Fundación LASIRC. ISBN 978-958-49-2798-9",
+  "doi": null,
+  "url": null,
+  "metrics": null,
+  "topics": [
+   "education"
+  ],
+  "lang": "es"
+ },
+ {
+  "id": "book-2021-la-ingenier-a-motor-de-la-ciencia",
+  "type": "book",
+  "year": 2021,
+  "authors": "D. Mayorca-Torres (comp./colab.)",
+  "title": "La ingeniería: motor de la ciencia",
+  "venue": "Editorial UNIMAR. ISBN 978-958-8579-94-8",
+  "doi": null,
+  "url": null,
+  "metrics": null,
+  "topics": [
+   "education"
+  ],
+  "lang": "es"
+ },
+ {
+  "id": "chapter-2021-desarrollo-de-un-exoesqueleto-mecatr-nic",
+  "type": "chapter",
+  "year": 2021,
+  "authors": "K. Hidalgo-Morillo, D. Araujo-Morán, R. Erazo-Jossa, D. Mayorca-Torres, F. Gómez-Meneses",
+  "title": "Desarrollo de un exoesqueleto mecatrónico para mano dominante, enfocado a facilitar funciones de agarre, de una persona con pérdida de función motora debido a una lesión medular",
+  "venue": "Comunicación de la ciencia en la era digital. Fundación LASIRC. ISBN 978-958-49-2798-9, 30–54",
+  "doi": null,
+  "url": "http://fundacionlasirc.org/images/cap_libro/RED_LASIRC_LIBRO_6.pdf",
+  "metrics": null,
+  "topics": [
+   "vision",
+   "iot",
+   "biomech"
+  ],
+  "lang": "es"
+ },
+ {
+  "id": "chapter-2021-desarrollo-de-un-sistema-de-monitoreo-de",
+  "type": "chapter",
+  "year": 2021,
+  "authors": "J. D. Arcos-Eraso, D. A. López-Albán, D. Mayorca-Torres",
+  "title": "Desarrollo de un sistema de monitoreo de somnolencia para conductores a través del uso de visión artificial",
+  "venue": "Comunicación de la ciencia en la era digital. Fundación LASIRC. ISBN 978-958-49-2798-9, 55–65",
+  "doi": null,
+  "url": null,
+  "metrics": null,
+  "topics": [
+   "vision"
+  ],
+  "lang": "es"
+ },
+ {
+  "id": "chapter-2021-sistema-de-apoyo-para-la-detecci-n-de-br",
+  "type": "chapter",
+  "year": 2021,
+  "authors": "J. M. Castelblanco-Bedoya, D. Mayorca-Torres, J. A. Salazar-Castro",
+  "title": "Sistema de apoyo para la detección de broca y roya en sistemas de producción tradicional de cultivos de café a partir del análisis de variables climáticas a través de protocolos de comunicaciones para IoT",
+  "venue": "Comunicación de la ciencia en la era digital. Fundación LASIRC. ISBN 978-958-49-2798-9, 342–355",
+  "doi": null,
+  "url": null,
+  "metrics": null,
+  "topics": [
+   "iot",
+   "agro"
+  ],
+  "lang": "es"
+ },
+ {
+  "id": "conference-2021-algorithms-air-quality-estimation-a-comp",
+  "type": "conference",
+  "year": 2021,
+  "authors": "N. N. Sánchez-Pozo, S. Trilles-Oliver, A. Solé-Ribalta, L. L. Lorente-Leyva, D. Mayorca-Torres, D. H. Peluffo-Ordóñez",
+  "title": "Algorithms air quality estimation: a comparative study of stochastic and heuristic predictive models",
+  "venue": "Lecture Notes in Artificial Intelligence 12886, 293–304. Springer",
+  "doi": "10.1007/978-3-030-86271-8_25",
+  "url": null,
+  "metrics": null,
+  "topics": [
+   "ai",
+   "agro"
+  ],
+  "lang": "en"
+ },
+ {
+  "id": "conference-2021-predicting-high-school-students-academic",
+  "type": "conference",
+  "year": 2021,
+  "authors": "N. N. Sánchez-Pozo, J. S. Mejía-Ordóñez, D. C. Chamorro, D. Mayorca-Torres, D. H. Peluffo-Ordóñez",
+  "title": "Predicting high school students' academic performance: a comparative study of supervised machine learning techniques",
+  "venue": "IEEE Future of Educational Innovation Workshop Series, 1–6",
+  "doi": "10.1109/IEEECONF53024.2021.9733756",
+  "url": null,
+  "metrics": null,
+  "topics": [
+   "ai",
+   "education"
+  ],
+  "lang": "en"
+ },
+ {
+  "id": "conference-2021-sign-language-recognition-using-leap-mot",
+  "type": "conference",
+  "year": 2021,
+  "authors": "D. López-Albán, A. López-Barrera, D. Mayorca-Torres, D. H. Peluffo-Ordóñez",
+  "title": "Sign language recognition using Leap Motion based on time-frequency characterization and conventional machine learning techniques",
+  "venue": "Communications in Computer and Information Science (Springer), 55–67",
+  "doi": "10.1007/978-3-030-89654-6_5",
+  "url": null,
+  "metrics": null,
+  "topics": [
+   "vision",
+   "ai"
+  ],
+  "lang": "en"
+ },
+ {
+  "id": "journal-2021-comparison-of-kernel-functions-in-the-cl",
+  "type": "journal",
+  "year": 2021,
+  "authors": "D. M. Pachajoa, H. Mora-Paz, D. Mayorca-Torres",
+  "title": "Comparison of kernel functions in the classification of irradiance zones from multispectral satellite images",
+  "venue": "Revista Facultad de Ingeniería, Universidad Pedagógica y Tecnológica de Colombia, 30(58), e13845",
+  "doi": "10.19053/01211129.v30.n58.2021.13845",
+  "url": null,
+  "metrics": null,
+  "topics": [
+   "vision",
+   "ai",
+   "agro"
+  ],
+  "lang": "en"
+ },
+ {
+  "id": "journal-2021-efecto-de-la-altura-simulada-en-personas",
+  "type": "journal",
+  "year": 2021,
+  "authors": "D. S. Muñoz-Moncayo, J. A. Santa-Muñoz, D. Mayorca-Torres, D. H. Peluffo-Ordóñez",
+  "title": "Efecto de la altura simulada en personas expuestas a distintos escenarios por medio de realidad virtual: estudio preliminar",
+  "venue": "Revista Ibérica de Sistemas e Tecnologias de Informação (RISTI), E46, 440–451. Scopus",
+  "doi": null,
+  "url": "http://www.risti.xyz/issues/ristie46.pdf",
+  "metrics": null,
+  "topics": [
+   "biosignals",
+   "vision"
+  ],
+  "lang": "es"
+ },
+ {
+  "id": "outreach-2021-11-dise-o-de-un-sistema-de-procesamiento-y",
+  "type": "outreach",
+  "year": 2021,
+  "authors": "H. Ayala-Cucas, E. Mora-Piscal, D. Mayorca-Torres",
+  "title": "Diseño de un sistema de procesamiento y caracterización de potenciales ECG para la clasificación de arritmias cardiacas mediante técnicas de aprendizaje automático supervisadas",
+  "venue": "Boletín Informativo CEI, Universidad Mariana (Pasto), Colombia. ISSN: 2389-7910",
+  "doi": null,
+  "url": "https://revistas.umariana.edu.co/index.php/BoletinInformativoCEI/article/view/2710",
+  "metrics": null,
+  "topics": [
+   "biosignals",
+   "ai"
+  ],
+  "lang": "es"
+ },
+ {
+  "id": "outreach-2021-01-dise-o-y-construcci-n-de-un-calentador-e",
+  "type": "outreach",
+  "year": 2021,
+  "authors": "D. Burbano-Martinez, J. Santa-Muñoz, D. Mayorca-Torres",
+  "title": "Diseño y construcción de un calentador eficiente de agua basado en inducción electromagnética",
+  "venue": "Boletín Informativo CEI, Universidad Mariana (Pasto), Colombia. ISSN: 2389-7910",
+  "doi": null,
+  "url": "https://revistas.umariana.edu.co/index.php/BoletinInformativoCEI/article/view/2403",
+  "metrics": null,
+  "topics": [
+   "iot"
+  ],
+  "lang": "es"
+ },
+ {
+  "id": "outreach-2021-01-dispensador-autom-tico-de-medicamentos-s",
+  "type": "outreach",
+  "year": 2021,
+  "authors": "P. Benavide-Bastidas, Cuaspud-Vallejo, D. Mayorca-Torres",
+  "title": "Dispensador automático de medicamentos sólidos para pacientes mediante uso de sistemas embebidos",
+  "venue": "Boletín Informativo CEI, Universidad Mariana (Pasto), Colombia. ISSN: 2389-7910",
+  "doi": null,
+  "url": "https://revistas.umariana.edu.co/index.php/BoletinInformativoCEI/article/view/2388",
+  "metrics": null,
+  "topics": [
+   "iot"
+  ],
+  "lang": "es"
+ },
+ {
+  "id": "outreach-2021-01-display-de-ferrofluido-basado-en-electro",
+  "type": "outreach",
+  "year": 2021,
+  "authors": "D. Burbano-Martinez, D. Mayorca-Torres",
+  "title": "Display de ferrofluido basado en electroimánes",
+  "venue": "Boletín Informativo CEI, Universidad Mariana (Pasto), Colombia. ISSN: 2389-7910",
+  "doi": null,
+  "url": "https://revistas.umariana.edu.co/index.php/BoletinInformativoCEI/article/view/2402",
+  "metrics": null,
+  "topics": [
+   "iot"
+  ],
+  "lang": "es"
+ },
+ {
+  "id": "outreach-2021-01-exoesqueleto-mecatr-nico-para-mano-enfoc",
+  "type": "outreach",
+  "year": 2021,
+  "authors": "D. Araujo-Moran, R. Erazo-Jossa, K. Hidalgo-Morillo, F. Gómez-Meneses, D. Mayorca-Torres",
+  "title": "Exoesqueleto mecatrónico para mano, enfocado a facilitar funciones de agarres en persona con lesión medular",
+  "venue": "Boletín Informativo CEI, Universidad Mariana (Pasto), Colombia. ISSN: 2389-7910",
+  "doi": null,
+  "url": "https://revistas.umariana.edu.co/index.php/BoletinInformativoCEI/article/view/2398",
+  "metrics": null,
+  "topics": [
+   "iot",
+   "biomech"
+  ],
+  "lang": "es"
+ },
+ {
+  "id": "outreach-2021-01-prototipo-de-sistema-de-apoyo-a-la-terap",
+  "type": "outreach",
+  "year": 2021,
+  "authors": "D. Muñoz-Moncayo, J. Santa-Muñoz, D. Mayorca-Torres",
+  "title": "Prototipo de sistema de apoyo a la terapia de exposición controlada enfocada en acrofobia mediante realidad virtual y con captura de signos vitales",
+  "venue": "Boletín Informativo CEI, Universidad Mariana (Pasto), Colombia. ISSN: 2389-7910",
+  "doi": null,
+  "url": "https://revistas.umariana.edu.co/index.php/BoletinInformativoCEI/article/view/2403",
+  "metrics": null,
+  "topics": [
+   "biosignals",
+   "vision"
+  ],
+  "lang": "es"
+ },
+ {
+  "id": "outreach-2021-01-sistema-de-reconocimiento-autom-tico-de",
+  "type": "outreach",
+  "year": 2021,
+  "authors": "M López-Barrera, D. López-Albán, D. Mayorca-Torres",
+  "title": "Sistema de reconocimiento automático de lenguaje señas colombiano mediante Kinect y Leap Motion",
+  "venue": "Boletín Informativo CEI, Universidad Mariana (Pasto), Colombia. ISSN: 2389-7910",
+  "doi": null,
+  "url": "https://revistas.umariana.edu.co/index.php/BoletinInformativoCEI/article/view/2399",
+  "metrics": null,
+  "topics": [
+   "vision"
+  ],
+  "lang": "es"
+ },
+ {
+  "id": "prototype-2021-brazo-rob-tico-de-c-digo-abierto-guiado",
+  "type": "prototype",
+  "year": 2021,
+  "authors": "D. Mayorca-Torres",
+  "title": "Brazo robótico de código abierto guiado por visión artificial",
+  "venue": "Prototipo industrial registrado en CvLAC (MinCiencias)",
+  "doi": null,
+  "url": null,
+  "metrics": null,
+  "topics": [
+   "vision",
+   "iot"
+  ],
+  "lang": "es"
+ },
+ {
+  "id": "prototype-2021-dispensador-autom-tico-de-medicamentos-s",
+  "type": "prototype",
+  "year": 2021,
+  "authors": "D. Mayorca-Torres",
+  "title": "Dispensador automático de medicamentos sólidos mediante sistemas embebidos",
+  "venue": "Prototipo industrial registrado en CvLAC (MinCiencias)",
+  "doi": null,
+  "url": null,
+  "metrics": null,
+  "topics": [
+   "biosignals",
+   "biomech"
+  ],
+  "lang": "es"
+ },
+ {
+  "id": "prototype-2021-exoesqueleto-mecatr-nico-de-mano-para-pe",
+  "type": "prototype",
+  "year": 2021,
+  "authors": "D. Mayorca-Torres",
+  "title": "Exoesqueleto mecatrónico de mano para personas con lesión medular",
+  "venue": "Prototipo industrial registrado en CvLAC (MinCiencias)",
+  "doi": null,
+  "url": null,
+  "metrics": null,
+  "topics": [
+   "biosignals",
+   "biomech"
+  ],
+  "lang": "es"
+ },
+ {
+  "id": "prototype-2021-herramienta-did-ctica-de-realidad-aument",
+  "type": "prototype",
+  "year": 2021,
+  "authors": "D. Mayorca-Torres",
+  "title": "Herramienta didáctica de realidad aumentada para electrónica básica",
+  "venue": "Prototipo industrial registrado en CvLAC (MinCiencias)",
+  "doi": null,
+  "url": null,
+  "metrics": null,
+  "topics": [
+   "education"
+  ],
+  "lang": "es"
+ },
+ {
+  "id": "prototype-2021-medici-n-de-deformaciones-mediante-corre",
+  "type": "prototype",
+  "year": 2021,
+  "authors": "D. Mayorca-Torres",
+  "title": "Medición de deformaciones mediante correlación digital de imágenes",
+  "venue": "Prototipo industrial registrado en CvLAC (MinCiencias)",
+  "doi": null,
+  "url": null,
+  "metrics": null,
+  "topics": [
+   "vision",
+   "iot"
+  ],
+  "lang": "es"
+ },
+ {
+  "id": "prototype-2021-monitoreo-de-somnolencia-de-conductores",
+  "type": "prototype",
+  "year": 2021,
+  "authors": "D. Mayorca-Torres",
+  "title": "Monitoreo de somnolencia de conductores",
+  "venue": "Prototipo industrial registrado en CvLAC (MinCiencias)",
+  "doi": null,
+  "url": null,
+  "metrics": null,
+  "topics": [
+   "vision",
+   "iot"
+  ],
+  "lang": "es"
+ },
+ {
+  "id": "software-2021-herramienta-computacional-para-la-determ",
+  "type": "software",
+  "year": 2021,
+  "authors": "D. Mayorca-Torres",
+  "title": "Herramienta computacional para la determinación de índices de vegetación mediante uso de drones UAV",
+  "venue": "Software registrado en CvLAC (MinCiencias)",
+  "doi": null,
+  "url": null,
+  "metrics": null,
+  "topics": [
+   "vision",
+   "agro"
+  ],
+  "lang": "es"
+ },
+ {
+  "id": "conference-2020-biopotential-signals-acquisition-from-th",
+  "type": "conference",
+  "year": 2020,
+  "authors": "I. Galíndez-Flórez, A. Coral-Flores, E. Moncayo-Torres, D. Mayorca-Torres, H. Guerrero-Chapal",
+  "title": "Biopotential signals acquisition from the brain through the MindWave device: preliminary results",
+  "venue": "ICAT 2019, Communications in Computer and Information Science (Springer), 139–152",
+  "doi": "10.1007/978-3-030-42517-3_11",
+  "url": null,
+  "metrics": null,
+  "topics": [
+   "biosignals"
+  ],
+  "lang": "en"
+ },
+ {
+  "id": "conference-2020-design-of-a-mechatronic-prototype-to-con",
+  "type": "conference",
+  "year": 2020,
+  "authors": "R. Morán-Perafán, F. C. Gómez-Meneses, N. Pérez-Guerrero, J. Enríquez-Saavedra, D. Mayorca-Torres",
+  "title": "Design of a mechatronic prototype to control the milk coagulation process in cheese making",
+  "venue": "2020 IX International Congress of Mechatronics Engineering and Automation (CIIMA), IEEE, 1–6",
+  "doi": "10.1109/CIIMA50553.2020.9290323",
+  "url": null,
+  "metrics": null,
+  "topics": [
+   "iot",
+   "agro"
+  ],
+  "lang": "en"
+ },
+ {
+  "id": "journal-2020-estudio-preliminar-de-la-distribuci-n-de",
+  "type": "journal",
+  "year": 2020,
+  "authors": "D. Mayorca-Torres, E. Moncayo-Torres, D. M. Burbano-Martínez, M. A. Chamorro-Lucero, J. A. Riascos-Salas, J. A. Salazar-Castro",
+  "title": "Estudio preliminar de la distribución de presiones en posición bípeda mediante uso de baropodometría óptica y sensores de fuerza resistivos",
+  "venue": "Revista Ibérica de Sistemas e Tecnologias de Informação (RISTI), 33, 1–13. Scopus",
+  "doi": null,
+  "url": null,
+  "metrics": null,
+  "topics": [
+   "biomech"
+  ],
+  "lang": "es"
+ },
+ {
+  "id": "journal-2020-knee-joint-angle-measuring-portable-embe",
+  "type": "journal",
+  "year": 2020,
+  "authors": "D. Mayorca-Torres, J. C. Caicedo-Eraso, D. H. Peluffo-Ordóñez",
+  "title": "Knee joint angle measuring portable embedded system based on inertial measurement units for gait analysis",
+  "venue": "International Journal on Advanced Science, Engineering and Information Technology (IJASEIT), 10(2), 430–437",
+  "doi": "10.18517/ijaseit.10.2.10814",
+  "url": null,
+  "metrics": "Q3 SJR",
+  "topics": [
+   "iot",
+   "biomech"
+  ],
+  "lang": "en"
+ },
+ {
+  "id": "journal-2020-prototipo-para-la-adquisici-n-y-caracter",
+  "type": "journal",
+  "year": 2020,
+  "authors": "C. D. Ortega, A. Ibarra-Piandoy, E. Viveros-Villada, D. Mayorca-Torres",
+  "title": "Prototipo para la adquisición y caracterización de señales electromiográficas superficiales del movimiento de flexión-extensión de los dedos de la mano",
+  "venue": "Revista Ibérica de Sistemas e Tecnologias de Informação (RISTI), 33, 52–64. Scopus",
+  "doi": null,
+  "url": null,
+  "metrics": null,
+  "topics": [
+   "biosignals",
+   "iot"
+  ],
+  "lang": "es"
+ },
+ {
+  "id": "prototype-2020-adquisici-n-y-caracterizaci-n-de-se-ales",
+  "type": "prototype",
+  "year": 2020,
+  "authors": "D. Mayorca-Torres",
+  "title": "Adquisición y caracterización de señales EMG",
+  "venue": "Prototipo industrial registrado en CvLAC (MinCiencias)",
+  "doi": null,
+  "url": null,
+  "metrics": null,
+  "topics": [
+   "biosignals",
+   "biomech"
+  ],
+  "lang": "es"
+ },
+ {
+  "id": "prototype-2020-aplicaci-n-de-miner-a-de-textos-para-con",
+  "type": "prototype",
+  "year": 2020,
+  "authors": "D. Mayorca-Torres",
+  "title": "Aplicación de minería de textos para construir marcos teóricos",
+  "venue": "Prototipo industrial registrado en CvLAC (MinCiencias)",
+  "doi": null,
+  "url": null,
+  "metrics": null,
+  "topics": [
+   "education"
+  ],
+  "lang": "es"
+ },
+ {
+  "id": "prototype-2020-aplicaci-n-de-realidad-aumentada-para-pe",
+  "type": "prototype",
+  "year": 2020,
+  "authors": "D. Mayorca-Torres",
+  "title": "Aplicación de realidad aumentada para peritaje vehicular",
+  "venue": "Prototipo industrial registrado en CvLAC (MinCiencias)",
+  "doi": null,
+  "url": null,
+  "metrics": null,
+  "topics": [
+   "education"
+  ],
+  "lang": "es"
+ },
+ {
+  "id": "prototype-2020-banco-de-f-sica-autom-tico-y-remoto-de-c",
+  "type": "prototype",
+  "year": 2020,
+  "authors": "D. Mayorca-Torres",
+  "title": "Banco de física automático y remoto de caída libre",
+  "venue": "Prototipo industrial registrado en CvLAC (MinCiencias)",
+  "doi": null,
+  "url": null,
+  "metrics": null,
+  "topics": [
+   "education"
+  ],
+  "lang": "es"
+ },
+ {
+  "id": "prototype-2020-banco-de-f-sica-autom-tico-y-remoto-de-c",
+  "type": "prototype",
+  "year": 2020,
+  "authors": "D. Mayorca-Torres",
+  "title": "Banco de física automático y remoto de choques elásticos",
+  "venue": "Prototipo industrial registrado en CvLAC (MinCiencias)",
+  "doi": null,
+  "url": null,
+  "metrics": null,
+  "topics": [
+   "education"
+  ],
+  "lang": "es"
+ },
+ {
+  "id": "prototype-2020-banco-de-f-sica-autom-tico-y-remoto-de-p",
+  "type": "prototype",
+  "year": 2020,
+  "authors": "D. Mayorca-Torres",
+  "title": "Banco de física automático y remoto de plano inclinado",
+  "venue": "Prototipo industrial registrado en CvLAC (MinCiencias)",
+  "doi": null,
+  "url": null,
+  "metrics": null,
+  "topics": [
+   "education"
+  ],
+  "lang": "es"
+ },
+ {
+  "id": "prototype-2020-banco-de-f-sica-autom-tico-y-remoto-de-p",
+  "type": "prototype",
+  "year": 2020,
+  "authors": "D. Mayorca-Torres",
+  "title": "Banco de física automático y remoto de péndulo físico",
+  "venue": "Prototipo industrial registrado en CvLAC (MinCiencias)",
+  "doi": null,
+  "url": null,
+  "metrics": null,
+  "topics": [
+   "education"
+  ],
+  "lang": "es"
+ },
+ {
+  "id": "prototype-2020-banco-de-pruebas-para-la-unidad-de-contr",
+  "type": "prototype",
+  "year": 2020,
+  "authors": "D. Mayorca-Torres",
+  "title": "Banco de pruebas para la unidad de control del motor Mazda B2600",
+  "venue": "Prototipo industrial registrado en CvLAC (MinCiencias)",
+  "doi": null,
+  "url": null,
+  "metrics": null,
+  "topics": [
+   "vision",
+   "iot"
+  ],
+  "lang": "es"
+ },
+ {
+  "id": "prototype-2020-clasificaci-n-de-lulo-solanum-sp-mediant",
+  "type": "prototype",
+  "year": 2020,
+  "authors": "D. Mayorca-Torres",
+  "title": "Clasificación de lulo (Solanum sp.) mediante visión por computador",
+  "venue": "Prototipo industrial registrado en CvLAC (MinCiencias)",
+  "doi": null,
+  "url": null,
+  "metrics": null,
+  "topics": [
+   "agro",
+   "vision"
+  ],
+  "lang": "es"
+ },
+ {
+  "id": "prototype-2020-simulaci-n-del-control-del-proceso-de-fe",
+  "type": "prototype",
+  "year": 2020,
+  "authors": "D. Mayorca-Torres",
+  "title": "Simulación del control del proceso de fermentación de melaza de caña",
+  "venue": "Prototipo industrial registrado en CvLAC (MinCiencias)",
+  "doi": null,
+  "url": null,
+  "metrics": null,
+  "topics": [
+   "agro",
+   "vision"
+  ],
+  "lang": "es"
+ },
+ {
+  "id": "prototype-2020-sistema-de-apoyo-para-detecci-n-de-broca",
+  "type": "prototype",
+  "year": 2020,
+  "authors": "D. Mayorca-Torres",
+  "title": "Sistema de apoyo para detección de broca y roya del café",
+  "venue": "Prototipo industrial registrado en CvLAC (MinCiencias)",
+  "doi": null,
+  "url": null,
+  "metrics": null,
+  "topics": [
+   "agro",
+   "vision"
+  ],
+  "lang": "es"
+ },
+ {
+  "id": "prototype-2020-ndices-de-vegetaci-n-para-cafetales-med",
+  "type": "prototype",
+  "year": 2020,
+  "authors": "D. Mayorca-Torres",
+  "title": "Índices de vegetación para cafetales mediante UAV",
+  "venue": "Prototipo industrial registrado en CvLAC (MinCiencias)",
+  "doi": null,
+  "url": null,
+  "metrics": null,
+  "topics": [
+   "agro",
+   "vision"
+  ],
+  "lang": "es"
+ },
+ {
+  "id": "software-2020-gaithumanapp-v1-0-software-de-cinem-tica",
+  "type": "software",
+  "year": 2020,
+  "authors": "D. Mayorca-Torres",
+  "title": "GAITHUMANAPP V1.0 – software de cinemática articular de rodilla",
+  "venue": "Software registrado en CvLAC (MinCiencias)",
+  "doi": null,
+  "url": null,
+  "metrics": null,
+  "topics": [
+   "biomech"
+  ],
+  "lang": "es"
+ },
+ {
+  "id": "software-2020-software-de-aprendizaje-autom-tico-para",
+  "type": "software",
+  "year": 2020,
+  "authors": "D. Mayorca-Torres",
+  "title": "Software de aprendizaje automático para la identificación de rasgos distintivos de cáncer de mama",
+  "venue": "Software registrado en CvLAC (MinCiencias)",
+  "doi": null,
+  "url": null,
+  "metrics": null,
+  "topics": [
+   "ai"
+  ],
+  "lang": "es"
+ },
+ {
+  "id": "software-2020-software-did-ctico-de-realidad-aumentada",
+  "type": "software",
+  "year": 2020,
+  "authors": "D. Mayorca-Torres",
+  "title": "Software didáctico de realidad aumentada para el aprendizaje de electrónica básica",
+  "venue": "Software registrado en CvLAC (MinCiencias)",
+  "doi": null,
+  "url": null,
+  "metrics": null,
+  "topics": [
+   "education",
+   "vision"
+  ],
+  "lang": "es"
+ },
+ {
+  "id": "technical-2020-apropiaci-n-social-del-conocimiento-form",
+  "type": "technical",
+  "year": 2020,
+  "authors": "D. Mayorca-Torres",
+  "title": "Apropiación social del conocimiento: formación científica de estudiantes responsables de proyectos de la Convocatoria San Francisco",
+  "venue": "Universidad Mariana · proceso vinculado al proyecto de índices de vegetación con UAV",
+  "doi": null,
+  "url": null,
+  "metrics": null,
+  "topics": [
+   "education"
+  ],
+  "lang": "es"
+ },
+ {
+  "id": "conference-2019-kernel-spectral-clustering-driven-motion",
+  "type": "conference",
+  "year": 2019,
+  "authors": "O. Oña-Rocha, J. A. Riascos-Salas, I. C. Marrufo-Rodríguez, M. A. Páez-Jaime, D. Mayorca-Torres, K. L. Ponce-Guevara, J. A. Salazar-Castro, D. H. Peluffo-Ordóñez",
+  "title": "Kernel-spectral-clustering-driven motion segmentation: rotating-objects first trials",
+  "venue": "LAWCN 2019, Communications in Computer and Information Science (Springer), 30–40",
+  "doi": "10.1007/978-3-030-36636-0_3",
+  "url": null,
+  "metrics": null,
+  "topics": [
+   "vision",
+   "ai"
+  ],
+  "lang": "en"
+ },
+ {
+  "id": "conference-2019-method-for-the-improvement-of-knee-angle",
+  "type": "conference",
+  "year": 2019,
+  "authors": "D. Mayorca-Torres, J. C. Caicedo-Eraso, D. H. Peluffo-Ordóñez",
+  "title": "Method for the improvement of knee angle accuracy based on Kinect and IMU: preliminary results",
+  "venue": "LAWCN 2019, Communications in Computer and Information Science (Springer), 184–199",
+  "doi": "10.1007/978-3-030-36636-0_14",
+  "url": null,
+  "metrics": null,
+  "topics": [
+   "vision",
+   "biomech"
+  ],
+  "lang": "en"
+ },
+ {
+  "id": "journal-2019-multi-target-tracking-for-sperm-motility",
+  "type": "journal",
+  "year": 2019,
+  "authors": "D. Mayorca-Torres, H. Guerrero-Chapal, J. Mejía-Manzano, D. López-Mesa, D. H. Peluffo-Ordóñez, J. A. Salazar-Castro",
+  "title": "Multi-target tracking for sperm motility measurement using the Kalman filter and JPDAF: preliminary results",
+  "venue": "Revista Ibérica de Sistemas e Tecnologias de Informação (RISTI), E22, 282–294. Scopus",
+  "doi": null,
+  "url": null,
+  "metrics": null,
+  "topics": [
+   "vision"
+  ],
+  "lang": "en"
+ },
+ {
+  "id": "proceedings-2019-implementaci-n-de-un-sistema-de-captura",
+  "type": "proceedings",
+  "year": 2019,
+  "authors": "D. Mayorca-Torres, J. C. Caicedo-Eraso, D. H. Peluffo-Ordóñez",
+  "title": "Implementación de un sistema de captura de movimiento bidimensional para el análisis de marcha humana",
+  "venue": "Avances de bioingeniería y sistemas inteligentes de rehabilitación en Latinoamérica (II CIBSIR). Editorial Universitaria UTN. ISBN 978-9942-784-66-7, 113–117",
+  "doi": null,
+  "url": "https://issuu.com/utnuniversity/docs/libro_cibsir_2018",
+  "metrics": null,
+  "topics": [
+   "vision",
+   "biomech"
+  ],
+  "lang": "es"
+ },
+ {
+  "id": "proceedings-2019-producto-de-apoyo-mecatr-nico-centrado-e",
+  "type": "proceedings",
+  "year": 2019,
+  "authors": "F. C. Gómez-Meneses, D. Mayorca-Torres",
+  "title": "Producto de apoyo mecatrónico centrado en la ocupación: estudio de caso de lesión medular",
+  "venue": "Avances de bioingeniería y sistemas inteligentes de rehabilitación en Latinoamérica. Editorial Universitaria UTN. ISBN 978-9942-784-66-7, 12–17",
+  "doi": null,
+  "url": null,
+  "metrics": null,
+  "topics": [
+   "iot",
+   "biomech"
+  ],
+  "lang": "es"
+ },
+ {
+  "id": "technical-2019-consultor-a-cient-fico-tecnol-gica-proto",
+  "type": "technical",
+  "year": 2019,
+  "authors": "D. Mayorca-Torres",
+  "title": "Consultoría científico-tecnológica: prototipo de tracción cervical de columna",
+  "venue": "Consultoría registrada en CvLAC",
+  "doi": null,
+  "url": null,
+  "metrics": null,
+  "topics": [
+   "biomech",
+   "iot"
+  ],
+  "lang": "es"
+ },
+ {
+  "id": "book-2018-experiencias-de-capacidad-cient-fica-des",
+  "type": "book",
+  "year": 2018,
+  "authors": "D. Mayorca-Torres (comp./colab.)",
+  "title": "Experiencias de capacidad científica, desarrollo tecnológico e innovación en los grupos de investigación de la Facultad de Ingeniería",
+  "venue": "Editorial UNIMAR. ISBN 978-958-56599-7-1",
+  "doi": null,
+  "url": null,
+  "metrics": null,
+  "topics": [
+   "education"
+  ],
+  "lang": "es"
+ },
+ {
+  "id": "book-2018-una-oportunidad-para-la-divulgaci-n-de-l",
+  "type": "book",
+  "year": 2018,
+  "authors": "D. Mayorca-Torres (comp./colab.)",
+  "title": "Una oportunidad para la divulgación de la investigación formativa y la formación para la investigación",
+  "venue": "Editorial UNIMAR. ISBN 978-958-56599-0-2",
+  "doi": null,
+  "url": null,
+  "metrics": null,
+  "topics": [
+   "education"
+  ],
+  "lang": "es"
+ },
+ {
+  "id": "chapter-2018-aplicaci-n-de-t-cnicas-de-visi-n-artific",
+  "type": "chapter",
+  "year": 2018,
+  "authors": "D. Mayorca-Torres, K. V. Muñoz, F. C. Gómez-Meneses",
+  "title": "Aplicación de técnicas de visión artificial en la identificación de características biométricas del esperma humano",
+  "venue": "Experiencias de capacidad científica, desarrollo tecnológico e innovación… Editorial UNIMAR. ISBN 978-958-56599-7-1, 189–196",
+  "doi": null,
+  "url": null,
+  "metrics": null,
+  "topics": [
+   "vision"
+  ],
+  "lang": "es"
+ },
+ {
+  "id": "chapter-2018-i-muestra-de-proyectos-de-mecatr-nica-y",
+  "type": "chapter",
+  "year": 2018,
+  "authors": "E. Viveros-Villada, F. C. Gómez-Meneses, D. Mayorca-Torres",
+  "title": "I Muestra de proyectos de Mecatrónica y Automatización 2016",
+  "venue": "Experiencias de capacidad científica, desarrollo tecnológico e innovación… Editorial UNIMAR. ISBN 978-958-56599-7-1, 177–181",
+  "doi": null,
+  "url": null,
+  "metrics": null,
+  "topics": [
+   "iot",
+   "education"
+  ],
+  "lang": "es"
+ },
+ {
+  "id": "chapter-2018-prototipo-de-robot-de-b-squeda-basado-en",
+  "type": "chapter",
+  "year": 2018,
+  "authors": "D. Mayorca-Torres et al.",
+  "title": "Prototipo de robot de búsqueda basado en Arduino y Raspberry Pi 3",
+  "venue": "Una oportunidad para la divulgación de la investigación formativa… Editorial UNIMAR. ISBN 978-958-56599-0-2, 855–867",
+  "doi": null,
+  "url": null,
+  "metrics": null,
+  "topics": [
+   "iot",
+   "education"
+  ],
+  "lang": "es"
+ },
+ {
+  "id": "chapter-2018-reconocimiento-de-part-culas-en-un-cauda",
+  "type": "chapter",
+  "year": 2018,
+  "authors": "D. Mayorca-Torres et al.",
+  "title": "Reconocimiento de partículas en un caudal por medio de señales acústicas",
+  "venue": "Una oportunidad para la divulgación de la investigación formativa y la formación para la investigación. Editorial UNIMAR. ISBN 978-958-56599-0-2, 827–841",
+  "doi": null,
+  "url": null,
+  "metrics": null,
+  "topics": [
+   "biosignals",
+   "education"
+  ],
+  "lang": "es"
+ },
+ {
+  "id": "chapter-2018-sistema-de-escaneo-3d-mediante-iluminaci",
+  "type": "chapter",
+  "year": 2018,
+  "authors": "D. Mayorca-Torres et al.",
+  "title": "Sistema de escaneo 3D mediante iluminación estructurada de piezas tridimensionales para uso industrial",
+  "venue": "Una oportunidad para la divulgación de la investigación formativa… Editorial UNIMAR. ISBN 978-958-56599-0-2, 869–874",
+  "doi": null,
+  "url": null,
+  "metrics": null,
+  "topics": [
+   "vision",
+   "education"
+  ],
+  "lang": "es"
+ },
+ {
+  "id": "chapter-2018-vinculaci-n-del-programa-ingenier-a-meca",
+  "type": "chapter",
+  "year": 2018,
+  "authors": "F. C. Gómez-Meneses, D. Mayorca-Torres, E. Viveros-Villada",
+  "title": "Vinculación del programa Ingeniería Mecatrónica de la Universidad Mariana a la Red Nacional de Ingeniería Mecatrónica y Automática",
+  "venue": "Experiencias de capacidad científica, desarrollo tecnológico e innovación en los grupos de investigación de la Facultad de Ingeniería. Editorial UNIMAR. ISBN 978-958-56599-7-1, 199–202",
+  "doi": null,
+  "url": null,
+  "metrics": null,
+  "topics": [
+   "iot",
+   "education"
+  ],
+  "lang": "es"
+ },
+ {
+  "id": "journal-2018-revisi-n-de-modelos-matem-ticos-aplicado",
+  "type": "journal",
+  "year": 2018,
+  "authors": "N. Muñoz-Cerón, B. Rosero-Londoño, D. Mayorca-Torres",
+  "title": "Revisión de modelos matemáticos aplicados al control y la simulación del proceso de fermentación",
+  "venue": "Revista I+T+C Investigación, Tecnología y Ciencia, 12, 20–28",
+  "doi": null,
+  "url": "http://www.unicomfacauca.edu.co/revista/?q=node/284",
+  "metrics": null,
+  "topics": [
+   "agro"
+  ],
+  "lang": "es"
+ },
+ {
+  "id": "technical-2018-curso-de-corta-duraci-n-dictado-herramie",
+  "type": "technical",
+  "year": 2018,
+  "authors": "D. Mayorca-Torres",
+  "title": "Curso de corta duración dictado: Herramientas computacionales aplicadas al procesamiento de imágenes y Machine Learning (2 semanas)",
+  "venue": "Perfeccionamiento docente, Universidad Mariana",
+  "doi": null,
+  "url": null,
+  "metrics": null,
+  "topics": [
+   "education",
+   "vision"
+  ],
+  "lang": "es"
+ },
+ {
+  "id": "technical-2018-informe-de-investigaci-n-construcci-n-de",
+  "type": "technical",
+  "year": 2018,
+  "authors": "D. Mayorca-Torres",
+  "title": "Informe de investigación: construcción de un sistema de conteo y de monitoreo de tráfico vehicular mediante técnicas de visión por computador",
+  "venue": "Universidad Mariana (con J. A. Chamorro-Enríquez)",
+  "doi": null,
+  "url": null,
+  "metrics": null,
+  "topics": [
+   "vision"
+  ],
+  "lang": "es"
+ },
+ {
+  "id": "technical-2018-red-de-conocimiento-especializado-rama-e",
+  "type": "technical",
+  "year": 2018,
+  "authors": "D. Mayorca-Torres",
+  "title": "Red de conocimiento especializado: Rama Estudiantil IEEE de la Universidad Mariana (creada el 25 de julio de 2018)",
+  "venue": "IEEE · Universidad Mariana",
+  "doi": null,
+  "url": null,
+  "metrics": null,
+  "topics": [
+   "education"
+  ],
+  "lang": "es"
+ },
+ {
+  "id": "book-2017-investigaci-n-al-centro-ciencia-tecnolog",
+  "type": "book",
+  "year": 2017,
+  "authors": "D. Mayorca-Torres (comp./colab.)",
+  "title": "Investigación al centro: ciencia, tecnología e innovación en la Universidad Mariana",
+  "venue": "Editorial UNIMAR. ISBN 978-958-56273-9-0",
+  "doi": null,
+  "url": null,
+  "metrics": null,
+  "topics": [
+   "education"
+  ],
+  "lang": "es"
+ },
+ {
+  "id": "chapter-2017-dise-o-y-construcci-n-de-prototipo-para",
+  "type": "chapter",
+  "year": 2017,
+  "authors": "D. Mayorca-Torres, K. V. Muñoz, F. C. Gómez-Meneses",
+  "title": "Diseño y construcción de prototipo para la clasificación de lulo, Solanum sp., mediante técnicas de visión artificial y automatización",
+  "venue": "Investigación al centro: ciencia, tecnología e innovación en la Universidad Mariana. Editorial UNIMAR. ISBN 978-958-56273-9-0, 431–445",
+  "doi": null,
+  "url": null,
+  "metrics": null,
+  "topics": [
+   "vision",
+   "iot",
+   "agro"
+  ],
+  "lang": "es"
+ },
+ {
+  "id": "chapter-2017-dise-o-y-construcci-n-de-una-banda-mec-n",
+  "type": "chapter",
+  "year": 2017,
+  "authors": "A. F. Coral, S. Silva, D. Mayorca-Torres, F. C. Gómez-Meneses",
+  "title": "Diseño y construcción de una banda mecánica para la selección de objetos de color",
+  "venue": "Investigación al centro… Editorial UNIMAR. ISBN 978-958-56273-9-0, 413–428",
+  "doi": null,
+  "url": null,
+  "metrics": null,
+  "topics": [
+   "vision",
+   "iot"
+  ],
+  "lang": "es"
+ },
+ {
+  "id": "chapter-2017-prototipo-para-la-selecci-n-y-clasificac",
+  "type": "chapter",
+  "year": 2017,
+  "authors": "D. Mayorca-Torres, H. I. Bolaños, A. Quintero-Cabrera, J. M. Jojoa",
+  "title": "Prototipo para la selección y clasificación de piedras preciosas usando técnicas de visión artificial",
+  "venue": "Investigación al centro… Editorial UNIMAR. ISBN 978-958-56273-9-0, 397–412",
+  "doi": null,
+  "url": null,
+  "metrics": null,
+  "topics": [
+   "vision",
+   "iot"
+  ],
+  "lang": "es"
+ },
+ {
+  "id": "chapter-2017-prototipo-veh-culo-controlado-por-visi-n",
+  "type": "chapter",
+  "year": 2017,
+  "authors": "D. Mayorca-Torres, J. Chamorro-Enríquez",
+  "title": "Prototipo vehículo controlado por visión artificial",
+  "venue": "Investigación al centro… Editorial UNIMAR. ISBN 978-958-56273-9-0, 263–277",
+  "doi": null,
+  "url": null,
+  "metrics": null,
+  "topics": [
+   "vision",
+   "iot"
+  ],
+  "lang": "es"
+ },
+ {
+  "id": "journal-2017-reconstrucci-n-de-objetos-3d-con-simetr",
+  "type": "journal",
+  "year": 2017,
+  "authors": "D. Mayorca-Torres, A. López-Rubio",
+  "title": "Reconstrucción de objetos 3D con simetría axial a partir de triangulación láser",
+  "venue": "Revista UNIMAR, 34 · Registrado en CvLAC como «Reconstrucción de un objeto rotado mediante uso de técnica de triangulación láser»",
+  "doi": null,
+  "url": "https://revistas.umariana.edu.co/index.php/unimar/article/view/1537",
+  "metrics": null,
+  "topics": [
+   "vision"
+  ],
+  "lang": "es"
+ },
+ {
+  "id": "proceedings-2017-an-lisis-de-morfolog-a-y-distribuci-n-de",
+  "type": "proceedings",
+  "year": 2017,
+  "authors": "D. Mayorca-Torres, E. Viveros, A. López",
+  "title": "Análisis de morfología y distribución de presiones de la huella plantar para el diseño de calzado en pacientes con diabetes mellitus",
+  "venue": "Memorias del I Congreso Internacional de Bioingeniería y Sistemas Inteligentes de Rehabilitación. Abya-Yala (Ecuador). ISBN 978-9978-10-302-9, 275–285",
+  "doi": null,
+  "url": "https://www.researchgate.net/publication/326412079",
+  "metrics": null,
+  "topics": [
+   "vision",
+   "biomech"
+  ],
+  "lang": "es"
+ },
+ {
+  "id": "proceedings-2017-control-predictivo-sujeto-a-restriccione",
+  "type": "proceedings",
+  "year": 2017,
+  "authors": "H. Guerrero, D. Mayorca-Torres, J. Chamorro-Enríquez, F. C. Gómez-Meneses",
+  "title": "Control predictivo sujeto a restricciones de un motor DC presente en un exoesqueleto de miembro inferior",
+  "venue": "Memorias del I Congreso Internacional de Bioingeniería y Sistemas Inteligentes de Rehabilitación. Abya-Yala (Ecuador). ISBN 978-9978-10-302-9, 227–237",
+  "doi": null,
+  "url": "https://www.researchgate.net/publication/327108779",
+  "metrics": null,
+  "topics": [
+   "ai",
+   "iot",
+   "biomech"
+  ],
+  "lang": "es"
+ },
+ {
+  "id": "proceedings-2017-sistema-autom-tico-de-monitoreo-de-tr-fi",
+  "type": "proceedings",
+  "year": 2017,
+  "authors": "D. Mayorca-Torres, H. Guerrero, E. Viveros",
+  "title": "Sistema automático de monitoreo de tráfico vehicular mediante técnicas de visión artificial",
+  "venue": "Investigaciones en computación, informática y educación (III CACIED). ISBN 978-958-8958-39-2",
+  "doi": null,
+  "url": "http://grias.udenar.edu.co/cacied/tablas/LIBRO_RESUMENES_CACIED_2017.pdf",
+  "metrics": null,
+  "topics": [
+   "vision",
+   "education"
+  ],
+  "lang": "es"
+ },
+ {
+  "id": "software-2017-stamp-vision-sistema-de-an-lisis-de-huel",
+  "type": "software",
+  "year": 2017,
+  "authors": "D. Mayorca-Torres",
+  "title": "STAMP VISION – sistema de análisis de huella plantar",
+  "venue": "Software registrado en CvLAC (MinCiencias)",
+  "doi": null,
+  "url": null,
+  "metrics": null,
+  "topics": [
+   "vision",
+   "biomech"
+  ],
+  "lang": "es"
+ },
+ {
+  "id": "journal-2016-digital-image-processing-techniques-appl",
+  "type": "journal",
+  "year": 2016,
+  "authors": "F. J. Buchelly, D. Mayorca, V. Ballarín, J. Pastore",
+  "title": "Digital image processing techniques applied to pressure analysis and morphological features extraction in footprints",
+  "venue": "Journal of Physics: Conference Series (IOP), 705(1), 012020. Scopus",
+  "doi": "10.1088/1742-6596/705/1/012020",
+  "url": null,
+  "metrics": null,
+  "topics": [
+   "vision"
+  ],
+  "lang": "en"
+ },
+ {
+  "id": "proceedings-2016-dise-o-de-un-sistema-de-visi-n-por-compu",
+  "type": "proceedings",
+  "year": 2016,
+  "authors": "D. Mayorca-Torres, E. Viveros",
+  "title": "Diseño de un sistema de visión por computador en tiempo real para la determinación de características morfológicas y movilidad de esperma humano",
+  "venue": "Memorias CICI 2016, Universidad de los Llanos. ISBN 978-958-8927-23-7, 1–6",
+  "doi": null,
+  "url": "http://cici.unillanos.edu.co/media2016/memorias/CICI_2016_paper_156.pdf",
+  "metrics": null,
+  "topics": [
+   "vision"
+  ],
+  "lang": "es"
+ },
+ {
+  "id": "prototype-2012-software-de-an-lisis-de-morfolog-a-conce",
+  "type": "prototype",
+  "year": 2012,
+  "authors": "D. Mayorca-Torres",
+  "title": "Software de análisis de morfología, concentración y movilidad espermática",
+  "venue": "Prototipo industrial registrado en CvLAC (MinCiencias)",
+  "doi": null,
+  "url": null,
+  "metrics": null,
+  "topics": [
+   "biosignals",
+   "biomech"
+  ],
+  "lang": "es"
+ },
+ {
+  "id": "prototype-2011-baropod-grafo-computarizado",
+  "type": "prototype",
+  "year": 2011,
+  "authors": "D. Mayorca-Torres",
+  "title": "Baropodógrafo computarizado",
+  "venue": "Prototipo industrial registrado en CvLAC (MinCiencias)",
+  "doi": null,
+  "url": null,
+  "metrics": null,
+  "topics": [
+   "biosignals",
+   "biomech"
+  ],
+  "lang": "es"
+ }
+]

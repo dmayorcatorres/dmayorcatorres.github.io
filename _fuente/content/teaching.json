@@ -1,0 +1,100 @@
+{
+ "intro": {
+  "es": "He enseñado desde las matemáticas y la física básicas hasta el aprendizaje automático y el razonamiento automático en un máster internacional. En todos los niveles busco lo mismo: que los estudiantes formulen buenos problemas y construyan soluciones que funcionen fuera del aula.",
+  "en": "I have taught everything from foundational mathematics and physics to machine learning and automated reasoning in an international master’s programme. At every level I aim for the same thing: that students frame good problems and build solutions that work beyond the classroom."
+ },
+ "appointments": [
+  {
+   "years": "2016–",
+   "org": "Universidad Mariana (Colombia)",
+   "es": "Profesor investigador, Ingeniería Mecatrónica",
+   "en": "Research professor, Mechatronics Engineering"
+  },
+  {
+   "years": "2022–",
+   "org": "Universidad Internacional de La Rioja — UNIR (España)",
+   "es": "Profesor del Máster en Inteligencia Artificial y del Grado en Ciencia de Datos (511,5 horas certificadas, 2022–2025)",
+   "en": "Lecturer, Master’s in Artificial Intelligence and BSc in Data Science (511.5 certified hours, 2022–2025)"
+  },
+  {
+   "years": "2024–2025",
+   "org": "Universidad Cooperativa de Colombia",
+   "es": "Profesor de posgrado (vinculación por horas): docencia de posgrado y diseño de asignaturas",
+   "en": "Graduate lecturer (hourly appointment): graduate teaching and course design"
+  },
+  {
+   "years": "2024",
+   "org": "Talento Tech (MinTIC) · Universidad Tecnológica de Pereira",
+   "es": "Ejecutor técnico del bootcamp de Inteligencia Artificial, cohortes 5 y 8",
+   "en": "Technical lead, Artificial Intelligence bootcamp, cohorts 5 and 8"
+  },
+  {
+   "years": "2019–2020",
+   "org": "Corporación Universitaria Autónoma de Nariño",
+   "es": "Profesor investigador, Ingeniería Informática",
+   "en": "Research professor, Computer Engineering"
+  }
+ ],
+ "courses": {
+  "es": [
+   "Aprendizaje automático",
+   "Razonamiento y planificación automática",
+   "Tratamiento de datos",
+   "Procesamiento de imágenes",
+   "Programación avanzada",
+   "Algoritmos y programación",
+   "Ingeniería de software",
+   "Aplicaciones mecatrónicas en IoT",
+   "Metodología de la investigación",
+   "Cálculo diferencial, integral y multivariable",
+   "Álgebra lineal",
+   "Ecuaciones diferenciales",
+   "Física del movimiento",
+   "Electromagnetismo y ondas",
+   "Termodinámica"
+  ],
+  "en": [
+   "Machine learning",
+   "Automated reasoning and planning",
+   "Data processing",
+   "Image processing",
+   "Advanced programming",
+   "Algorithms and programming",
+   "Software engineering",
+   "Mechatronic IoT applications",
+   "Research methods",
+   "Differential, integral and multivariable calculus",
+   "Linear algebra",
+   "Differential equations",
+   "Mechanics",
+   "Electromagnetism and waves",
+   "Thermodynamics"
+  ]
+ },
+ "content_authoring": [
+  {
+   "years": "2025",
+   "org": "Florida Global University (EE. UU. / USA)",
+   "es": "Autor de contenidos académicos – Ciencia de Datos: curso completo de educación continua (guiones de vídeo, ejercicios, cuestionarios y lecturas)",
+   "en": "Academic content author – Data Science: full continuing-education course (video scripts, exercises, quizzes and readings)"
+  },
+  {
+   "years": "2024",
+   "org": "UNIR (España / Spain)",
+   "es": "Coautor de contenidos – Tratamiento de Datos (6 ECTS), Grado en Ciencia de Datos: materiales, presentaciones, clases grabadas y bancos de preguntas",
+   "en": "Content co-author – Data Processing (6 ECTS), BSc in Data Science: materials, slides, recorded lectures and question banks"
+  },
+  {
+   "years": "2024",
+   "org": "Universidad Digital Europea (UNIPRO)",
+   "es": "Autor de contenidos del Grado en Ciencia de Datos",
+   "en": "Content author, BSc in Data Science"
+  },
+  {
+   "years": "2021",
+   "org": "SDAS Group",
+   "es": "Beca de investigación: materiales académicos, programación avanzada en Python y formación virtual",
+   "en": "Research fellowship: academic materials, advanced Python programming and online training"
+  }
+ ]
+}

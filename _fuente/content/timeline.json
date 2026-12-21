@@ -1,0 +1,303 @@
+[
+ {
+  "start": "2026",
+  "end": null,
+  "kind": "leadership",
+  "now": true,
+  "es": {
+   "title": "Jefe de Infraestructura Tecnológica y Sistemas de Información",
+   "org": "Universidad Mariana",
+   "text": "Inicio de una nueva etapa dedicada a la estrategia, la infraestructura y los sistemas de información de una institución de educación superior."
+  },
+  "en": {
+   "title": "Head of Technology Infrastructure and Information Systems",
+   "org": "Universidad Mariana",
+   "text": "A new stage focused on the strategy, infrastructure and information systems of a higher-education institution."
+  }
+ },
+ {
+  "start": "2026",
+  "end": null,
+  "kind": "education",
+  "es": {
+   "title": "Doctorado en TIC con Mención Internacional — Sobresaliente",
+   "org": "Universidad de Granada (España)",
+   "text": "Defensa doctoral el 21 de julio de 2026 y ponencia en AIBB 2026 (Granada). Título en trámite."
+  },
+  "en": {
+   "title": "PhD in ICT with International Mention — highest grade",
+   "org": "University of Granada (Spain)",
+   "text": "Doctoral defence on 21 July 2026 and talk at AIBB 2026 (Granada). Degree certificate in process."
+  }
+ },
+ {
+  "start": "2026",
+  "end": null,
+  "kind": "research",
+  "es": {
+   "title": "Estancia académica en la Universidad de Granada (22–24 de julio)",
+   "org": "Grupo de Gráficos por Computador y Realidad Virtual, Departamento de Lenguajes y Sistemas Informáticos · anfitrión: Dr. Alejandro J. León-Salas",
+   "text": "Presentación de avances del proyecto INTI3-217, intercambio metodológico en IA y visitas a laboratorios de investigación."
+  },
+  "en": {
+   "title": "Academic stay at the University of Granada (22–24 July)",
+   "org": "Computer Graphics and Virtual Reality Group, Department of Software Engineering · host: Dr. Alejandro J. León-Salas",
+   "text": "Presentation of INTI3-217 progress, methodological exchange in AI and visits to research labs."
+  }
+ },
+ {
+  "start": "2025",
+  "end": null,
+  "kind": "research",
+  "es": {
+   "title": "Investigador principal del proyecto INTI3-217",
+   "org": "GRIM UNIMAR · Universidad Mariana",
+   "text": "Arquitectura de aprendizaje profundo multimodal para la reconstrucción no invasiva de imágenes electrocardiográficas."
+  },
+  "en": {
+   "title": "Principal investigator, project INTI3-217",
+   "org": "GRIM UNIMAR · Universidad Mariana",
+   "text": "Multimodal deep-learning architecture for non-invasive electrocardiographic imaging reconstruction."
+  }
+ },
+ {
+  "start": "2025",
+  "end": "2025",
+  "kind": "research",
+  "es": {
+   "title": "Estancia de investigación doctoral (30 de mayo – 30 de junio, 40 h/semana)",
+   "org": "Facultad de Computación, Mohammed VI Polytechnic University — UM6P, Benguerir (Marruecos) · anfitrión: Dr. Diego H. Peluffo-Ordóñez",
+   "text": "Estudio comparativo de arquitecturas de aprendizaje profundo 1D para ECGI y estrategia de datos sintéticos. Resultados: ponencia en SDAS Group (10-06-2025), documento de trabajo y artículos en Biomedical Signal Processing and Control, Medical & Biological Engineering & Computing y SN Computer Science."
+  },
+  "en": {
+   "title": "Doctoral research stay (30 May – 30 June, 40 h/week)",
+   "org": "College of Computing, Mohammed VI Polytechnic University — UM6P, Benguerir (Morocco) · host: Dr. Diego H. Peluffo-Ordóñez",
+   "text": "Comparative study of 1D deep-learning architectures for ECGI and a synthetic-data strategy. Outputs: SDAS Group talk (10 June 2025), a working paper and papers in Biomedical Signal Processing and Control, Medical & Biological Engineering & Computing and SN Computer Science."
+  }
+ },
+ {
+  "start": "2024",
+  "end": "2024",
+  "kind": "teaching",
+  "es": {
+   "title": "Ejecutor técnico del bootcamp de Inteligencia Artificial",
+   "org": "Talento Tech (MinTIC) · Universidad Tecnológica de Pereira",
+   "text": "Formación intensiva en IA para las cohortes 5 y 8 de la Región Cauca–Nariño: clases, tutorías, proyectos y hackathons."
+  },
+  "en": {
+   "title": "Technical lead, Artificial Intelligence bootcamp",
+   "org": "Talento Tech (Colombian ICT Ministry) · Universidad Tecnológica de Pereira",
+   "text": "Intensive AI training for cohorts 5 and 8 in the Cauca–Nariño region: classes, mentoring, projects and hackathons."
+  }
+ },
+ {
+  "start": "2024",
+  "end": null,
+  "kind": "recognition",
+  "es": {
+   "title": "Investigador Sénior y par evaluador",
+   "org": "MinCiencias (Colombia)",
+   "text": "Reconocimiento en la Convocatoria 957 de 2024."
+  },
+  "en": {
+   "title": "Senior Researcher and peer reviewer",
+   "org": "MinCiencias (Colombia)",
+   "text": "Recognition in national call 957 of 2024."
+  }
+ },
+ {
+  "start": "2023",
+  "end": null,
+  "kind": "innovation",
+  "es": {
+   "title": "Patente de invención concedida",
+   "org": "Superintendencia de Industria y Comercio",
+   "text": "«Equipo para la enseñanza de la cinemática», titularidad de la Universidad Mariana."
+  },
+  "en": {
+   "title": "Invention patent granted",
+   "org": "Superintendence of Industry and Commerce (Colombia)",
+   "text": "“Equipment for teaching kinematics”, owned by Universidad Mariana."
+  }
+ },
+ {
+  "start": "2022",
+  "end": null,
+  "kind": "teaching",
+  "es": {
+   "title": "Profesor del Máster en Inteligencia Artificial",
+   "org": "Universidad Internacional de La Rioja (UNIR, España)",
+   "text": "Docencia virtual, dirección de trabajos fin de máster y participación en tribunales."
+  },
+  "en": {
+   "title": "Lecturer, Master’s in Artificial Intelligence",
+   "org": "Universidad Internacional de La Rioja (UNIR, Spain)",
+   "text": "Online teaching, master’s thesis supervision and examination panels."
+  }
+ },
+ {
+  "start": "2021",
+  "end": "2023",
+  "kind": "research",
+  "es": {
+   "title": "Investigador principal: modelo 3D de la actividad eléctrica del corazón",
+   "org": "Universidad Mariana · Universidad de Granada · SDAS Group",
+   "text": "Origen de la línea de investigación en imagen electrocardiográfica."
+  },
+  "en": {
+   "title": "Principal investigator: 3D model of cardiac electrical activity",
+   "org": "Universidad Mariana · University of Granada · SDAS Group",
+   "text": "The starting point of the electrocardiographic imaging research line."
+  }
+ },
+ {
+  "start": "2017",
+  "end": "2019",
+  "kind": "education",
+  "es": {
+   "title": "Maestría en Ingeniería Computacional — tesis meritoria",
+   "org": "Universidad de Caldas",
+   "text": "Análisis de la marcha con sensores ópticos e inerciales."
+  },
+  "en": {
+   "title": "MSc in Computational Engineering — thesis with distinction",
+   "org": "Universidad de Caldas",
+   "text": "Gait analysis with optical and inertial sensors."
+  }
+ },
+ {
+  "start": "2016",
+  "end": null,
+  "kind": "teaching",
+  "es": {
+   "title": "Profesor investigador de Ingeniería Mecatrónica",
+   "org": "Universidad Mariana",
+   "text": "Docencia en ciencias básicas, programación, procesamiento de imágenes y aprendizaje automático; investigación en el grupo GRIM UNIMAR."
+  },
+  "en": {
+   "title": "Research professor, Mechatronics Engineering",
+   "org": "Universidad Mariana",
+   "text": "Teaching in mathematics, physics, programming, image processing and machine learning; research in the GRIM UNIMAR group."
+  }
+ },
+ {
+  "start": "2016",
+  "end": "2019",
+  "kind": "leadership",
+  "es": {
+   "title": "Coordinador de internacionalización",
+   "org": "Ingeniería Mecatrónica · Universidad Mariana",
+   "text": "Movilidad académica, encuentros binacionales Colombia–Ecuador, tres simposios internacionales y congresos CIBSIR."
+  },
+  "en": {
+   "title": "Internationalization coordinator",
+   "org": "Mechatronics Engineering · Universidad Mariana",
+   "text": "Academic mobility, Colombia–Ecuador binational meetings, three international symposia and the CIBSIR congresses."
+  }
+ },
+ {
+  "start": "2011",
+  "end": "2015",
+  "kind": "industry",
+  "es": {
+   "title": "Coordinador científico y gerente de proyectos tecnológicos",
+   "org": "Trace Technologies (Lausana, Suiza) · Kawara Solutions (Colombia)",
+   "text": "Modelos matemáticos y algoritmos en tiempo real para tecnología deportiva vestible; coordinación de equipos interdisciplinarios entre Suiza y Colombia."
+  },
+  "en": {
+   "title": "Scientific coordinator and technology project manager",
+   "org": "Trace Technologies (Lausanne, Switzerland) · Kawara Solutions (Colombia)",
+   "text": "Mathematical models and real-time algorithms for wearable sports technology; coordination of interdisciplinary teams across Switzerland and Colombia."
+  }
+ },
+ {
+  "start": "2012",
+  "end": "2013",
+  "kind": "education",
+  "es": {
+   "title": "Especialización en Gerencia de Proyectos",
+   "org": "Universidad del Cauca",
+   "text": ""
+  },
+  "en": {
+   "title": "Specialization in Project Management",
+   "org": "Universidad del Cauca",
+   "text": ""
+  }
+ },
+ {
+  "start": "2004",
+  "end": "2011",
+  "kind": "education",
+  "es": {
+   "title": "Ingeniería Física — mención de honor",
+   "org": "Universidad del Cauca",
+   "text": "Primer sistema propio de visión por computador aplicado a la salud: análisis de la huella plantar en pacientes con diabetes."
+  },
+  "en": {
+   "title": "Engineering Physics — honourable mention",
+   "org": "Universidad del Cauca",
+   "text": "First computer-vision system applied to health: plantar footprint analysis for patients with diabetes."
+  }
+ },
+ {
+  "start": "2012",
+  "end": "2014",
+  "kind": "research",
+  "es": {
+   "title": "Investigador, Grupo de Óptica y Láser (GOL)",
+   "org": "Universidad del Cauca, Popayán",
+   "text": "Mapas de probabilidad como perfiles de pronóstico de corto alcance para modelos climáticos, con bandas interespectrales y correlación orográfica."
+  },
+  "en": {
+   "title": "Researcher, Optics and Laser Group (GOL)",
+   "org": "Universidad del Cauca, Popayán",
+   "text": "Probability maps as short-range forecast profiles for climate models, using inter-spectral bands and orographic correlation."
+  }
+ },
+ {
+  "start": "2021",
+  "end": "2021",
+  "kind": "research",
+  "es": {
+   "title": "Beca de investigación",
+   "org": "SDAS Group",
+   "text": "Programación avanzada en Python, materiales académicos, optimización de código, control de versiones con GitLab, revisión por pares de contenidos y formación virtual."
+  },
+  "en": {
+   "title": "Research fellowship",
+   "org": "SDAS Group",
+   "text": "Advanced Python programming, academic materials, code optimization, GitLab version control, peer review of content and online training."
+  }
+ },
+ {
+  "start": "2019",
+  "end": "2020",
+  "kind": "teaching",
+  "es": {
+   "title": "Profesor investigador, Ingeniería Informática",
+   "org": "Corporación Universitaria Autónoma de Nariño · grupo SEDMATEC",
+   "text": "Cálculo, álgebra matricial y metodología de la investigación; aprendizaje automático para detección de arritmias."
+  },
+  "en": {
+   "title": "Research professor, Computer Engineering",
+   "org": "Corporación Universitaria Autónoma de Nariño · SEDMATEC group",
+   "text": "Calculus, matrix algebra and research methods; machine learning for arrhythmia detection."
+  }
+ },
+ {
+  "start": "2025",
+  "end": "2025",
+  "kind": "teaching",
+  "es": {
+   "title": "Autor de contenidos en Ciencia de Datos",
+   "org": "Florida Global University (EE. UU.) · UNIR y UNIPRO (2024)",
+   "text": "Diseño de cursos y materiales oficiales: guiones, ejercicios, cuestionarios, presentaciones y vídeos."
+  },
+  "en": {
+   "title": "Data Science content author",
+   "org": "Florida Global University (USA) · UNIR and UNIPRO (2024)",
+   "text": "Design of official courses and materials: scripts, exercises, quizzes, slides and videos."
+  }
+ }
+]

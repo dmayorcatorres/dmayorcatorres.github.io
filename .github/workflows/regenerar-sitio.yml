@@ -1,0 +1,36 @@
+# Regenera el sitio publicado a partir de _fuente/content y lo guarda en la rama main.
+# Úselo después de editar contenidos desde la web de GitHub: Actions → "Regenerar sitio" → Run workflow.
+# No cambia la configuración de GitHub Pages (sigue publicando desde main / raíz).
+name: Regenerar sitio
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+jobs:
+  regenerar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Generar el sitio en la raíz
+        run: python3 _fuente/tools/build.py --publish
+      - name: Verificar calidad (enlaces, SEO, datos sensibles)
+        run: python3 _fuente/tools/check_site.py .
+      - name: Guardar cambios
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet && echo "Sin cambios" && exit 0
+          git commit -m "Regenerar sitio desde _fuente/content"
+          git push
+      - name: Solicitar publicación en GitHub Pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" || echo "GitHub Pages publicará con el push."

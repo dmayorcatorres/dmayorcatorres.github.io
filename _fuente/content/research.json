@@ -1,0 +1,26 @@
+{
+  "intro": {
+    "es": "Mi investigación busca que los métodos computacionales —en especial el aprendizaje profundo— sean útiles, confiables y coherentes con la física de los problemas que abordan. La salud cardiovascular es hoy mi foco principal, y la ingeniería aplicada ha sido el terreno donde formé a decenas de estudiantes.",
+    "en": "My research aims to make computational methods, deep learning in particular, useful, trustworthy and consistent with the physics of the problems they address. Cardiovascular health is my main focus today, and applied engineering has been the ground on which I have trained dozens of students."
+  },
+  "lines": [
+    {"id": "ecgi", "topic": "ecgi", "primary": true,
+     "es": {"title": "Imagen electrocardiográfica y problemas inversos", "text": "Reconstrucción no invasiva de la actividad eléctrica del corazón con aprendizaje profundo: aumento de datos con modelos generativos (GAN condicionales, transformers), regularización informada por la física y la geometría, y comparación sistemática de arquitecturas."},
+     "en": {"title": "Electrocardiographic imaging and inverse problems", "text": "Non-invasive reconstruction of cardiac electrical activity with deep learning: data augmentation with generative models (conditional GANs, transformers), physics- and geometry-informed regularization, and systematic comparison of architectures."}},
+    {"id": "biosignals", "topic": "biosignals",
+     "es": {"title": "Señales biomédicas e IA para la salud", "text": "Procesamiento y clasificación de ECG, EEG y EMG: detección de arritmias, apoyo al diagnóstico de la enfermedad de Parkinson, adquisición de biopotenciales y sistemas de alerta temprana."},
+     "en": {"title": "Biomedical signals and AI for health", "text": "Processing and classification of ECG, EEG and EMG: arrhythmia detection, support for Parkinson’s disease diagnosis, biopotential acquisition and early-warning systems."}},
+    {"id": "vision", "topic": "vision",
+     "es": {"title": "Visión por computador y medición óptica", "text": "Desde el análisis de la huella plantar y la movilidad espermática hasta la correlación digital de imágenes, la captura de movimiento, el reconocimiento de lengua de señas y la percepción remota."},
+     "en": {"title": "Computer vision and optical measurement", "text": "From plantar footprint and sperm-motility analysis to digital image correlation, motion capture, sign-language recognition and remote sensing."}},
+    {"id": "biomech", "topic": "biomech",
+     "es": {"title": "Biomecánica y tecnologías de rehabilitación", "text": "Análisis de la marcha con sensores ópticos e inerciales, distribución de presiones plantares y dispositivos mecatrónicos de apoyo, como exoesqueletos de mano."},
+     "en": {"title": "Biomechanics and rehabilitation technologies", "text": "Gait analysis with optical and inertial sensors, plantar pressure distribution and assistive mechatronic devices such as hand exoskeletons."}},
+    {"id": "iot", "topic": "iot",
+     "es": {"title": "IoT, computación en el borde y sistemas embebidos", "text": "Arquitecturas IoT para educación e investigación, eficiencia de procesadores RISC-V y prototipos embebidos para el agro y la industria regional."},
+     "en": {"title": "IoT, edge computing and embedded systems", "text": "IoT architectures for education and research, RISC-V processor efficiency, and embedded prototypes for regional agriculture and industry."}}
+  ],
+  "collaborators": [
+    "Universidad de Granada (España)", "Mohammed VI Polytechnic University — UM6P (Marruecos / Morocco)", "SDAS Group (Smart Data Analysis Systems)", "Universidad Internacional de La Rioja — UNIR (España / Spain)", "Universidad de Caldas (Colombia)", "Universidad del Cauca (Colombia)", "Universidad Técnica del Norte (Ecuador)", "Corporación Universitaria Autónoma de Nariño (Colombia)"
+  ]
+}

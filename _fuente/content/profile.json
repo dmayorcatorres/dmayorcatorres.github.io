@@ -1,0 +1,315 @@
+{
+ "name": "Dagoberto Mayorca Torres",
+ "brand": "Dagoberto Mayorca",
+ "citation_name": "Mayorca-Torres, D.",
+ "site_url": "https://dagoberto-mayorca.com",
+ "email": "dmayorca@umariana.edu.co",
+ "location": {
+  "es": "Pasto, Nariño, Colombia",
+  "en": "Pasto, Nariño, Colombia"
+ },
+ "motto": {
+  "es": "Avanzar la ciencia · Conectar la tecnología · Inspirar la transformación",
+  "en": "Advancing science · Connecting technology · Inspiring transformation"
+ },
+ "current_role": {
+  "es": "Jefe de Infraestructura Tecnológica y Sistemas de Información",
+  "en": "Head of Technology Infrastructure and Information Systems",
+  "org": "Universidad Mariana",
+  "start": null,
+  "note": "Fecha de inicio pendiente de confirmar: actualizar 'start' (AAAA-MM) cuando se formalice."
+ },
+ "short_bio": {
+  "es": "Doctor en Tecnologías de la Información y la Comunicación por la Universidad de Granada. Investigo en inteligencia artificial aplicada a la salud y a la ingeniería, y lidero la infraestructura tecnológica y los sistemas de información de la Universidad Mariana.",
+  "en": "PhD in Information and Communication Technologies from the University of Granada. I research artificial intelligence for health and engineering, and I lead technology infrastructure and information systems at Universidad Mariana."
+ },
+ "profiles": [
+  {
+   "id": "orcid",
+   "label": "ORCID",
+   "url": "https://orcid.org/0000-0002-4342-0238",
+   "verify": true
+  },
+  {
+   "id": "cvlac",
+   "label": "CvLAC · MinCiencias",
+   "url": "https://scienti.minciencias.gov.co/cvlac/visualizador/generarCurriculoCv.do?cod_rh=0000000555"
+  },
+  {
+   "id": "scholar",
+   "label": "Google Scholar",
+   "url": "https://scholar.google.com/scholar?q=%22Mayorca-Torres%22",
+   "verify": true
+  },
+  {
+   "id": "researchgate",
+   "label": "ResearchGate",
+   "url": "",
+   "verify": true
+  },
+  {
+   "id": "linkedin",
+   "label": "LinkedIn",
+   "url": "",
+   "verify": true
+  },
+  {
+   "id": "github",
+   "label": "GitHub",
+   "url": "https://github.com/dmayorcatorres"
+  }
+ ],
+ "knows_about": [
+  "Artificial intelligence",
+  "Deep learning",
+  "Electrocardiographic imaging",
+  "Inverse problems",
+  "Biomedical signal processing",
+  "Computer vision",
+  "Computational engineering",
+  "IT governance",
+  "Digital transformation",
+  "Information systems"
+ ],
+ "education": [
+  {
+   "years": "2021–2026",
+   "degree": {
+    "es": "Doctorado en Tecnologías de la Información y la Comunicación, con Mención Internacional",
+    "en": "PhD in Information and Communication Technologies, International Mention"
+   },
+   "org": "Universidad de Granada",
+   "country": {
+    "es": "España",
+    "en": "Spain"
+   },
+   "detail": {
+    "es": "Tesis doctoral (título original) «Non-invasive ECG Imaging (ECGI) with Deep Learning: data augmentation and physics-geometry regularization», dirigida por el Dr. Alejandro J. León-Salas y el Dr. Diego H. Peluffo-Ordóñez. Defendida el 21 de julio de 2026 con calificación Sobresaliente. Título en trámite.",
+    "en": "Thesis “Non-invasive ECG Imaging (ECGI) with Deep Learning: data augmentation and physics-geometry regularization”, supervised by Dr. Alejandro J. León-Salas and Dr. Diego H. Peluffo-Ordóñez. Defended on 21 July 2026 with the highest grade (Sobresaliente). Degree certificate in process."
+   }
+  },
+  {
+   "years": "2017–2019",
+   "degree": {
+    "es": "Maestría en Ingeniería Computacional",
+    "en": "MSc in Computational Engineering"
+   },
+   "org": "Universidad de Caldas",
+   "country": {
+    "es": "Colombia",
+    "en": "Colombia"
+   },
+   "detail": {
+    "es": "Tesis meritoria: «Sistema computacional de apoyo para la identificación de alteraciones de la marcha en rodilla basado en el uso de sensores ópticos y técnicas de procesamiento de señales». Directores: Dr. J. César Caicedo-Eraso y Dr. Diego H. Peluffo-Ordóñez.",
+    "en": "Thesis with distinction: “Sistema computacional de apoyo para la identificación de alteraciones de la marcha en rodilla basado en el uso de sensores ópticos y técnicas de procesamiento de señales” (computational support system for identifying knee gait alterations using optical sensors and signal processing). Supervisors: Dr. J. César Caicedo-Eraso and Dr. Diego H. Peluffo-Ordóñez."
+   }
+  },
+  {
+   "years": "2012–2013",
+   "degree": {
+    "es": "Especialización en Gerencia de Proyectos",
+    "en": "Postgraduate Specialization in Project Management"
+   },
+   "org": "Universidad del Cauca",
+   "country": {
+    "es": "Colombia",
+    "en": "Colombia"
+   },
+   "detail": {
+    "es": "Trabajo final: «Empresa prestadora de servicios en pedigrafía digital».",
+    "en": "Final project: “Empresa prestadora de servicios en pedigrafía digital” (digital podography service company)."
+   }
+  },
+  {
+   "years": "2004–2011",
+   "degree": {
+    "es": "Ingeniería Física (pregrado)",
+    "en": "BSc in Engineering Physics"
+   },
+   "org": "Universidad del Cauca",
+   "country": {
+    "es": "Colombia",
+    "en": "Colombia"
+   },
+   "detail": {
+    "es": "Trabajo de grado con mención de honor: «Diseño y construcción de un sistema óptico de análisis de distribución de presiones plantares para el diagnóstico de pie diabético mediante técnicas de visión por computador». Director: Dr. Leonairo Pencue-Fierro.",
+    "en": "Undergraduate thesis with honourable mention: “Diseño y construcción de un sistema óptico de análisis de distribución de presiones plantares para el diagnóstico de pie diabético mediante técnicas de visión por computador” (optical plantar-pressure analysis system for diabetic-foot diagnosis). Supervisor: Dr. Leonairo Pencue-Fierro."
+   }
+  }
+ ],
+ "languages": {
+  "es": "Español (lengua materna) · Inglés (buen dominio de lectura y escritura)",
+  "en": "Spanish (native) · English (good reading and writing proficiency)"
+ },
+ "recognitions": [
+  {
+   "year": "2026",
+   "es": "Tesis doctoral calificada Sobresaliente (máxima calificación), con Mención Internacional — Universidad de Granada (España)",
+   "en": "Doctoral thesis graded Sobresaliente (highest grade), International Mention — University of Granada (Spain)"
+  },
+  {
+   "year": "2024",
+   "es": "Investigador Sénior (IS) y par evaluador reconocido por MinCiencias, Convocatoria 957 de 2024: 7 productos de nuevo conocimiento y 26 de desarrollo tecnológico e innovación clasificados Top/A",
+   "en": "Senior Researcher (IS) and recognized peer reviewer, MinCiencias call 957/2024: 7 new-knowledge and 26 technology-development outputs rated Top/A"
+  },
+  {
+   "year": "2023",
+   "es": "Mención laureada y mención meritoria a trabajos de grado dirigidos — Universidad Mariana",
+   "en": "Summa and magna distinctions for supervised theses — Universidad Mariana"
+  },
+  {
+   "year": "2022",
+   "es": "Mención laureada a trabajo de grado dirigido — Universidad Mariana",
+   "en": "Summa distinction for a supervised thesis — Universidad Mariana"
+  },
+  {
+   "year": "2021",
+   "es": "Mención laureada y mención meritoria a trabajos de grado dirigidos — Universidad Mariana",
+   "en": "Summa and magna distinctions for supervised theses — Universidad Mariana"
+  },
+  {
+   "year": "2021",
+   "es": "«Mejor investigador — Certificado de mención de honor», SDAS Group (Smart Data Analysis Group), Ibarra (Ecuador)",
+   "en": "“Best researcher — honourable mention certificate”, SDAS Group, Ibarra (Ecuador)"
+  },
+  {
+   "year": "2020",
+   "es": "«Mejor investigador — Certificado internacional de productividad SDAS», SDAS Group, Ibarra (Ecuador)",
+   "en": "“Best researcher — SDAS international productivity certificate”, SDAS Group, Ibarra (Ecuador)"
+  },
+  {
+   "year": "2020",
+   "es": "«Mejor investigador de Ingeniería Mecatrónica — Reconocimiento a la investigación y uso eficiente de la biblioteca», Universidad Mariana",
+   "en": "“Best researcher in Mechatronics Engineering — recognition for research and efficient library use”, Universidad Mariana"
+  },
+  {
+   "year": "2020",
+   "es": "Mención meritoria a trabajo de grado dirigido — Universidad Mariana",
+   "en": "Magna distinction for a supervised thesis — Universidad Mariana"
+  },
+  {
+   "year": "2019",
+   "es": "Tesis de maestría meritoria — Universidad de Caldas (Manizales)",
+   "en": "Master’s thesis with distinction — Universidad de Caldas (Manizales)"
+  },
+  {
+   "year": "2019",
+   "es": "«Mejor investigador — Certificado internacional de productividad SDAS», SDAS Group, Ibarra (Ecuador)",
+   "en": "“Best researcher — SDAS international productivity certificate”, SDAS Group, Ibarra (Ecuador)"
+  },
+  {
+   "year": "2019",
+   "es": "«Mejor investigador de Ingeniería Mecatrónica — Reconocimiento a la investigación y uso eficiente de la biblioteca», Universidad Mariana",
+   "en": "“Best researcher in Mechatronics Engineering — recognition for research and efficient library use”, Universidad Mariana"
+  },
+  {
+   "year": "2018",
+   "es": "Convocatoria San Francisco de Asís: tercer lugar, mejor proyecto de investigación — Universidad Mariana",
+   "en": "San Francisco de Asís call: third place, best research project — Universidad Mariana"
+  },
+  {
+   "year": "2017",
+   "es": "«Mejor asesor — IV Exposición de proyectos de investigación», Centro de Investigaciones, Universidad Mariana",
+   "en": "“Best advisor — 4th research project exhibition”, Research Centre, Universidad Mariana"
+  },
+  {
+   "year": "2016",
+   "es": "«Mejor asesor — III Exposición de proyectos de investigación», Centro de Investigaciones, Universidad Mariana",
+   "en": "“Best advisor — 3rd research project exhibition”, Research Centre, Universidad Mariana"
+  },
+  {
+   "year": "2011",
+   "es": "Mención de honor al trabajo de grado «Sistema para análisis morfológico de la huella plantar en pacientes con Diabetes Mellitus» — Universidad del Cauca",
+   "en": "Honourable mention for the undergraduate thesis “System for morphological analysis of the plantar footprint in patients with diabetes mellitus” — Universidad del Cauca"
+  }
+ ],
+ "service": [
+  {
+   "es": "Revisor de artículos para Computers in Biology and Medicine (Elsevier)",
+   "en": "Reviewer for Computers in Biology and Medicine (Elsevier)"
+  },
+  {
+   "es": "Par evaluador de proyectos: MinCiencias; Fundación para la Promoción de la Investigación y la Tecnología (2025–2026); DGETI, México (2020)",
+   "en": "Project peer reviewer: MinCiencias; Foundation for the Promotion of Research and Technology (2025–2026); DGETI, Mexico (2020)"
+  },
+  {
+   "es": "Jurado de 67 trabajos de grado y fin de máster (UNIR, Universidad Mariana, Universidad de Caldas, Universidad del Cauca)",
+   "en": "Examiner for 67 bachelor’s and master’s theses (UNIR, Universidad Mariana, Universidad de Caldas, Universidad del Cauca)"
+  },
+  {
+   "es": "Fundador de la Rama Estudiantil IEEE de la Universidad Mariana (2018)",
+   "en": "Founder of the IEEE Student Branch at Universidad Mariana (2018)"
+  }
+ ],
+ "references": [
+  {
+   "name": "Alejandro J. León-Salas, PhD",
+   "role": {
+    "es": "Profesor, Departamento de Lenguajes y Sistemas Informáticos",
+    "en": "Professor, Department of Software Engineering and Computer Systems"
+   },
+   "org": "Universidad de Granada"
+  },
+  {
+   "name": "Diego H. Peluffo-Ordóñez, PhD",
+   "role": {
+    "es": "Profesor, Facultad de Computación",
+    "en": "Professor, College of Computing"
+   },
+   "org": "Mohammed VI Polytechnic University (UM6P)"
+  },
+  {
+   "name": "Xiomara Blanco Valencia, PhD",
+   "role": {
+    "es": "Docente investigadora, Escuela Superior de Ingeniería y Tecnología",
+    "en": "Faculty researcher, School of Engineering and Technology"
+   },
+   "org": "Universidad Internacional de La Rioja (UNIR)"
+  }
+ ],
+ "complementary": [
+  {
+   "years": "2016",
+   "es": "Cursos de corta duración, Unidad Virtual Unimar (febrero–junio y septiembre–noviembre de 2016) — Universidad Mariana",
+   "en": "Short courses, Unidad Virtual Unimar (February–June and September–November 2016) — Universidad Mariana"
+  }
+ ],
+ "cvlac": {
+  "areas": {
+   "es": [
+    "Hardware y arquitectura de computadores",
+    "Robótica y control automático",
+    "Ingeniería de sistemas y comunicaciones",
+    "Ingeniería médica",
+    "Tecnología médica de laboratorio (análisis de muestras, tecnologías para el diagnóstico)",
+    "Otras ingenierías y tecnologías"
+   ],
+   "en": [
+    "Computer hardware and architecture",
+    "Robotics and automatic control",
+    "Systems and communications engineering",
+    "Medical engineering",
+    "Medical laboratory technology (sample analysis, diagnostic technologies)",
+    "Other engineering and technologies"
+   ]
+  },
+  "lines": {
+   "es": [
+    "Automatización y control (activa)",
+    "Bioingeniería (activa)",
+    "Procesos productivos (activa)",
+    "Visión artificial (registrada como inactiva)"
+   ],
+   "en": [
+    "Automation and control (active)",
+    "Bioengineering (active)",
+    "Production processes (active)",
+    "Computer vision (registered as inactive)"
+   ]
+  }
+ },
+ "teaching_extra": {
+  "es": "Curso corto de capacitación docente dictado: «Herramientas computacionales aplicadas al procesamiento de imágenes y Machine Learning» (dos semanas, Universidad Mariana, 2018).",
+  "en": "Short faculty-development course taught: “Computational tools for image processing and machine learning” (two weeks, Universidad Mariana, 2018)."
+ }
+}

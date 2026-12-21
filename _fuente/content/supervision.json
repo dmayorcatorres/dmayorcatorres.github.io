@@ -1,0 +1,958 @@
+{
+ "supervision": [
+  {
+   "year": 2026,
+   "title": "Reconstrucción tomográfica sparse-view mediante una representación sinusoidal informada por el operador de Radon",
+   "role": "director",
+   "level": "master",
+   "institution": "Universidad Internacional de La Rioja, Máster Universitario en Ingeniería Matemática y Computación, España",
+   "honor": null
+  },
+  {
+   "year": 2026,
+   "title": "Sistema de diagnóstico de amortiguadores mediante Deep Learning en plataforma Edge Computing",
+   "role": "director",
+   "level": "master",
+   "institution": "Universidad Internacional de La Rioja, Máster Universitario en Ingeniería Matemática y Computación, España",
+   "honor": null
+  },
+  {
+   "year": 2026,
+   "title": "Simulación computacional del péndulo de Wilberforce: un estudio comparativo entre métodos numéricos tradicionales, PINNs y Q-PINNs",
+   "role": "director",
+   "level": "master",
+   "institution": "Universidad Internacional de La Rioja, Escuela Superior de Ingeniería y Tecnología, España",
+   "honor": null
+  },
+  {
+   "year": 2026,
+   "title": "Decisión asistida por inteligencia artificial en la autorización de importación de medicamentos en una agencia reguladora sanitaria",
+   "role": "director",
+   "level": "master",
+   "institution": "Universidad Internacional de La Rioja, Escuela Superior de Ingeniería y Tecnología, España",
+   "honor": null
+  },
+  {
+   "year": 2026,
+   "title": "Enfoque STEAM en la solución de sistemas de ecuaciones lineales del área de matemáticas en estudiantes de noveno grado",
+   "role": "director",
+   "level": "master",
+   "institution": "Universidad Mariana, Maestría en Pedagogía, Colombia",
+   "honor": null
+  },
+  {
+   "year": 2024,
+   "title": "Selección de un once ideal y de lanzadoras idóneas de penaltis en el fútbol",
+   "role": "director",
+   "level": "master",
+   "institution": "Universidad Internacional de La Rioja, Máster Universitario en Ingeniería Matemática y Computación, España",
+   "honor": null
+  },
+  {
+   "year": 2024,
+   "title": "Efectos de las vibraciones lineales según la razón de aspecto de las alas de un avión",
+   "role": "director",
+   "level": "master",
+   "institution": "Universidad Internacional de La Rioja, Máster Universitario en Ingeniería Matemática y Computación, España",
+   "honor": null
+  },
+  {
+   "year": 2024,
+   "title": "Desarrollo de sistema predictivo para respuesta temprana ante incidentes de ciberseguridad",
+   "role": "director",
+   "level": "master",
+   "institution": "Universidad Internacional de La Rioja, Máster Universitario en Inteligencia Artificial, España",
+   "honor": null
+  },
+  {
+   "year": 2024,
+   "title": "Detección de información visual sensible en redes sociales: un estudio comparativo de modelos convolucionales",
+   "role": "director",
+   "level": "master",
+   "institution": "Universidad Internacional de La Rioja, Máster Universitario en Inteligencia Artificial, España",
+   "honor": null
+  },
+  {
+   "year": 2024,
+   "title": "Desarrollo e implementación de un modelo de aprendizaje automático para la clasificación de sonidos subacuáticos en piscinas camaroneras captados por un hidrófono",
+   "role": "director",
+   "level": "master",
+   "institution": "Universidad Internacional de La Rioja, Máster Universitario en Inteligencia Artificial, España",
+   "honor": null
+  },
+  {
+   "year": 2024,
+   "title": "Comparativa de modelos de segmentación de gliomas en imágenes de resonancia magnética",
+   "role": "director",
+   "level": "master",
+   "institution": "Universidad Internacional de La Rioja, Máster Universitario en Inteligencia Artificial, España",
+   "honor": null
+  },
+  {
+   "year": 2024,
+   "title": "Desarrollo de un sistema de análisis deportivo basado en inteligencia artificial y visión por computador",
+   "role": "director",
+   "level": "master",
+   "institution": "Universidad Internacional de La Rioja, Máster Universitario en Inteligencia Artificial, España",
+   "honor": null
+  },
+  {
+   "year": 2023,
+   "title": "Análisis y pronóstico de la deserción de clientes en los servicios de telecomunicaciones de EMCALI utilizando modelos predictivos de riesgo",
+   "role": "director",
+   "level": "master",
+   "institution": "Universidad Icesi, Maestría en Ciencia de Datos, Cali, Colombia",
+   "honor": null
+  },
+  {
+   "year": 2022,
+   "title": "Integración de arquitecturas de redes neuronales convolucionales y recurrentes aplicadas al problema de electrocardiografía inversa",
+   "role": "codirector",
+   "level": "master",
+   "institution": "Universidad Internacional de La Rioja, Máster Universitario en Inteligencia Artificial, España",
+   "honor": null
+  },
+  {
+   "year": 2022,
+   "title": "Superresolución de imágenes empleando redes neuronales convolucionales difusas optimizadas con una estrategia evolutiva",
+   "role": "codirector",
+   "level": "master",
+   "institution": "Universidad Internacional de La Rioja, Máster Universitario en Inteligencia Artificial, Colombia",
+   "honor": null
+  },
+  {
+   "year": 2022,
+   "title": "Estudio comparativo de técnicas de Deep Learning para realizar diagnóstico dermatológico de lesiones pigmentadas",
+   "role": "codirector",
+   "level": "master",
+   "institution": "Universidad Internacional de La Rioja, Máster Universitario en Inteligencia Artificial, Colombia",
+   "honor": null
+  },
+  {
+   "year": 2022,
+   "title": "Estudio de caso de aumentación de datos usando redes neuronales profundas: Tipologías de construcción para bienes inmuebles",
+   "role": "codirector",
+   "level": "master",
+   "institution": "Universidad Internacional de La Rioja, Máster Universitario en Inteligencia Artificial, Colombia",
+   "honor": null
+  },
+  {
+   "year": 2022,
+   "title": "Comparativa de técnicas de aprendizaje automático y aprendizaje profundo para predicción de la calidad del aire",
+   "role": "codirector",
+   "level": "master",
+   "institution": "Universidad Internacional de La Rioja, Máster Universitario en Inteligencia Artificial, Colombia",
+   "honor": null
+  },
+  {
+   "year": 2025,
+   "title": "Desarrollo de un framework de Deep Learning para la clasificación precisa y eficiente de úlceras gastrointestinales",
+   "role": "director",
+   "level": "undergrad",
+   "institution": "Universidad Mariana, Colombia",
+   "honor": null
+  },
+  {
+   "year": 2025,
+   "title": "Sistema de alerta temprana en parámetros fisiológicos para el fortalecimiento de la seguridad del paciente",
+   "role": "director",
+   "level": "undergrad",
+   "institution": "Universidad Mariana, Colombia",
+   "honor": null
+  },
+  {
+   "year": 2025,
+   "title": "Estudio comparativo de métodos de representación de características de registros EEG y ECG orientados a la identificación de pacientes con estrés postraumático",
+   "role": "director",
+   "level": "undergrad",
+   "institution": "Universidad Mariana, Colombia",
+   "honor": null
+  },
+  {
+   "year": 2025,
+   "title": "Aplicativo software para la detección y medición de postura del ejercicio Curl de bíceps mediante técnicas de visión por computadora",
+   "role": "director",
+   "level": "undergrad",
+   "institution": "Universidad Mariana, Colombia",
+   "honor": null
+  },
+  {
+   "year": 2025,
+   "title": "Arquitectura de un modelo híbrido basado en redes neuronales convolucionales y atención espacial-espectral para la detección de tizón tardío (Phytophthora) en hojas de papa",
+   "role": "codirector",
+   "level": "undergrad",
+   "institution": "Universidad Mariana, Colombia",
+   "honor": null
+  },
+  {
+   "year": 2024,
+   "title": "Estudio comparativo de técnicas de Deep Learning en redes convolucionales (CNN) para el monitoreo de plagas y enfermedades asociadas a los cultivos de café",
+   "role": "codirector",
+   "level": "undergrad",
+   "institution": "Universidad Mariana, Colombia",
+   "honor": null
+  },
+  {
+   "year": 2024,
+   "title": "Implementación de una arquitectura para apoyo diagnóstico mediante la clasificación de imágenes termográficas estáticas empleando aprendizaje automático no supervisado, para la detección temprana del cáncer de mama",
+   "role": "codirector",
+   "level": "undergrad",
+   "institution": "Universidad Mariana, Colombia",
+   "honor": null
+  },
+  {
+   "year": 2022,
+   "title": "Modelo computacional para la reconstrucción no invasiva de la actividad cardiaca 3D",
+   "role": "director",
+   "level": "undergrad",
+   "institution": "Universidad Mariana, Colombia",
+   "honor": null
+  },
+  {
+   "year": 2022,
+   "title": "Construcción de un prototipo de banco de laboratorio de péndulo físico automatizado en el laboratorio de física de la Universidad Mariana",
+   "role": "director",
+   "level": "undergrad",
+   "institution": "Universidad Mariana, Colombia",
+   "honor": null
+  },
+  {
+   "year": 2022,
+   "title": "Construcción de un prototipo de banco de laboratorio para las pruebas de choque unidimensional en el laboratorio de física de la Universidad Mariana",
+   "role": "director",
+   "level": "undergrad",
+   "institution": "Universidad Mariana, Colombia",
+   "honor": null
+  },
+  {
+   "year": 2019,
+   "title": "Prototipo de apoyo para el análisis postural de extremidades de miembros superiores en actividades asociadas a la mecánica automotriz mediante sensores ópticos de profundidad",
+   "role": "director",
+   "level": "undergrad",
+   "institution": "Corporación Universitaria Autónoma de Nariño, Colombia",
+   "honor": null
+  },
+  {
+   "year": 2019,
+   "title": "Estado actual de la seguridad informática de las redes inalámbricas públicas irradiadas en parques, universidades y centros comerciales de la ciudad de San Juan de Pasto, a partir de un modelo de amenaza",
+   "role": "codirector",
+   "level": "undergrad",
+   "institution": "Corporación Universitaria Autónoma de Nariño, Colombia",
+   "honor": null
+  },
+  {
+   "year": 2022,
+   "title": "Sistema de procesamiento y caracterización de potenciales ecg para la clasificación de arritmias cardíacas mediante uso de técnicas de aprendizaje automático supervisadas",
+   "role": "director",
+   "level": "undergrad",
+   "institution": "Universidad Mariana, Colombia",
+   "honor": "laureada"
+  },
+  {
+   "year": 2022,
+   "title": "Diseño de los procesos de calibración y posicionamiento para un sistema de captura de movimiento basado en visión artificial mediante el uso de marcadores reflectivos",
+   "role": "director",
+   "level": "undergrad",
+   "institution": "Universidad Mariana, Colombia",
+   "honor": "laureada"
+  },
+  {
+   "year": 2022,
+   "title": "Desarrollo de un prototipo didáctico, automático y remoto para pruebas de caída libre en los laboratorios de física de la universidad mariana",
+   "role": "director",
+   "level": "undergrad",
+   "institution": "Universidad Mariana, Colombia",
+   "honor": null
+  },
+  {
+   "year": 2022,
+   "title": "Prototipo banco de pruebas de física para experimentos en plano inclinado en los laboratorios de la universidad mariana sede Alvernia",
+   "role": "director",
+   "level": "undergrad",
+   "institution": "Universidad Mariana, Colombia",
+   "honor": null
+  },
+  {
+   "year": 2022,
+   "title": "Control multimodal para el brazo robótico openbotv v1 de los laboratorios de la universidad mariana",
+   "role": "director",
+   "level": "undergrad",
+   "institution": "Universidad Mariana, Colombia",
+   "honor": null
+  },
+  {
+   "year": 2021,
+   "title": "Sistema de reconocimiento automático de lengua de señas colombiana mediante dispositivo óptico de captura",
+   "role": "director",
+   "level": "undergrad",
+   "institution": "Universidad Mariana, Colombia",
+   "honor": "laureada"
+  },
+  {
+   "year": 2021,
+   "title": "Prototipo de sistema de apoyo a la terapia de exposición controlada enfocada en acrofobia mediante realidad virtual y con captura de signos vitales",
+   "role": "director",
+   "level": "undergrad",
+   "institution": "Universidad Mariana, Colombia",
+   "honor": "laureada"
+  },
+  {
+   "year": 2021,
+   "title": "Implementación de un aplicativo móvil funcional en RA orientado a procesos de peritaje vehicular",
+   "role": "codirector",
+   "level": "undergrad",
+   "institution": "Corporación Autónoma de Nariño, Colombia",
+   "honor": null
+  },
+  {
+   "year": 2021,
+   "title": "Prototipo de un sistema de medición de deformación usando Correlación Digital de Imágenes (DIC) para los laboratorios de la Universidad Mariana",
+   "role": "codirector",
+   "level": "undergrad",
+   "institution": "Universidad Mariana, Colombia",
+   "honor": null
+  },
+  {
+   "year": 2021,
+   "title": "Prototipo dispensador automático de medicamentos sólidos para pacientes mediante uso de sistemas embebidos",
+   "role": "director",
+   "level": "undergrad",
+   "institution": "Universidad Mariana, Colombia",
+   "honor": "meritoria"
+  },
+  {
+   "year": 2021,
+   "title": "Desarrollo de un exoesqueleto mecatrónico para mano dominante, enfocado a facilitar funciones de agarres, de una persona con pérdida de función motora debido a una lesión medular en la ciudad de Pasto",
+   "role": "codirector",
+   "level": "undergrad",
+   "institution": "Universidad Mariana, Colombia",
+   "honor": "laureada"
+  },
+  {
+   "year": 2020,
+   "title": "Desarrollo de un sistema de monitoreo de somnolencia para conductores a través del uso de visión artificial",
+   "role": "director",
+   "level": "undergrad",
+   "institution": "Universidad Mariana, Colombia",
+   "honor": null
+  },
+  {
+   "year": 2020,
+   "title": "Desarrollo De Una Herramienta didáctica Con Realidad Aumentada Para El Aprendizaje De Electrónica Básica",
+   "role": "director",
+   "level": "undergrad",
+   "institution": "Universidad Mariana, Colombia",
+   "honor": null
+  },
+  {
+   "year": 2020,
+   "title": "Desarrollo de un aplicativo en la construcción de marcos teóricos a partir de minería de texto",
+   "role": "codirector",
+   "level": "undergrad",
+   "institution": "Corporación Universitaria Autónoma de Nariño, Colombia",
+   "honor": "meritoria"
+  },
+  {
+   "year": 2020,
+   "title": "Sistema de apoyo para la detección de broca y roya en sistemas de producción tradicional de cultivos de café a partir de análisis de variables climáticas, a través de protocolo de comunicaciones para IoT",
+   "role": "codirector",
+   "level": "undergrad",
+   "institution": "Corporación Universitaria Autónoma de Nariño, Colombia",
+   "honor": "meritoria"
+  },
+  {
+   "year": 2020,
+   "title": "Estudio comparativo de técnicas supervisadas de machine learning para la identificación de rasgos distintivos de cáncer de mama IoT",
+   "role": "codirector",
+   "level": "undergrad",
+   "institution": "Corporación Universitaria Autónoma de Nariño, Colombia",
+   "honor": "meritoria"
+  },
+  {
+   "year": 2020,
+   "title": "Herramienta computacional para la determinación de índices de vegetación mediante uso de una aeronave no tripulada para el cultivo de café",
+   "role": "director",
+   "level": "undergrad",
+   "institution": "Universidad Mariana, Colombia",
+   "honor": "meritoria"
+  },
+  {
+   "year": 2020,
+   "title": "Desarrollo de un prototipo de adquisición, procesamiento y caracterización de señales electromiográficas generadas por movimientos prensiles del miembro superior",
+   "role": "codirector",
+   "level": "undergrad",
+   "institution": "Universidad Mariana, Colombia",
+   "honor": null
+  },
+  {
+   "year": 2020,
+   "title": "Sistema de clasificación de lulo (Solanum Sp) por medio de técnicas de visión artificial",
+   "role": "codirector",
+   "level": "undergrad",
+   "institution": "Universidad Mariana, Colombia",
+   "honor": null
+  },
+  {
+   "year": 2020,
+   "title": "Visión artificial aplicada al control de un prototipo de brazo robótico de código abierto selector de objetos",
+   "role": "director",
+   "level": "undergrad",
+   "institution": "Universidad Mariana, Colombia",
+   "honor": "meritoria"
+  },
+  {
+   "year": 2020,
+   "title": "Diseño e implementación de un banco de prueba para unidad de control de motor del vehículo Mazda b2600 para la empresa reconstructora de motores Ruiz",
+   "role": "director",
+   "level": "undergrad",
+   "institution": "Universidad Mariana, Colombia",
+   "honor": null
+  },
+  {
+   "year": 2018,
+   "title": "Desarrollo de una herramienta para la simulación del control de procesos aplicado a la fermentación de melaza de cana",
+   "role": "codirector",
+   "level": "undergrad",
+   "institution": "Universidad Mariana, Colombia",
+   "honor": null
+  }
+ ],
+ "jury": [
+  {
+   "year": 2023,
+   "title": "Prototipo de conteo automático de pollos utilizando técnicas de visión artificial para la empresa POFRESCOL LTDA",
+   "role": "jury",
+   "level": "undergrad",
+   "institution": "Universidad Mariana, Colombia",
+   "honor": null
+  },
+  {
+   "year": 2023,
+   "title": "Prototipo de máquina automatizada peladora y cortadora de papa para la microempresa Sauces Chef en Pasto, Nariño",
+   "role": "jury",
+   "level": "undergrad",
+   "institution": "Universidad Mariana, Colombia",
+   "honor": null
+  },
+  {
+   "year": 2023,
+   "title": "Desarrollo de una estación meteorológica portátil y medición de variables climáticas en la sede de la Universidad Mariana",
+   "role": "jury",
+   "level": "undergrad",
+   "institution": "Universidad Mariana, Colombia",
+   "honor": null
+  },
+  {
+   "year": 2022,
+   "title": "Desarrollo de prototipo rehabilitador pasivo aplicado a lesiones articulares de rodilla",
+   "role": "jury",
+   "level": "undergrad",
+   "institution": "Universidad Mariana, Colombia",
+   "honor": null
+  },
+  {
+   "year": 2016,
+   "title": "Diferenciación de coberturas vegetales mediante percepción remota y procesamiento digital de imágenes de muestras satelitales LANDSAT-7 ETM+ del Cauca y datos in situ",
+   "role": "jury",
+   "level": "undergrad",
+   "institution": "Universidad del Cauca, Ingeniería Física, Colombia",
+   "honor": null
+  },
+  {
+   "year": 2016,
+   "title": "Sistema asistido de visión artificial para determinar el grado Gleason en biopsias diagnosticadas como adenocarcinoma de la próstata en microscopía óptica",
+   "role": "jury",
+   "level": "undergrad",
+   "institution": "Universidad del Cauca, Ingeniería Física, Colombia",
+   "honor": null
+  },
+  {
+   "year": 2022,
+   "title": "Prototipo de un Dispositivo Mecatrónico para Apoyo Terapéutico de Movilidad Pasiva Controlado con un Sistema Microcontrolador y Pantalla Táctil para Personas con Lesión Osteomuscular De Muñeca y Antebrazo en Centros de Rehabilitación",
+   "role": "jury",
+   "level": "undergrad",
+   "institution": "Universidad Mariana, Colombia",
+   "honor": null
+  },
+  {
+   "year": 2022,
+   "title": "Desarrollo de un prototipo de gafas para personas invidentes que informe la ubicación de objetos situados a la altura del rostro basado en tecnología tof y procesamiento de audio 3d",
+   "role": "jury",
+   "level": "undergrad",
+   "institution": "Universidad Mariana, Colombia",
+   "honor": null
+  },
+  {
+   "year": 2020,
+   "title": "Construcción de un prototipo de máquina envasadora de panela pulverizada en sachet con grado de automatización nivel 2",
+   "role": "jury",
+   "level": "undergrad",
+   "institution": "Universidad Mariana, Colombia",
+   "honor": null
+  },
+  {
+   "year": 2020,
+   "title": "Sistema de monitoreo inalámbrico para la medición de gases, Metano (CH4) y Dióxido de carbono (CO2), sobre la superficie de la Laguna de la Cocha mediante comunicación IOT",
+   "role": "jury",
+   "level": "undergrad",
+   "institution": "Universidad Mariana, Colombia",
+   "honor": null
+  },
+  {
+   "year": 2020,
+   "title": "Prototipo electrónico para el monitoreo de ritmo cardiaco en la comunidad académica y administrativa de la Universidad Mariana",
+   "role": "jury",
+   "level": "undergrad",
+   "institution": "Universidad Mariana, Colombia",
+   "honor": null
+  },
+  {
+   "year": 2020,
+   "title": "Implementación de protocolos de comunicación a sistemas industriales para el manejo remoto",
+   "role": "jury",
+   "level": "undergrad",
+   "institution": "Universidad Mariana, Colombia",
+   "honor": null
+  },
+  {
+   "year": 2020,
+   "title": "Desarrollo de un sistema domótico enfocado a personas que han perdido total o parciamente la capacidad motora controlado por señales biopotenciales del cerebro",
+   "role": "jury",
+   "level": "undergrad",
+   "institution": "Universidad Mariana, Colombia",
+   "honor": null
+  },
+  {
+   "year": 2020,
+   "title": "Diseño y construcciónde un dispositivo para la adquisición de señales electromiográficas, para el análisis de las ondas cerebrales",
+   "role": "jury",
+   "level": "undergrad",
+   "institution": "Universidad Mariana, Colombia",
+   "honor": null
+  },
+  {
+   "year": 2016,
+   "title": "Análisis y seguimiento de partículas mediante técnicas de procesamiento digital de imágenes",
+   "role": "jury",
+   "level": "undergrad",
+   "institution": "Universidad del Cauca, Colombia",
+   "honor": null
+  },
+  {
+   "year": 2012,
+   "title": "Análisis y seguimiento del proceso de maduración del lulo",
+   "role": "jury",
+   "level": "undergrad",
+   "institution": "Universidad del Cauca, Colombia",
+   "honor": null
+  },
+  {
+   "year": 2020,
+   "title": "Juego serio basado en Leap Motion y realidad virtual que apoye a niños con problemas de aprendizaje en el área de matemáticas",
+   "role": "jury",
+   "level": "master",
+   "institution": "Universidad de Caldas, Maestría en Ingeniería Computacional",
+   "honor": null
+  },
+  {
+   "year": 2022,
+   "title": "Las TIC como estrategia pedagógica de enseñanza y aprendizaje de la educación artística en estudiantes del grado 11° de la I.E.M. San Juan Bosco de Pasto",
+   "role": "jury",
+   "level": "master",
+   "institution": "Universidad Mariana, Maestría en Pedagogía",
+   "honor": null
+  },
+  {
+   "year": 2023,
+   "title": "Clasificación de curvas de luz Kepler mediante el análisis de su descomposición wavelet con Redes Neuronales Convolucionales",
+   "role": "jury",
+   "level": "master",
+   "institution": "Universidad Internacional de La Rioja (UNIR)",
+   "honor": null
+  },
+  {
+   "year": 2023,
+   "title": "Rethinking Stella: comparativa de redes neuronales convolucionales para la clasificación de fulguraciones estelares en curvas de luz de la misión TESS",
+   "role": "jury",
+   "level": "master",
+   "institution": "Universidad Internacional de La Rioja (UNIR)",
+   "honor": null
+  },
+  {
+   "year": 2023,
+   "title": "Predicción automática de cyberbullying en redes sociales",
+   "role": "jury",
+   "level": "master",
+   "institution": "Universidad Internacional de La Rioja (UNIR)",
+   "honor": null
+  },
+  {
+   "year": 2023,
+   "title": "Predictive maintenance y scheduling algorithms in photovoltaic plants",
+   "role": "jury",
+   "level": "master",
+   "institution": "Universidad Internacional de La Rioja (UNIR)",
+   "honor": null
+  },
+  {
+   "year": 2023,
+   "title": "Predictive maintenance y scheduling algorithms in photovoltaic plants",
+   "role": "jury",
+   "level": "master",
+   "institution": "Universidad Internacional de La Rioja (UNIR)",
+   "honor": null
+  },
+  {
+   "year": 2023,
+   "title": "Mejora de la precisión y la eficacia de un chatbot personalizado a través de la integración de algoritmos de aprendizaje automático",
+   "role": "jury",
+   "level": "master",
+   "institution": "Universidad Internacional de La Rioja (UNIR)",
+   "honor": null
+  },
+  {
+   "year": 2023,
+   "title": "Clasificación patogénica por inteligencia artificial de variantes genéticas para medicina personalizada",
+   "role": "jury",
+   "level": "master",
+   "institution": "Universidad Internacional de La Rioja (UNIR)",
+   "honor": null
+  },
+  {
+   "year": 2023,
+   "title": "Análisis comparativo de diferentes tipos de red neuronal para pronóstico de caudal en ríos",
+   "role": "jury",
+   "level": "master",
+   "institution": "Universidad Internacional de La Rioja (UNIR)",
+   "honor": null
+  },
+  {
+   "year": 2023,
+   "title": "Comparativa de heurísticas empleadas por agentes inteligentes en entornos complejos simulados por juegos RTS",
+   "role": "jury",
+   "level": "master",
+   "institution": "Universidad Internacional de La Rioja (UNIR)",
+   "honor": null
+  },
+  {
+   "year": 2023,
+   "title": "Extracción Multilenguaje de Keywords en Páginas Web con Grandes Modelos de Lenguaje",
+   "role": "jury",
+   "level": "master",
+   "institution": "Universidad Internacional de La Rioja (UNIR)",
+   "honor": null
+  },
+  {
+   "year": 2023,
+   "title": "Análisis de filtros inteligentes para ecos de radares de automoción",
+   "role": "jury",
+   "level": "master",
+   "institution": "Universidad Internacional de La Rioja (UNIR)",
+   "honor": null
+  },
+  {
+   "year": 2023,
+   "title": "Aprendizaje automático para la predicción de la diabetes: Desarrollo y comparación de modelos predictivos",
+   "role": "jury",
+   "level": "master",
+   "institution": "Universidad Internacional de La Rioja (UNIR)",
+   "honor": null
+  },
+  {
+   "year": 2023,
+   "title": "Clasificación de textos legales por medio de Transformers",
+   "role": "jury",
+   "level": "master",
+   "institution": "Universidad Internacional de La Rioja (UNIR)",
+   "honor": null
+  },
+  {
+   "year": 2023,
+   "title": "Diagnóstico de tumores cerebrales mediante redes neuronales",
+   "role": "jury",
+   "level": "master",
+   "institution": "Universidad Internacional de La Rioja (UNIR)",
+   "honor": null
+  },
+  {
+   "year": 2023,
+   "title": "Aprendizaje Profundo para Calcular la Precipitación de Ceras: Sector Oil y Gas",
+   "role": "jury",
+   "level": "master",
+   "institution": "Universidad Internacional de La Rioja (UNIR)",
+   "honor": null
+  },
+  {
+   "year": 2023,
+   "title": "Análisis del comportamiento de diversos algoritmos de clasificación para la estimación del área quemada en la sabana africana",
+   "role": "jury",
+   "level": "master",
+   "institution": "Universidad Internacional de La Rioja (UNIR)",
+   "honor": null
+  },
+  {
+   "year": 2023,
+   "title": "Predicción de histopatología mamaria",
+   "role": "jury",
+   "level": "master",
+   "institution": "Universidad Internacional de La Rioja (UNIR)",
+   "honor": null
+  },
+  {
+   "year": 2023,
+   "title": "Comparativa de Algoritmos de Aprendizaje Automático y Profundo para la Detección de Suicidio en Redes Sociales",
+   "role": "jury",
+   "level": "master",
+   "institution": "Universidad Internacional de La Rioja (UNIR)",
+   "honor": null
+  },
+  {
+   "year": 2023,
+   "title": "Comparación de los modelos SARIMA, Prophet y LSTM para la predicción de ventas estacionales",
+   "role": "jury",
+   "level": "master",
+   "institution": "Universidad Internacional de La Rioja (UNIR)",
+   "honor": null
+  },
+  {
+   "year": 2023,
+   "title": "Comparison Between Machine Learning y Deep Learning Techniques for Cryptocurrency Investing",
+   "role": "jury",
+   "level": "master",
+   "institution": "Universidad Internacional de La Rioja (UNIR)",
+   "honor": null
+  },
+  {
+   "year": 2023,
+   "title": "Agente cognitivo para ventas de productos de Coomeva",
+   "role": "jury",
+   "level": "master",
+   "institution": "Universidad Internacional de La Rioja (UNIR)",
+   "honor": null
+  },
+  {
+   "year": 2023,
+   "title": "Detección Automática de Satisfacción del Cliente usando Inteligencia Artificial",
+   "role": "jury",
+   "level": "master",
+   "institution": "Universidad Internacional de La Rioja (UNIR)",
+   "honor": null
+  },
+  {
+   "year": 2023,
+   "title": "Mejora de la señal de vídeo para la detección y seguimiento de objetos",
+   "role": "jury",
+   "level": "master",
+   "institution": "Universidad Internacional de La Rioja (UNIR)",
+   "honor": null
+  },
+  {
+   "year": 2023,
+   "title": "Trading en Mercados Forex: Comparativa entre Asesores Expertos y Agentes Inteligentes como apoyo en la toma de decisiones",
+   "role": "jury",
+   "level": "master",
+   "institution": "Universidad Internacional de La Rioja (UNIR)",
+   "honor": null
+  },
+  {
+   "year": 2023,
+   "title": "Revisión de algoritmos de entrenamiento de redes neuronales artificiales profundas fundamentados en hardware de bajo costo",
+   "role": "jury",
+   "level": "master",
+   "institution": "Universidad Internacional de La Rioja (UNIR)",
+   "honor": null
+  },
+  {
+   "year": 2023,
+   "title": "Comparativa de Arquitecturas de Deep learning para la predicción de la glucosa continua",
+   "role": "jury",
+   "level": "master",
+   "institution": "Universidad Internacional de La Rioja (UNIR)",
+   "honor": null
+  },
+  {
+   "year": 2023,
+   "title": "Sistema de identificación de especies de flora y fauna integrado en un robot móvil en entornos naturales",
+   "role": "jury",
+   "level": "master",
+   "institution": "Universidad Internacional de La Rioja (UNIR)",
+   "honor": null
+  },
+  {
+   "year": 2023,
+   "title": "Generación de Resúmenes y Análisis de Sentimientos: Un Enfoque de Aprendizaje Profundo y NLP",
+   "role": "jury",
+   "level": "master",
+   "institution": "Universidad Internacional de La Rioja (UNIR)",
+   "honor": null
+  },
+  {
+   "year": 2023,
+   "title": "Análisis de precisión de modelos ML para detectar tumores de mama cancerígenos",
+   "role": "jury",
+   "level": "master",
+   "institution": "Universidad Internacional de La Rioja (UNIR)",
+   "honor": null
+  },
+  {
+   "year": 2023,
+   "title": "Rendimiento de modelos de aprendizaje profundo en escenarios con pacientes diabéticos reales y simulados",
+   "role": "jury",
+   "level": "master",
+   "institution": "Universidad Internacional de La Rioja (UNIR)",
+   "honor": null
+  },
+  {
+   "year": 2023,
+   "title": "Modelo de aprendizaje automático para la predicción de padecer una enfermedad cardiovascular",
+   "role": "jury",
+   "level": "master",
+   "institution": "Universidad Internacional de La Rioja (UNIR)",
+   "honor": null
+  },
+  {
+   "year": 2023,
+   "title": "Transformer-Based Question-Answering Chatbot on Climate Change Using IPCC y NASA Corpi",
+   "role": "jury",
+   "level": "master",
+   "institution": "Universidad Internacional de La Rioja (UNIR)",
+   "honor": null
+  },
+  {
+   "year": 2023,
+   "title": "Técnicas de Inteligencia Artificial para predicción y seguimiento del tráfico urbano",
+   "role": "jury",
+   "level": "master",
+   "institution": "Universidad Internacional de La Rioja (UNIR)",
+   "honor": null
+  },
+  {
+   "year": 2023,
+   "title": "Procesamiento de información de informes para análisis de fraude en el sector público",
+   "role": "jury",
+   "level": "master",
+   "institution": "Universidad Internacional de La Rioja (UNIR)",
+   "honor": null
+  },
+  {
+   "year": 2023,
+   "title": "Sistema Inteligente de apoyo educativo en STEM",
+   "role": "jury",
+   "level": "master",
+   "institution": "Universidad Internacional de La Rioja (UNIR)",
+   "honor": null
+  },
+  {
+   "year": 2023,
+   "title": "Métricas de usabilidad web para el entrenamiento de modelos IA",
+   "role": "jury",
+   "level": "master",
+   "institution": "Universidad Internacional de La Rioja (UNIR)",
+   "honor": null
+  },
+  {
+   "year": 2023,
+   "title": "Comparación de técnicas de imputación en problemas de series temporales basadas en aprendizaje profundo",
+   "role": "jury",
+   "level": "master",
+   "institution": "Universidad Internacional de La Rioja (UNIR)",
+   "honor": null
+  },
+  {
+   "year": 2023,
+   "title": "DESARROLLO DE METODOLOGÍA DE UN SISTEMA DE CONTROL BASADO EN DEEP REINFORCEMENT LEARNING PARA EL FLUJO DE LITIO EN IFMIF-DONES",
+   "role": "jury",
+   "level": "master",
+   "institution": "Universidad Internacional de La Rioja (UNIR)",
+   "honor": null
+  },
+  {
+   "year": 2023,
+   "title": "Sistema de análisis automático de factores de calidad de artículos científicos",
+   "role": "jury",
+   "level": "master",
+   "institution": "Universidad Internacional de La Rioja (UNIR)",
+   "honor": null
+  },
+  {
+   "year": 2023,
+   "title": "Comparativa de algoritmos para detectar logos en dominios de cybersquatting",
+   "role": "jury",
+   "level": "master",
+   "institution": "Universidad Internacional de La Rioja (UNIR)",
+   "honor": null
+  },
+  {
+   "year": 2023,
+   "title": "Detección de patrones en pacientes diabéticos usando aprendizaje automático no supervisado",
+   "role": "jury",
+   "level": "master",
+   "institution": "Universidad Internacional de La Rioja (UNIR)",
+   "honor": null
+  },
+  {
+   "year": 2023,
+   "title": "Capacidad de transporte de conductores enterrados en condiciones cambiantes: Un enfoque basado en machine learning",
+   "role": "jury",
+   "level": "master",
+   "institution": "Universidad Internacional de La Rioja (UNIR)",
+   "honor": null
+  },
+  {
+   "year": 2023,
+   "title": "D2AS: deep learning para detección de arte generativo",
+   "role": "jury",
+   "level": "master",
+   "institution": "Universidad Internacional de La Rioja (UNIR)",
+   "honor": null
+  },
+  {
+   "year": 2023,
+   "title": "Detección de anomalías en galaxias utilizando EGBAD",
+   "role": "jury",
+   "level": "master",
+   "institution": "Universidad Internacional de La Rioja (UNIR)",
+   "honor": null
+  },
+  {
+   "year": 2023,
+   "title": "Comparación de los modelos SARIMA, Prophet y LSTM para la predicción de ventas estacionales",
+   "role": "jury",
+   "level": "master",
+   "institution": "Universidad Internacional de La Rioja (UNIR)",
+   "honor": null
+  },
+  {
+   "year": 2023,
+   "title": "Sistema de Predicción de Roturas en Máquinas de Papel",
+   "role": "jury",
+   "level": "master",
+   "institution": "Universidad Internacional de La Rioja (UNIR)",
+   "honor": null
+  },
+  {
+   "year": 2023,
+   "title": "Aplicación de redes convolucionales tridimensionales en la valoración de la respuesta terapéutica en tumores de cabeza y cuello",
+   "role": "jury",
+   "level": "master",
+   "institution": "Universidad Internacional de La Rioja (UNIR)",
+   "honor": null
+  },
+  {
+   "year": 2023,
+   "title": "Comparativa de motores de Reconocimiento Óptico de Caracteres para la digitalización de documentos",
+   "role": "jury",
+   "level": "master",
+   "institution": "Universidad Internacional de La Rioja (UNIR)",
+   "honor": null
+  },
+  {
+   "year": 2023,
+   "title": "Comparativa de modelos pre-entrenados para la identificación de aeronaves de guerra utilizando transfer learning",
+   "role": "jury",
+   "level": "master",
+   "institution": "Universidad Internacional de La Rioja (UNIR)",
+   "honor": null
+  }
+ ]
+}
