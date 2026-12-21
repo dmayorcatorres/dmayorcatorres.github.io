@@ -32,12 +32,12 @@ def portrait(src):
 
 
 OG = """<!doctype html><html><head><meta charset="utf-8"><style>
-@font-face{{font-family:S;src:url(file://{fonts}/source-serif-4-latin-wght-normal.woff2)}}
-@font-face{{font-family:M;src:url(file://{fonts}/ibm-plex-mono-latin-400-normal.woff2)}}
+@font-face{{font-family:S;src:url(data:font/woff2;base64,{f_sans})}}
+@font-face{{font-family:M;src:url(data:font/woff2;base64,{f_mono})}}
 html,body{{margin:0;width:1200px;height:630px;background:#0B1F33;overflow:hidden}}
 .art{{position:absolute;right:-180px;top:-60px;width:1100px;opacity:.95}}
 .m{{position:absolute;left:80px;top:80px;width:96px;height:96px}}
-h1{{position:absolute;left:80px;top:215px;margin:0;font:600 76px/1.05 S;color:#fff;letter-spacing:-1px}}
+h1{{position:absolute;left:80px;top:215px;margin:0;font:600 76px/1.05 S;color:#fff;letter-spacing:-2px}}
 p{{position:absolute;left:84px;margin:0;font:400 22px/1.4 M;color:#4FD1C5;letter-spacing:2px;text-transform:uppercase}}
 .r{{top:400px;color:#B9C4D0;font-size:21px;letter-spacing:.5px;text-transform:none;width:760px}}
 .u{{top:520px;font-size:20px}}
@@ -48,9 +48,12 @@ p{{position:absolute;left:84px;margin:0;font:400 22px/1.4 M;color:#4FD1C5;letter
 def icons_and_og():
     from playwright.sync_api import sync_playwright
     (ROOT / "static/favicon.svg").write_text(build.MONOGRAM.replace('<svg ', '<svg xmlns="http://www.w3.org/2000/svg" '), encoding="utf-8")
-    fonts = (ROOT / "static/assets/fonts").as_posix()
-    roles = {"es": "Investigación científica · Inteligencia artificial · Liderazgo en TIC",
-             "en": "Scientific research · Artificial intelligence · ICT leadership"}
+    import base64
+    fdir = ROOT / "static/assets/fonts"
+    f_sans = base64.b64encode((fdir / "ibm-plex-sans-latin-600-normal.woff2").read_bytes()).decode()
+    f_mono = base64.b64encode((fdir / "ibm-plex-mono-latin-400-normal.woff2").read_bytes()).decode()
+    roles = {"es": "Doctor en TIC · Investigación en inteligencia artificial · Gestión tecnológica",
+             "en": "PhD in ICT · Artificial intelligence research · Technology management"}
     with sync_playwright() as p:
         b = p.chromium.launch()
         pg = b.new_page()
@@ -60,8 +63,8 @@ def icons_and_og():
             pg.screenshot(path=str(ROOT / "static" / name), omit_background=False)
         pg.set_viewport_size({"width": 1200, "height": 630})
         for lang, role in roles.items():
-            pg.set_content(OG.format(fonts=fonts, art=build.dipole_field_svg("dark"), mono=build.MONOGRAM, role=role))
-            pg.wait_for_timeout(300)
+            pg.set_content(OG.format(f_sans=f_sans, f_mono=f_mono, art=build.dipole_field_svg("dark"), mono=build.MONOGRAM, role=role))
+            pg.wait_for_timeout(600)
             pg.screenshot(path=str(IMG / f"og-{lang}.jpg"), type="jpeg", quality=86)
         b.close()
 

@@ -42,7 +42,7 @@ Cambiarlo solo requiere editar `content/profile.json → motto`.
 
 - Primera persona, cálida y sobria («investigo», «asumo», «llego para aprender»).
 - Sin superlativos («líder mundial», «experto reconocido»). Los datos se presentan sin adjetivos.
-- La Jefatura se presenta como una **etapa que comienza**, con un aviso explícito de que sus resultados se publicarán cuando existan.
+- El cargo se presenta de forma directa (Jefe de Infraestructura Tecnológica y Sistemas de Información) desde la primera línea del sitio. Las responsabilidades y los ejes de gestión se describen sin atribuir resultados que aún no estén documentados.
 - Los títulos de las publicaciones se conservan en su idioma original para facilitar la verificación.
 
 ## 2.5 SEO internacional

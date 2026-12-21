@@ -55,7 +55,7 @@ Tras cualquier cambio, regenere el sitio (opción A u opción B). Si el chequeo 
 ## 4.3 Reglas de contenido
 
 - **Solo información verificable.** Cada logro debe tener soporte (DOI, acta, certificado, CvLAC).
-- **El cargo directivo.** Añada resultados a «Liderazgo TIC» solo cuando existan y puedan demostrarse. Retire el aviso de «etapa que comienza» cuando haya resultados que publicar.
+- **El cargo directivo.** Añada resultados a «Liderazgo TIC» (sección de logros) solo cuando existan y puedan demostrarse con indicadores o documentos.
 - **Privacidad.** Nunca publique teléfono, cédula, fecha de nacimiento ni dirección. El chequeo automático lo impide. No suba el PDF completo del CvLAC al repositorio (la carpeta `private/` está excluida por `.gitignore`).
 - **Bilingüe.** Todo texto nuevo debe tener su versión `es` y `en`.
 

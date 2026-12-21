@@ -373,26 +373,46 @@ ICONS = {
 def page_home(lang):
     L = I18N[lang]; S = stats(); u = L["ui"]
     es = lang == "es"
-    h1 = ("Conectar la investigación científica con la <span class=\"accent\">transformación</span> de las organizaciones" if es else "Connecting scientific research with the <span class=\"accent\">transformation</span> of organizations")
-    lead = ("Soy <strong>Dagoberto Mayorca</strong>, doctor en Tecnologías de la Información y la Comunicación por la Universidad de Granada. Investigo la inteligencia artificial aplicada a la salud —en especial, la reconstrucción no invasiva de la actividad eléctrica del corazón— y hoy asumo la <strong>Jefatura de Infraestructura Tecnológica y Sistemas de Información</strong> de la Universidad Mariana."
+    h1 = "Dagoberto Mayorca Torres"
+    role_line = ("Investigación científica en inteligencia artificial y experiencia en gestión tecnológica en la universidad y la empresa"
+                 if es else "Scientific research in artificial intelligence and experience in technology management in academia and industry")
+    lead = ("Más de quince años entre la investigación aplicada —visión por computador, señales biomédicas e imagen electrocardiográfica con aprendizaje profundo— y la dirección de proyectos, equipos y sistemas tecnológicos en Suiza, Colombia y programas académicos internacionales."
             if es else
-            "I am <strong>Dagoberto Mayorca</strong>, PhD in Information and Communication Technologies from the University of Granada. I research artificial intelligence for health, in particular the non-invasive reconstruction of the heart’s electrical activity, and I am now <strong>Head of Technology Infrastructure and Information Systems</strong> at Universidad Mariana.")
-    eyebrow = "Investigación científica · Inteligencia artificial · Liderazgo en TIC" if es else "Scientific research · Artificial intelligence · ICT leadership"
+            "Over fifteen years combining applied research (computer vision, biomedical signals and electrocardiographic imaging with deep learning) with the management of projects, teams and technology systems in Switzerland, Colombia and international academic programmes.")
+    studies = [("Doctorado en Tecnologías de la Información y la Comunicación, Mención Internacional", "Universidad de Granada"),
+               ("Maestría en Ingeniería Computacional", "Universidad de Caldas"),
+               ("Especialización en Gerencia de Proyectos", "Universidad del Cauca"),
+               ("Ingeniería Física", "Universidad del Cauca")] if es else [
+               ("PhD in Information and Communication Technologies, International Mention", "University of Granada"),
+               ("MSc in Computational Engineering", "Universidad de Caldas"),
+               ("Specialization in Project Management", "Universidad del Cauca"),
+               ("BSc in Engineering Physics", "Universidad del Cauca")]
+    posts = [(PROFILE["current_role"][lang], "Universidad Mariana"),
+             ("Profesor investigador, Ingeniería Mecatrónica" if es else "Research professor, Mechatronics Engineering", "Universidad Mariana"),
+             ("Profesor del Máster en Inteligencia Artificial" if es else "Lecturer, Master’s in Artificial Intelligence", "UNIR (España)" if es else "UNIR (Spain)"),
+             ("Investigador Sénior y par evaluador" if es else "Senior Researcher and peer reviewer", "MinCiencias")]
+    cred = lambda rows: "".join(f"<li><strong>{e(a)}</strong><span>{e(b)}</span></li>" for a, b in rows)
+    credentials = (f'<div class="creds"><div><h2 class="creds-h">{"Formación" if es else "Education"}</h2><ul>{cred(studies)}</ul></div>'
+                   f'<div><h2 class="creds-h">{"Cargos" if es else "Positions"}</h2><ul>{cred(posts)}</ul></div></div>')
+    eyebrow = "Investigación científica · Inteligencia artificial · Gestión tecnológica" if es else "Scientific research · Artificial intelligence · Technology management"
     cap_role = PROFILE["current_role"][lang]
     hero = f"""<section class="hero band" aria-labelledby="hero-h">
   <div class="hero-art" aria-hidden="true"><img src="/assets/img/dipole-field.svg" alt="" width="1000" height="760"></div>
   <div class="wrap hero-grid">
     <div>
       <p class="eyebrow">{e(eyebrow)}</p>
-      <h1 id="hero-h">{h1}</h1>
+      <h1 id="hero-h">{e(h1)}</h1>
+      <p class="hero-role">{e(role_line)}</p>
       <p class="lead">{lead}</p>
+      {credentials}
       <div class="actions">
-        <a class="btn btn-primary" href="{url('research', lang)}">{'Conocer mi investigación' if es else 'Explore my research'}</a>
-        <a class="btn btn-ghost" href="{url('collaborate', lang)}">{'Proponer una colaboración' if es else 'Propose a collaboration'}</a>
+        <a class="btn btn-primary" href="{url('cv', lang)}">{'Ver hoja de vida' if es else 'View CV'}</a>
+        <a class="btn btn-ghost" href="{url('research', lang)}">{'Investigación' if es else 'Research'}</a>
+        <a class="btn btn-ghost" href="{url('leadership', lang)}">{'Gestión tecnológica' if es else 'Technology management'}</a>
       </div>
       <p class="motto">{e(PROFILE['motto'][lang])}</p>
     </div>
-    <figure class="portrait">{picture(lang)}<figcaption><strong>{e(PROFILE['name'])}</strong>{e(cap_role)} · Universidad Mariana</figcaption></figure>
+    <figure class="portrait">{picture(lang)}<figcaption><strong>{e(PROFILE['name'])}</strong>Pasto, Colombia · {'Español e inglés' if es else 'Spanish and English'}</figcaption></figure>
   </div>
 </section>"""
     facts = [
@@ -440,10 +460,10 @@ def page_home(lang):
 <section class="section" aria-labelledby="now-h">
   <div class="wrap grid-2">
     <div>
-      <p class="eyebrow">{'Ahora' if es else 'Now'}</p>
-      <h2 id="now-h">{'Una nueva etapa en la gestión tecnológica universitaria' if es else 'A new stage in university technology leadership'}</h2>
-      <p>{'Asumo la Jefatura de Infraestructura Tecnológica y Sistemas de Información de la Universidad Mariana con una convicción: la infraestructura y los datos son condiciones para que la ciencia, la docencia y la gestión ocurran con calidad.' if es else 'I am taking on the role of Head of Technology Infrastructure and Information Systems at Universidad Mariana with one conviction: infrastructure and data are preconditions for high-quality research, teaching and administration.'}</p>
-      <a class="arrow-link" href="{url('leadership', lang)}">{'Mi visión de trabajo' if es else 'My working vision'}</a>
+      <p class="eyebrow">{'Experiencia organizacional' if es else 'Organizational experience'}</p>
+      <h2 id="now-h">{'Gestión de tecnología, proyectos y equipos' if es else 'Managing technology, projects and teams'}</h2>
+      <p>{'Coordinación científica y gerencia de proyectos tecnológicos en Trace Technologies (Suiza) y Kawara Solutions (Colombia); coordinación de internacionalización y comités académicos en la Universidad Mariana; ejecución técnica de un programa nacional de formación en inteligencia artificial (Talento Tech, MinTIC); y dirección de la infraestructura tecnológica y los sistemas de información de la Universidad Mariana.' if es else 'Scientific coordination and technology project management at Trace Technologies (Switzerland) and Kawara Solutions (Colombia); internationalization and academic committees at Universidad Mariana; technical lead of a national AI training programme (Talento Tech, Colombian ICT Ministry); and leadership of technology infrastructure and information systems at Universidad Mariana.'}</p>
+      <a class="arrow-link" href="{url('leadership', lang)}">{'Gestión tecnológica' if es else 'Technology management'}</a>
     </div>
     <div class="card">
       <h3>{'Investigación en curso' if es else 'Current research'}</h3>
@@ -460,7 +480,7 @@ def cta_band(lang):
     return f"""<section class="cta-band band-dark" aria-labelledby="cta-h">
   <div class="wrap">
     <div><h2 id="cta-h">{'¿Trabajamos juntos?' if es else 'Shall we work together?'}</h2>
-    <p>{'Investigación conjunta, proyectos internacionales, codirección de tesis o intercambio de experiencias sobre transformación digital universitaria.' if es else 'Joint research, international projects, thesis co-supervision or sharing experience on university digital transformation.'}</p></div>
+    <p>{'Investigación conjunta, proyectos internacionales, codirección de tesis o cooperación en transformación digital universitaria.' if es else 'Joint research, international projects, thesis co-supervision or cooperation on university digital transformation.'}</p></div>
     <div class="actions"><a class="btn btn-primary" href="{url('collaborate', lang)}">{'Formas de colaborar' if es else 'Ways to collaborate'}</a></div>
   </div>
 </section>"""
@@ -468,7 +488,7 @@ def cta_band(lang):
 
 def page_about(lang):
     es = lang == "es"; L = I18N[lang]
-    head = page_head(lang, "about", "Una trayectoria, tres dimensiones" if es else "One path, three dimensions",
+    head = page_head(lang, "about", "Trayectoria y enfoque" if es else "Profile and approach",
                      "De la ingeniería física y la visión por computador a la inteligencia artificial y el liderazgo tecnológico universitario." if es else "From engineering physics and computer vision to artificial intelligence and university technology leadership.",
                      L["nav"]["about"])
     edu = "".join(f'<li><strong>{e(d["degree"][lang])}</strong><br><span class="small">{e(d["org"])} · {e(d["years"])}</span></li>' for d in PROFILE["education"])
@@ -535,7 +555,7 @@ def page_research(lang):
 def page_leadership(lang):
     es = lang == "es"; L = I18N[lang]
     head = page_head(lang, "leadership", L["pages"]["leadership"]["title"],
-                     "Experiencia, principios y visión para la gestión estratégica de las TIC en la educación superior." if es else "Experience, principles and vision for the strategic management of ICT in higher education.",
+                     "Experiencia en gestión de proyectos, equipos, infraestructura y sistemas de información en contextos científicos, empresariales y universitarios." if es else "Experience managing projects, teams, infrastructure and information systems in scientific, industrial and university settings.",
                      L["nav"]["leadership"])
     return layout(lang, "leadership", f"""{head}
 <section class="section"><div class="wrap">{fragment(lang, 'leadership')}</div></section>
@@ -712,7 +732,7 @@ def page_cv(lang):
     def sec(title, body, sid=""):
         return f'<section class="cv-section"{f" id={chr(34)}{sid}{chr(34)}" if sid else ""}><h2>{e(title)}</h2>{body}</section>'
     role = PROFILE["current_role"]
-    pos = [(u["now"] if not role["start"] else role["start"] + "–", f'{role[lang]} · {role["org"]}', "Cargo actual." if es else "Current position.")]
+    pos = [(u["now"] if not role["start"] else role["start"] + "–", f'{role[lang]} · {role["org"]}', "")]
     pos += [(a["years"], f'{a[lang]} · {a["org"]}', "") for a in TEACHING["appointments"]]
     courses = ", ".join(TEACHING["courses"][lang])
     exp = [(y, t[lang], d[lang]) for y, t, d in EXPERIENCE] + [(a["years"], f'{a[lang]} · {a["org"]}', "") for a in TEACHING["content_authoring"] if a["org"] != "SDAS Group"]
@@ -738,13 +758,13 @@ def page_cv(lang):
     evals = "<ol class=\"cv-pubs\">" + "".join(f'<li>{(e(v["date"][:7]) + ". ") if v["date"] else ""}{e(v["kind"])}: {e(v["text"])}.</li>' for v in ACT["evaluation"]) + "</ol>"
     refs = "".join(f'<li><strong>{e(r["name"])}</strong> — {e(r["role"][lang])}, {e(r["org"])}</li>' for r in PROFILE["references"])
     contact_line = f'{PROFILE["email"]} · {PROFILE["site_url"].replace("https://", "")} · ORCID 0000-0002-4342-0238 · {PROFILE["location"][lang]}'
-    toc_items = [("pos", "Cargo y vinculaciones" if es else "Positions"), ("edu", "Formación" if es else "Education"), ("exp", "Experiencia" if es else "Experience"),
+    toc_items = [("edu", "Formación" if es else "Education"), ("pos", "Cargos" if es else "Positions"), ("exp", "Experiencia" if es else "Experience"),
                  ("proj", "Proyectos" if es else "Projects"), ("hon", "Distinciones" if es else "Honours"), ("prod", "Producción" if es else "Outputs"),
                  ("sup", "Trabajos dirigidos" if es else "Supervision"), ("talks", "Ponencias" if es else "Talks"), ("eval", "Evaluación" if es else "Review"), ("ref", "Referencias" if es else "References")]
     toc = '<nav class="cv-toc no-print" aria-label="' + ("Secciones de la hoja de vida" if es else "CV sections") + '"><ul>' + "".join(f'<li><a href="#{i}">{e(t)}</a></li>' for i, t in toc_items) + "</ul></nav>"
     body = "".join([
-        sec("Cargo actual y vinculaciones" if es else "Current position and appointments", entries(pos) + f'<p class="small mt-1"><strong>{"Asignaturas" if es else "Courses"}:</strong> {e(courses)}.</p><p class="small">{e(PROFILE["teaching_extra"][lang])}</p>', "pos"),
         sec("Formación académica" if es else "Education", entries(edu) + (f'<h3 class="cv-sub">{"Formación complementaria" if es else "Complementary training"}</h3>' + entries(comp) if comp else "") + f'<p class="small mt-1"><strong>{"Idiomas" if es else "Languages"}:</strong> {e(PROFILE["languages"][lang])}</p>', "edu"),
+        sec("Cargos y vinculaciones" if es else "Positions and appointments", entries(pos) + f'<p class="small mt-1"><strong>{"Asignaturas" if es else "Courses"}:</strong> {e(courses)}.</p><p class="small">{e(PROFILE["teaching_extra"][lang])}</p>', "pos"),
         sec("Experiencia profesional" if es else "Professional experience", entries(exp), "exp"),
         sec("Proyectos de investigación y desarrollo" if es else "Research and development projects", entries(proj) + f'<h3 class="cv-sub">{"Estancias internacionales de investigación" if es else "International research stays"}</h3>' + entries(stays), "proj"),
         sec("Distinciones y reconocimientos" if es else "Honours and awards", entries(rec), "hon"),

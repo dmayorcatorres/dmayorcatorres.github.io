@@ -12,7 +12,7 @@
    "home": "Inicio",
    "about": "Sobre mí",
    "research": "Investigación",
-   "leadership": "Liderazgo TIC",
+   "leadership": "Gestión TIC",
    "projects": "Proyectos",
    "publications": "Publicaciones",
    "teaching": "Docencia",
@@ -23,7 +23,7 @@
   "pages": {
    "home": {
     "title": "Dagoberto Mayorca — Investigación científica, inteligencia artificial y liderazgo en TIC",
-    "description": "Sitio de Dagoberto Mayorca Torres: doctor en TIC (Universidad de Granada), investigador en inteligencia artificial aplicada a la salud y Jefe de Infraestructura Tecnológica y Sistemas de Información de la Universidad Mariana."
+    "description": "Dagoberto Mayorca Torres: doctor en TIC (Universidad de Granada), magíster en Ingeniería Computacional e ingeniero físico. Investigación en inteligencia artificial aplicada a la salud y experiencia en gestión tecnológica universitaria y empresarial."
    },
    "about": {
     "title": "Sobre mí",
@@ -34,7 +34,7 @@
     "description": "Líneas de investigación de Dagoberto Mayorca: imagen electrocardiográfica, señales biomédicas, visión por computador, IA aplicada e innovación tecnológica."
    },
    "leadership": {
-    "title": "Liderazgo tecnológico y transformación digital",
+    "title": "Gestión tecnológica y transformación digital",
     "description": "Visión de Dagoberto Mayorca sobre gobierno de TI, infraestructura, sistemas de información, IA institucional y ciberseguridad en la educación superior."
    },
    "projects": {
@@ -178,7 +178,7 @@
    "home": "Home",
    "about": "About",
    "research": "Research",
-   "leadership": "ICT leadership",
+   "leadership": "ICT management",
    "projects": "Projects",
    "publications": "Publications",
    "teaching": "Teaching",
@@ -189,7 +189,7 @@
   "pages": {
    "home": {
     "title": "Dagoberto Mayorca — Scientific research, artificial intelligence and ICT leadership",
-    "description": "Website of Dagoberto Mayorca Torres: PhD in ICT (University of Granada), researcher in artificial intelligence for health, and Head of Technology Infrastructure and Information Systems at Universidad Mariana."
+    "description": "Dagoberto Mayorca Torres: PhD in ICT (University of Granada), MSc in Computational Engineering and engineering physicist. Research in artificial intelligence for health and experience in technology management in academia and industry."
    },
    "about": {
     "title": "About",
@@ -200,7 +200,7 @@
     "description": "Research lines of Dagoberto Mayorca: electrocardiographic imaging, biomedical signals, computer vision, applied AI and technological innovation."
    },
    "leadership": {
-    "title": "Technology leadership and digital transformation",
+    "title": "Technology management and digital transformation",
     "description": "Dagoberto Mayorca’s perspective on IT governance, infrastructure, information systems, institutional AI and cybersecurity in higher education."
    },
    "projects": {
