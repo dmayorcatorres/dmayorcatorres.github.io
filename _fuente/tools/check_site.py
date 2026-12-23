@@ -87,7 +87,9 @@ def main():
         if not p.title.strip(): errors.append(f"{rel}: empty <title>")
         if len(p.meta.get("description", "")) < 50: errors.append(f"{rel}: short meta description")
         if not any(l[2] == "canonical" for l in p.links): errors.append(f"{rel}: no canonical")
-        if "404" not in rel and {l[3] for l in p.links if l[2] == "alternate"} != {"es", "en", "x-default"}: errors.append(f"{rel}: incomplete hreflang")
+        alts = {l[3] for l in p.links if l[2] == "alternate"}
+        single_lang_note = (rel.startswith(("/notas/", "/en/notes/")) and not rel.endswith(("/notas/index.html", "/notes/index.html")) and not alts)  # a note without translation
+        if "404" not in rel and not single_lang_note and alts != {"es", "en", "x-default"}: errors.append(f"{rel}: incomplete hreflang")
         for img in p.imgs:
             if "alt" not in img: errors.append(f"{rel}: <img> without alt ({img.get('src')})")
             if not (img.get("width") and img.get("height")): warnings.append(f"{rel}: <img> without width/height")

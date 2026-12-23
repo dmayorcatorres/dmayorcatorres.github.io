@@ -35,6 +35,7 @@
     var q = document.getElementById("pub-q");
     var fy = document.getElementById("pub-year");
     var ft = document.getElementById("pub-type");
+    var fs = document.getElementById("pub-scope");
     var chips = Array.prototype.slice.call(document.querySelectorAll("[data-topic-chip]"));
     var count = document.getElementById("pub-count");
     var empty = document.getElementById("pub-empty");
@@ -46,7 +47,8 @@
       var needle = norm(q.value.trim());
       var shown = 0;
       items.forEach(function (li) {
-        var ok = (!fy.value || li.dataset.year === fy.value) &&
+        var ok = (!fs.value || li.dataset.group === fs.value) &&
+                 (!fy.value || li.dataset.year === fy.value) &&
                  (!ft.value || li.dataset.type === ft.value) &&
                  (!topic || (" " + li.dataset.topics + " ").indexOf(" " + topic + " ") > -1) &&
                  (!needle || norm(li.textContent).indexOf(needle) > -1);
@@ -63,6 +65,7 @@
         if (fy.value) p.set("anio", fy.value);
         if (ft.value) p.set("tipo", ft.value);
         if (q.value.trim()) p.set("q", q.value.trim());
+        if (fs.value !== "sci") p.set("ambito", fs.value || "todo");
         var s = p.toString();
         history.replaceState(null, "", location.pathname + (s ? "?" + s : ""));
       }
@@ -71,14 +74,23 @@
     topic = params.get("tema") || params.get("topic") || "";
     if (params.get("anio")) fy.value = params.get("anio");
     if (params.get("tipo")) ft.value = params.get("tipo");
+    var amb = params.get("ambito");
+    if (amb) fs.value = amb === "todo" ? "" : amb;
+    var techTypes = ["patent", "software", "prototype", "technical"];
+    if (ft.value && techTypes.indexOf(ft.value) > -1 && fs.value === "sci") fs.value = "tech";
+    if (ft.value && techTypes.indexOf(ft.value) === -1 && fs.value === "tech") fs.value = "sci";
     if (params.get("q")) q.value = params.get("q");
     q.addEventListener("input", function () { apply(true); });
     fy.addEventListener("change", function () { apply(true); });
-    ft.addEventListener("change", function () { apply(true); });
+    ft.addEventListener("change", function () {
+      if (ft.value) fs.value = ["patent", "software", "prototype", "technical"].indexOf(ft.value) > -1 ? "tech" : "sci";
+      apply(true);
+    });
+    fs.addEventListener("change", function () { if (ft.value) ft.value = ""; apply(true); });
     chips.forEach(function (c) {
       c.addEventListener("click", function () { topic = (topic === c.dataset.topicChip) ? "" : c.dataset.topicChip; apply(true); });
     });
-    clear.addEventListener("click", function () { q.value = ""; fy.value = ""; ft.value = ""; topic = ""; apply(true); q.focus(); });
+    clear.addEventListener("click", function () { q.value = ""; fy.value = ""; ft.value = ""; fs.value = "sci"; topic = ""; apply(true); q.focus(); });
     document.getElementById("pub-controls").hidden = false;
     apply(false);
   }

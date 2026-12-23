@@ -46,18 +46,17 @@ Recursos «tecnológicos» aplicados con mesura:
 
 | Sección | ES | EN | Contenido principal |
 |---|---|---|---|
-| Inicio | `/` | `/en/` | Propósito, síntesis, cifras, tres dimensiones, publicaciones destacadas, etapa actual |
-| Sobre mí | `/sobre-mi/` | `/en/about/` | Relato de la evolución profesional y principios |
-| Investigación | `/investigacion/` | `/en/research/` | 5 líneas (con enlace a publicaciones filtradas), contribuciones, innovación, colaboraciones, perfiles |
-| Liderazgo TIC | `/liderazgo-tecnologico/` | `/en/technology-leadership/` | Experiencia que respalda la etapa, visión en 9 frentes, aviso de etapa inicial |
-| Proyectos | `/proyectos/` | `/en/projects/` | 10 proyectos: problema, propósito, método, contribución, resultados, impacto; filtro por área |
-| Publicaciones | `/publicaciones/` | `/en/publications/` | 94 productos (incluidos 26 prototipos y 6 productos técnicos); búsqueda y filtros por año, tipo y tema; DOI; copiar cita |
-| Docencia | `/docencia/` | `/en/teaching/` | 52 trabajos dirigidos (desplegables), vinculaciones, autoría de contenidos, asignaturas |
-| Trayectoria | `/trayectoria/` | `/en/journey/` | Línea de tiempo de 15 hitos |
-| Colaboración | `/colaboracion/` | `/en/collaborate/` | 6 formas de colaborar, contacto por correo y perfiles |
-| Hoja de vida | `/hoja-de-vida/` | `/en/cv/` | Registro completo (índice por secciones) y PDF de 22 páginas en español e inglés |
+| Inicio | `/` | `/en/` | Nombre, línea de especialidad, biografía breve (estudios → investigación → cargos), perfiles, 3 publicaciones seleccionadas, investigación actual y gestión tecnológica |
+| Sobre mí | `/sobre-mi/` | `/en/about/` | Relato profesional, principios y línea de tiempo (`#trayectoria` / `#journey`) |
+| Investigación | `/investigacion/` | `/en/research/` | 5 líneas, contribuciones, colaboraciones y 14 proyectos con filtro por área (`#proyectos` / `#projects`); glosario en inglés |
+| Publicaciones | `/publicaciones/` | `/en/publications/` | 94 productos; filtro «Ámbito» (producción científica por defecto, técnica o todo), búsqueda, año, tipo y tema; DOI; copiar cita |
+| Gestión TIC | `/gestion-tic/` | `/en/ict-management/` | Trayectoria en gestión tecnológica y ejes de gestión |
+| Docencia | `/docencia/` | `/en/teaching/` | 52 trabajos dirigidos, jurados, vinculaciones y asignaturas |
+| Contacto | `/colaboracion/` | `/en/collaborate/` | Formas de colaborar, correo y perfiles |
+| Hoja de vida | `/hoja-de-vida/` | `/en/cv/` | Registro completo (formación primero, luego cargos) y PDF en español e inglés |
+| Biografía y prensa | `/biografia/` | `/en/bio/` | Biografías oficiales de 50, 100 y 250 palabras en ES/EN con botón copiar; fotografía descargable (enlazada desde el pie) |
 
-Las URL anteriores (`/publications.html`, `/projects.html`, `/teaching.html`, `/contact.html`) redirigen a sus equivalentes. Todas las URL nuevas son permanentes y sin extensión.
+Las URL anteriores (`/publications.html`, `/projects.html`, `/teaching.html`, `/contact.html`) y las de la versión previa del rediseño (`/proyectos/`, `/trayectoria/`, `/liderazgo-tecnologico/` y sus equivalentes en inglés) redirigen a su nueva ubicación. Todas las URL nuevas son permanentes y sin extensión.
 
 ## 3.6 Decisión tecnológica
 

@@ -20,13 +20,16 @@ assets/img/dipole-field.svg
 assets/img/og-en.jpg
 assets/img/og-es.jpg
 assets/js/site.js
+biografia/index.html
 colaboracion/index.html
 contact.html
 docencia/index.html
 en/404.html
 en/about/index.html
+en/bio/index.html
 en/collaborate/index.html
 en/cv/index.html
+en/ict-management/index.html
 en/index.html
 en/journey/index.html
 en/projects/index.html
@@ -36,6 +39,7 @@ en/teaching/index.html
 en/technology-leadership/index.html
 favicon-32.png
 favicon.svg
+gestion-tic/index.html
 hoja-de-vida/index.html
 icon-192.png
 icon-512.png

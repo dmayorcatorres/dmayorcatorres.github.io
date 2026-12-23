@@ -80,3 +80,30 @@ npm install axe-core && pip install playwright && playwright install chromium
 python3 tools/a11y_check.py --json a11y-report.json
 npx lighthouse http://localhost:8000/ --view     # con el sitio servido por build.py --serve
 ```
+
+## 5.8 Revisión tras la etapa 1 de la auditoría (23-12-2026)
+
+| Prueba | Resultado |
+|---|---|
+| Chequeo estático (30 páginas, enlaces, hreflang, JSON-LD, datos sensibles) | 0 errores |
+| axe-core WCAG 2.1 AA, 18 páginas × 2 anchos (sin contar páginas de redirección) | 0 infracciones |
+| Lighthouse `/`, `/publicaciones/`, `/biografia/` | Rendimiento 99–100, accesibilidad 100, buenas prácticas 100, SEO 100; CLS 0 |
+| Pruebas funcionales (25), incluidas: ámbito por defecto = producción científica (56), «Todo» (94), «Técnica» (38); redirecciones `/proyectos/`, `/trayectoria/`, `/liderazgo-tecnologico/`; 6 biografías con botón copiar | 25/25 superadas |
+
+## 5.9 Sección de notas y verificación de Search Console (23-12-2026)
+
+| Prueba | Resultado |
+|---|---|
+| Compilación pública (`--publish`) con una nota en borrador | La sección «Notas» no se genera, la nota no aparece en el sitemap |
+| Vista previa con `--borradores` (33 páginas) | 0 errores en el chequeo estático; aviso de borrador visible y `noindex` en la nota |
+| axe-core en `/notas/`, `/en/notes/` y la nota (1366 y 390 px) | 0 infracciones |
+| Etiqueta `google-site-verification` | Solo se emite en el inicio cuando el campo de `profile.json` tiene valor |
+
+## 5.10 Ajustes de redacción, internacionalización y mantenibilidad (23-12-2026)
+
+| Prueba | Resultado |
+|---|---|
+| Archivo JSON con una coma faltante | La generación se detiene antes de escribir nada y muestra archivo, línea, columna y causas probables |
+| Validación de contenidos (campos obligatorios, tipos, `id` únicos, formatos de fecha) | Detectó cuatro prototipos con `id` repetido; corregidos |
+| Flujo «Regenerar sitio» con la opción de imágenes y PDF | Sintaxis YAML válida; la opción está desactivada por defecto |
+| Chequeo estático tras los cambios | 0 errores en 30 páginas |

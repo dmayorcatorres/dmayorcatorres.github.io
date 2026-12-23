@@ -35,6 +35,8 @@ git add -A && git commit -m "Actualizar sitio" && git push
 
 ### Dónde se cambia cada cosa
 
+Ejemplos listos para copiar y las reglas del formato JSON: `_fuente/docs/07-guia-de-edicion.md`.
+
 | Quiero… | Archivo |
 |---|---|
 | Añadir una publicación | `_fuente/content/publications.json` (copie un bloque y edítelo; `topics` admite `ecgi, biosignals, vision, ai, iot, biomech, agro, education`; `"featured": true` la muestra en Inicio) |
@@ -47,8 +49,8 @@ git add -A && git commit -m "Actualizar sitio" && git push
 | Editar los textos «Sobre mí», «Liderazgo» o «Colaboración» | `content/pages/es/*.html` y `content/pages/en/*.html` |
 | Cambiar etiquetas, menús, títulos SEO o descripciones | `content/i18n.json` |
 | Cambiar colores o tipografía | `static/assets/css/site.css` (variables al inicio) |
-| Cambiar la fotografía | `python3 _fuente/tools/make_images.py ruta/a/foto.jpg` (requiere Pillow y Playwright) |
-| Regenerar los PDF de la hoja de vida | `python3 _fuente/tools/build.py && python3 _fuente/tools/make_pdfs.py && python3 _fuente/tools/build.py --publish` (requiere Playwright) |
+| Cambiar la fotografía | Desde GitHub: subir `_fuente/foto-nueva.jpg` y ejecutar «Regenerar sitio» con la casilla de imágenes y PDF marcada (guía 7.7). En local: `python3 _fuente/tools/make_images.py ruta/a/foto.jpg` (requiere Pillow y Playwright) |
+| Regenerar los PDF de la hoja de vida | Desde GitHub: «Regenerar sitio» con la casilla de imágenes y PDF marcada. En local: `python3 _fuente/tools/build.py && python3 _fuente/tools/make_pdfs.py && python3 _fuente/tools/build.py --publish` (requiere Playwright) |
 
 Tras cualquier cambio, regenere el sitio (opción A u opción B). Si el chequeo de calidad falla, el flujo «Regenerar sitio» no guarda nada.
 
@@ -67,6 +69,32 @@ Tras cualquier cambio, regenere el sitio (opción A u opción B). Si el chequeo 
 - [ ] Regenerar los PDF de la hoja de vida.
 - [ ] Ejecutar la auditoría de accesibilidad local (`_fuente/tools/a11y_check.py`) y revisar el informe.
 - [ ] Revisar que los enlaces externos (DOI, perfiles) sigan activos.
+
+## 4.6 Notas (sección «Notas» / «Notes»)
+
+La sección aparece en el sitio solo cuando existe al menos una nota publicada; mientras tanto no hay ninguna página vacía.
+
+1. Copie `_fuente/content/notes/_plantilla.md` con un nombre nuevo (por ejemplo `2027-02-ia-responsable.md`). Los archivos que empiezan por `_` se ignoran.
+2. Complete la cabecera: `slug` (dirección, sin tildes ni espacios), `lang` (`es` o `en`), `title`, `date` (AAAA-MM-DD), `description` y `status`.
+3. Escriba el texto en Markdown sencillo: subtítulos `##`, listas, **negrita**, *cursiva* y enlaces.
+4. Revise el borrador en local: `python3 _fuente/tools/build.py --serve --borradores` y abra `http://localhost:8000/notas/`. Los borradores **nunca** se publican: ni `--publish` ni la acción «Regenerar sitio» los incluyen.
+5. Cuando esté lista, cambie `status: borrador` por `status: publicado` y publique como siempre (apartado 4.1). La nota se añade sola al menú del pie, al sitemap y a los datos estructurados (`BlogPosting`).
+6. Si escribe la misma nota en el otro idioma, use el mismo valor en `translation` en ambas (el `slug` de la otra) para que se enlacen entre sí.
+
+Ya hay un borrador para revisar: `_fuente/content/notes/2027-01-ecgi-explicada.md` («Ver la actividad eléctrica del corazón desde la piel»).
+
+## 4.7 Google Search Console (una sola vez)
+
+Search Console indica a Google que el sitio es suyo y le entrega el mapa del sitio para que lo indexe antes.
+
+1. Entre en <https://search.google.com/search-console> con su cuenta de Google y elija **Agregar propiedad → Prefijo de la URL**: `https://dagoberto-mayorca.com/`.
+2. Como método de verificación elija **Etiqueta HTML**. Google muestra algo como `<meta name="google-site-verification" content="AbC123…">`.
+3. Copie solo el valor de `content` en `_fuente/content/profile.json`, campo `"google_site_verification"`, y publique (apartado 4.1). El generador añade la etiqueta a la página de inicio.
+4. Cuando la página publicada se haya actualizado (1–2 minutos), pulse **Verificar** en Search Console.
+5. En **Sitemaps**, envíe `sitemap.xml`.
+6. Opcional: repita los pasos con Bing Webmaster Tools, que permite importar la propiedad desde Search Console.
+
+Alternativa sin tocar el sitio: la verificación por **proveedor de nombres de dominio** (registro TXT en el DNS donde compró el dominio) cubre también `www` y no depende de ninguna etiqueta.
 
 ## 4.5 Estructura del repositorio
 

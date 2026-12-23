@@ -6,6 +6,7 @@ Zero dependencies (Python 3.9+ standard library only).
 
     python3 _fuente/tools/build.py --publish   # writes the site at the repository root (what GitHub Pages serves)
     python3 _fuente/tools/build.py --serve     # preview build in _fuente/_site, served on http://localhost:8000
+    python3 _fuente/tools/build.py --serve --borradores   # same, including notes marked «status: borrador»
 
 Content lives in ./content (JSON + HTML fragments). Static assets live in ./static.
 Nothing in ./_site should be edited by hand: it is regenerated on every build.
@@ -32,7 +33,41 @@ BUILD_DATE = _dt.date.today().isoformat()
 
 # --------------------------------------------------------------------------- data
 def load(name):
-    return json.loads((CONTENT / name).read_text(encoding="utf-8"))
+    """Read a content file; on a syntax error, explain where it is in plain Spanish (most edits happen on github.com)."""
+    text = (CONTENT / name).read_text(encoding="utf-8")
+    try:
+        return json.loads(text)
+    except json.JSONDecodeError as err:
+        lines = text.splitlines()
+        ctx = "\n".join(f"  {i + 1:>4} | {lines[i]}" for i in range(max(0, err.lineno - 3), min(len(lines), err.lineno + 1)))
+        raise SystemExit(
+            f"\nERROR en _fuente/content/{name}, línea {err.lineno}, columna {err.colno}: {err.msg}\n{ctx}\n"
+            "Causas habituales: falta una coma entre dos bloques { … }, sobra una coma antes de } o ], "
+            "comillas sin cerrar o comillas tipográficas (“ ”) en lugar de \" \". Vea _fuente/docs/07-guia-de-edicion.md.\n")
+
+
+def validate():
+    """Catch the most likely editing mistakes before any page is written."""
+    probs = []
+    types = set(I18N["es"]["pub_types"])
+    for i, p in enumerate(PUBS, 1):
+        for k in ("id", "type", "year", "title", "authors", "topics"):
+            if k not in p: probs.append(f"publications.json, publicación n.º {i} («{p.get('title', '?')[:50]}»): falta el campo «{k}»")
+        if p.get("type") not in types: probs.append(f"publications.json, publicación n.º {i}: «type» debe ser uno de {sorted(types)}")
+        if not isinstance(p.get("year"), int): probs.append(f"publications.json, publicación n.º {i}: «year» debe ser un número sin comillas, p. ej. 2027")
+    ids = [p.get("id") for p in PUBS]
+    for d in sorted({x for x in ids if ids.count(x) > 1}): probs.append(f"publications.json: el «id» «{d}» está repetido")
+    for i, t in enumerate(ACT["talks"], 1):
+        if t.get("kind") not in ("invited", "talk", "poster", "organization"): probs.append(f"activities.json, ponencia n.º {i}: «kind» debe ser invited, talk, poster u organization")
+        if not re.match(r"^\d{4}(-\d{2}){0,2}$", str(t.get("date", ""))): probs.append(f"activities.json, ponencia n.º {i}: «date» debe tener la forma AAAA-MM o AAAA-MM-DD")
+        if t.get("video") and not str(t["video"]).startswith("https://"): probs.append(f"activities.json, ponencia n.º {i}: «video» debe empezar por https://")
+    for i, x in enumerate(SUP["supervision"], 1):
+        if x.get("level") not in ("master", "undergrad"): probs.append(f"supervision.json, trabajo n.º {i}: «level» debe ser master o undergrad")
+        if not isinstance(x.get("year"), int): probs.append(f"supervision.json, trabajo n.º {i}: «year» debe ser un número sin comillas")
+    start = PROFILE.get("current_role", {}).get("start")
+    if start and not re.match(r"^\d{4}(-\d{2})?$", str(start)): probs.append("profile.json: «current_role.start» debe tener la forma AAAA-MM, p. ej. \"2026-12\"")
+    if probs:
+        raise SystemExit("\nHay que corregir el contenido antes de generar el sitio:\n- " + "\n- ".join(probs) + "\n")
 
 
 I18N = load("i18n.json")
@@ -45,6 +80,69 @@ TEACHING = load("teaching.json")
 SUP = load("supervision.json")
 ACT = load("activities.json")
 ROUTES = I18N["routes"]
+DRAFTS = "--borradores" in sys.argv and "--publish" not in sys.argv   # drafts only ever appear in the local preview
+
+
+def md_inline(t):
+    t = e(t)
+    t = re.sub(r"`([^`]+)`", r"<code>\1</code>", t)
+    t = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", t)
+    t = re.sub(r"(?<![\*\w])\*(?!\s)(.+?)(?<!\s)\*(?!\*)", r"<em>\1</em>", t)
+    t = re.sub(r"\[([^\]]+)\]\(([^)\s]+)\)", r'<a href="\2">\1</a>', t)
+    return t
+
+
+def md_to_html(md):
+    """Small Markdown subset for notes: ## / ### headings, paragraphs, - and 1. lists, > quotes, **bold**, *italics*, `code`, [links](url)."""
+    out, para, lst, kind = [], [], [], None
+    def flush():
+        nonlocal para, lst, kind
+        if para: out.append(f"<p>{md_inline(' '.join(para))}</p>"); para = []
+        if lst: out.append(f"<{kind}>" + "".join(f"<li>{md_inline(i)}</li>" for i in lst) + f"</{kind}>"); lst = []; kind = None
+    for line in md.splitlines():
+        st = line.strip()
+        if not st: flush(); continue
+        m = re.match(r"^(#{2,3})\s+(.*)", st)
+        if m: flush(); lvl = len(m.group(1)); out.append(f"<h{lvl}>{md_inline(m.group(2))}</h{lvl}>"); continue
+        m = re.match(r"^(?:[-*]|(\d+)\.)\s+(.*)", st)
+        if m:
+            k = "ol" if m.group(1) else "ul"
+            if para or (lst and kind != k): flush()
+            kind = k; lst.append(m.group(2)); continue
+        if st.startswith(">"): flush(); out.append(f"<blockquote><p>{md_inline(st.lstrip('> '))}</p></blockquote>"); continue
+        if lst: lst[-1] += " " + st
+        else: para.append(st)
+    flush()
+    return "\n".join(out)
+
+
+def load_notes():
+    notes = []
+    for f in sorted((CONTENT / "notes").glob("*.md")):
+        if f.name.startswith("_"): continue
+        raw = f.read_text(encoding="utf-8")
+        m = re.match(r"^---\n(.*?)\n---\n(.*)$", raw, re.S)
+        if not m: raise SystemExit(f"{f}: falta la cabecera --- … ---")
+        meta = {}
+        for ln in m.group(1).splitlines():
+            if ":" in ln:
+                k, v = ln.split(":", 1); meta[k.strip()] = v.strip()
+        for k in ("slug", "lang", "title", "date", "description", "status"):
+            if not meta.get(k): raise SystemExit(f"{f}: falta el campo «{k}»")
+        if meta["status"] not in ("publicado", "borrador"): raise SystemExit(f"{f}: status debe ser «publicado» o «borrador»")
+        if meta["status"] == "borrador" and not DRAFTS: continue
+        meta["body"] = m.group(2); meta["source"] = f.name
+        notes.append(meta)
+    return sorted(notes, key=lambda n: n["date"], reverse=True)
+
+
+NOTES = load_notes()
+if not NOTES:
+    ROUTES.pop("notes", None)   # the section appears only once there is something to read
+
+
+def note_url(n):
+    return ROUTES["notes"][n["lang"]] + n["slug"] + "/"
 SITE = PROFILE["site_url"].rstrip("/")
 
 
@@ -158,7 +256,7 @@ def scholarly_ld(p):
 # --------------------------------------------------------------------------- layout
 def nav_html(lang, page):
     L = I18N[lang]
-    items = ["about", "research", "leadership", "projects", "publications", "teaching", "journey", "collaborate"]
+    items = ["about", "research", "publications", "leadership", "teaching", "collaborate"]
     li = []
     for k in items:
         cur = ' aria-current="page"' if k == page else ""
@@ -168,7 +266,7 @@ def nav_html(lang, page):
     return "".join(li)
 
 
-def layout(lang, page, body, *, title=None, description=None, head_extra="", ld_extra=None, path=None, alt_path=None, robots="index,follow"):
+def layout(lang, page, body, *, title=None, description=None, head_extra="", ld_extra=None, path=None, alt_path=None, robots="index,follow", translated=False):
     L = I18N[lang]
     other = "en" if lang == "es" else "es"
     meta = L["pages"].get(page, {})
@@ -191,14 +289,16 @@ def layout(lang, page, body, *, title=None, description=None, head_extra="", ld_
     if ld_extra: graph.extend(ld_extra)
     ld = json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     hreflang = ""
-    if page in ROUTES or page == "home":
+    if page in ROUTES or page == "home" or translated:
         es_p, en_p = (path, alt_path) if lang == "es" else (alt_path, path)
         hreflang = (f'<link rel="alternate" hreflang="es" href="{abs_url(es_p)}">'
                     f'<link rel="alternate" hreflang="en" href="{abs_url(en_p)}">'
                     f'<link rel="alternate" hreflang="x-default" href="{abs_url(en_p)}">')
-    me_links = "".join(f'<link rel="me" href="{e(p["url"])}">' for p in PROFILE["profiles"] if p["url"] and p["id"] in ("orcid", "github"))
+    me_links = "".join(f'<link rel="me" href="{e(p["url"])}">' for p in PROFILE["profiles"] if p["url"] and p["id"] in ("orcid", "github", "linkedin"))
     year = _dt.date.today().year
-    foot_nav = "".join(f'<li><a href="{url(k, lang)}">{e(L["nav"][k])}</a></li>' for k in ("about", "research", "leadership", "projects", "publications", "teaching", "journey", "collaborate", "cv"))
+    gsv = (f'\n<meta name="google-site-verification" content="{e(PROFILE["google_site_verification"])}">'
+           if PROFILE.get("google_site_verification") and page == "home" else "")
+    foot_nav = "".join(f'<li><a href="{url(k, lang)}">{e(L["nav"][k])}</a></li>' for k in ("about", "research", "publications", "leadership", "teaching", "notes", "collaborate", "cv", "bio") if k in ROUTES)
     return f"""<!doctype html>
 <html lang="{lang}" class="no-js">
 <head>
@@ -208,7 +308,7 @@ def layout(lang, page, body, *, title=None, description=None, head_extra="", ld_
 <meta name="description" content="{e(description)}">
 <meta name="author" content="{e(PROFILE['name'])}">
 <meta name="robots" content="{robots}">
-<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="referrer" content="strict-origin-when-cross-origin">{gsv}
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
 <meta name="theme-color" content="#F8FAFC">
 <link rel="canonical" href="{canonical}">
@@ -230,7 +330,7 @@ def layout(lang, page, body, *, title=None, description=None, head_extra="", ld_
 <meta property="og:image" content="{og_img}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="{e(PROFILE['brand'] + ' — ' + PROFILE['motto'][lang])}">
+<meta property="og:image:alt" content="{e(PROFILE['name'] + ' — ' + PROFILE['tagline'][lang])}">
 <meta property="og:locale" content="{L['locale']}">
 <meta property="og:locale:alternate" content="{I18N[other]['locale']}">
 <meta name="twitter:card" content="summary_large_image">
@@ -255,7 +355,7 @@ def layout(lang, page, body, *, title=None, description=None, head_extra="", ld_
     <div class="footer-grid">
       <div>
         <div class="footer-brand">{MONOGRAM}<span>{e(PROFILE['name'])}</span></div>
-        <p>{e(PROFILE['motto'][lang])}</p>
+        <p>{e(PROFILE['tagline'][lang])}</p>
         <p><a href="mailto:{e(PROFILE['email'])}">{e(PROFILE['email'])}</a><br>{e(PROFILE['location'][lang])}</p>
       </div>
       <nav aria-label="{e(L['nav_label'])} (footer)"><h2>{'Secciones' if lang == 'es' else 'Sections'}</h2><ul>{foot_nav}</ul></nav>
@@ -273,7 +373,7 @@ def layout(lang, page, body, *, title=None, description=None, head_extra="", ld_
 def page_head(lang, page, title, intro, eyebrow=None):
     L = I18N[lang]
     crumbs = f'<nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="{url("home", lang)}">{e(L["nav"]["home"])}</a></li><li aria-current="page">{e(L["nav"].get(page, title))}</li></ol></nav>'
-    eb = f'<p class="eyebrow">{e(eyebrow)}</p>' if eyebrow else ""
+    eb = ""  # editorial style: no label above page titles
     return f"""<section class="page-head band">
   <div class="hero-art" aria-hidden="true"><img src="/assets/img/dipole-field.svg" alt="" width="1000" height="760"></div>
   <div class="wrap">{crumbs}{eb}<h1>{e(title)}</h1><p>{e(intro)}</p></div>
@@ -312,10 +412,14 @@ def pub_link(p, lang):
     return ""
 
 
+TECH_TYPES = ("patent", "software", "prototype", "technical")
+
+
 def pub_item(p, lang):
     L = I18N[lang]
     metric = f'<span class="metric">{e(p["metrics"])}</span>' if p.get("metrics") else ""
-    return (f'<li class="pub" data-year="{p["year"]}" data-type="{p["type"]}" data-topics="{" ".join(p["topics"])}">'
+    grp = "tech" if p["type"] in TECH_TYPES else "sci"
+    return (f'<li class="pub" data-year="{p["year"]}" data-type="{p["type"]}" data-group="{grp}" data-topics="{" ".join(p["topics"])}">'
             f'<div><p class="t">{e(p["title"])}</p><p class="a">{fmt_authors(p["authors"])}</p><p class="v">{e(p["venue"])}</p></div>'
             f'<div class="tools"><span class="ptype">{e(L["pub_types"][p["type"]])}</span>{metric}{pub_link(p, lang)}'
             f'<button type="button" class="copy-cite js-only" data-cite="{e(citation(p))}">{e(L["ui"]["copy_citation"])}<span class="visually-hidden">: {e(p["title"])}</span></button></div></li>')
@@ -347,7 +451,7 @@ def talks_block(lang, open_first=False):
     out = []
     for k in kinds:
         items = [t for t in ACT["talks"] if t["kind"] == k]
-        rows = "".join(f'<li><span class="y">{e(t["date"][:7])}</span><div>{e(t["text"])}{(" <span class=\"m\">(" + e(u["accepted"]) + ")</span>") if t.get("accepted") else ""}</div></li>' for t in items)
+        rows = "".join(f'<li><span class="y">{e(t["date"][:7])}</span><div>{e(t["text"])}{(" <span class=\"m\">(" + e(u["accepted"]) + ")</span>") if t.get("accepted") else ""}{(" · <a href=\"" + e(t["video"]) + "\" rel=\"noopener\">" + e(u["video"]) + "</a>") if t.get("video") else ""}</div></li>' for t in items)
         out.append(f'<details class="disclosure"><summary>{e(u["talk_kinds"][k])} ({len(items)})</summary><div class="inner"><ul class="thesis-list">{rows}</ul></div></details>')
     return "".join(out)
 
@@ -373,102 +477,52 @@ ICONS = {
 def page_home(lang):
     L = I18N[lang]; S = stats(); u = L["ui"]
     es = lang == "es"
-    h1 = "Dagoberto Mayorca Torres"
-    role_line = ("Investigación científica en inteligencia artificial y experiencia en gestión tecnológica en la universidad y la empresa"
-                 if es else "Scientific research in artificial intelligence and experience in technology management in academia and industry")
-    lead = ("Más de quince años entre la investigación aplicada —visión por computador, señales biomédicas e imagen electrocardiográfica con aprendizaje profundo— y la dirección de proyectos, equipos y sistemas tecnológicos en Suiza, Colombia y programas académicos internacionales."
-            if es else
-            "Over fifteen years combining applied research (computer vision, biomedical signals and electrocardiographic imaging with deep learning) with the management of projects, teams and technology systems in Switzerland, Colombia and international academic programmes.")
-    studies = [("Doctorado en Tecnologías de la Información y la Comunicación, Mención Internacional", "Universidad de Granada"),
-               ("Maestría en Ingeniería Computacional", "Universidad de Caldas"),
-               ("Especialización en Gerencia de Proyectos", "Universidad del Cauca"),
-               ("Ingeniería Física", "Universidad del Cauca")] if es else [
-               ("PhD in Information and Communication Technologies, International Mention", "University of Granada"),
-               ("MSc in Computational Engineering", "Universidad de Caldas"),
-               ("Specialization in Project Management", "Universidad del Cauca"),
-               ("BSc in Engineering Physics", "Universidad del Cauca")]
-    posts = [(PROFILE["current_role"][lang], "Universidad Mariana"),
-             ("Profesor investigador, Ingeniería Mecatrónica" if es else "Research professor, Mechatronics Engineering", "Universidad Mariana"),
-             ("Profesor del Máster en Inteligencia Artificial" if es else "Lecturer, Master’s in Artificial Intelligence", "UNIR (España)" if es else "UNIR (Spain)"),
-             ("Investigador Sénior y par evaluador" if es else "Senior Researcher and peer reviewer", "MinCiencias")]
-    cred = lambda rows: "".join(f"<li><strong>{e(a)}</strong><span>{e(b)}</span></li>" for a, b in rows)
-    credentials = (f'<div class="creds"><div><h2 class="creds-h">{"Formación" if es else "Education"}</h2><ul>{cred(studies)}</ul></div>'
-                   f'<div><h2 class="creds-h">{"Cargos" if es else "Positions"}</h2><ul>{cred(posts)}</ul></div></div>')
-    eyebrow = "Investigación científica · Inteligencia artificial · Gestión tecnológica" if es else "Scientific research · Artificial intelligence · Technology management"
-    cap_role = PROFILE["current_role"][lang]
+    bio = ("Dagoberto Mayorca Torres es doctor en Tecnologías de la Información y la Comunicación por la Universidad de Granada (España), con Mención Internacional, magíster en Ingeniería Computacional e ingeniero físico. "
+           "Investiga en inteligencia artificial aplicada a la salud —en particular, la reconstrucción no invasiva de la actividad eléctrica del corazón— y es Investigador Sénior del sistema nacional de ciencia de Colombia (MinCiencias). "
+           "En la Universidad Mariana dirige la infraestructura tecnológica y los sistemas de información y es profesor investigador. También enseña en el Máster en Inteligencia Artificial de la Universidad Internacional de La Rioja (UNIR)."
+           if es else
+           "Dagoberto Mayorca Torres holds a PhD in Information and Communication Technologies from the University of Granada (Spain), with International Mention, an MSc in Computational Engineering and a degree in Engineering Physics. "
+           "He researches artificial intelligence for health, in particular the non-invasive reconstruction of the heart’s electrical activity, and is a Senior Researcher in Colombia’s national science system (MinCiencias). "
+           "At Universidad Mariana he leads technology infrastructure and information systems and is a research professor. He also teaches in the Master’s in Artificial Intelligence at Universidad Internacional de La Rioja (UNIR).")
     hero = f"""<section class="hero band" aria-labelledby="hero-h">
   <div class="hero-art" aria-hidden="true"><img src="/assets/img/dipole-field.svg" alt="" width="1000" height="760"></div>
   <div class="wrap hero-grid">
     <div>
-      <p class="eyebrow">{e(eyebrow)}</p>
-      <h1 id="hero-h">{e(h1)}</h1>
-      <p class="hero-role">{e(role_line)}</p>
-      <p class="lead">{lead}</p>
-      {credentials}
+      <h1 id="hero-h">{e(PROFILE['name'])}</h1>
+      <p class="hero-role">{e(PROFILE['tagline'][lang])}</p>
+      <p class="lead">{e(bio)}</p>
       <div class="actions">
-        <a class="btn btn-primary" href="{url('cv', lang)}">{'Ver hoja de vida' if es else 'View CV'}</a>
-        <a class="btn btn-ghost" href="{url('research', lang)}">{'Investigación' if es else 'Research'}</a>
-        <a class="btn btn-ghost" href="{url('leadership', lang)}">{'Gestión tecnológica' if es else 'Technology management'}</a>
+        <a class="btn btn-primary" href="{url('cv', lang)}">{'Hoja de vida' if es else 'Curriculum vitae'}</a>
+        <a class="btn btn-ghost" href="{url('publications', lang)}">{'Publicaciones' if es else 'Publications'}</a>
       </div>
-      <p class="motto">{e(PROFILE['motto'][lang])}</p>
+      <ul class="hero-links">{"".join(f'<li><a href="{e(p["url"])}" rel="me noopener">{e(p["label"])}</a></li>' for p in PROFILE["profiles"] if p["url"])}</ul>
     </div>
-    <figure class="portrait">{picture(lang)}<figcaption><strong>{e(PROFILE['name'])}</strong>Pasto, Colombia · {'Español e inglés' if es else 'Spanish and English'}</figcaption></figure>
+    <figure class="portrait">{picture(lang)}</figure>
   </div>
 </section>"""
-    facts = [
-        (str(S["journal"] + S["conference"]), "artículos en revistas y congresos" if es else "journal and conference papers"),
-        (str(S["sup_total"]), ("trabajos de grado y de máster dirigidos" if es else "bachelor’s and master’s theses supervised")),
-        ("IS", "Investigador Sénior reconocido por MinCiencias" if es else "Senior Researcher recognized by MinCiencias"),
-        (str(S["patent"]), "patente de invención concedida" if es else "invention patent granted"),
-    ]
-    facts_html = "".join(f"<div><dt>{e(t)}</dt><dd>{e(n)}</dd></div>" for n, t in facts)
-    dims = [
-        ("research", "Investigación científica" if es else "Scientific research",
-         "Aprendizaje profundo para problemas inversos en salud, señales biomédicas y visión por computador." if es else "Deep learning for inverse problems in health, biomedical signals and computer vision.",
-         ["Imagen electrocardiográfica (ECGI)", "Modelos generativos y regularización física", "Señales biomédicas e IA para la salud"] if es else ["Electrocardiographic imaging (ECGI)", "Generative models and physics-informed regularization", "Biomedical signals and AI for health"]),
-        ("leadership", "Tecnologías de la información" if es else "Information technology",
-         "Arquitecturas, infraestructura y sistemas de información al servicio de la misión institucional." if es else "Architectures, infrastructure and information systems that serve the institutional mission.",
-         ["Infraestructura y arquitectura digital", "Sistemas de información e interoperabilidad", "Ciberseguridad y continuidad"] if es else ["Infrastructure and digital architecture", "Information systems and interoperability", "Cybersecurity and continuity"]),
-        ("teaching", "Liderazgo e innovación" if es else "Leadership and innovation",
-         "Formación de talento, gestión de proyectos y transformación digital en la educación superior." if es else "Talent development, project management and digital transformation in higher education.",
-         [f"{S['sup_total']} trabajos de grado dirigidos", "Docencia en un máster internacional de IA", "Gestión de proyectos tecnológicos"] if es else [f"{S['sup_total']} theses supervised", "Teaching in an international AI master’s", "Technology project management"]),
-    ]
-    dims_html = "".join(
-        f'<article class="dim"><span class="icon">{ICONS[k]}</span><h3>{e(t)}</h3><p>{e(d)}</p><ul>{"".join(f"<li>{e(x)}</li>" for x in lst)}</ul>'
-        f'<a class="arrow-link" href="{url(k, lang)}">{e(L["nav"][k])}</a></article>' for k, t, d, lst in dims)
-    cont = ("No son tres perfiles distintos, sino una misma trayectoria: el método de la investigación —medir, validar, documentar— aplicado a problemas cada vez más amplios, del laboratorio a la institución."
-            if es else "These are not three separate profiles but one path: the method of research (measure, validate, document) applied to ever-broader problems, from the lab to the institution.")
     feat = "".join(pub_card(p, lang) for p in featured_pubs())
+    mgmt = ("Coordinó proyectos de I+D en Trace Technologies (Suiza) y Kawara Solutions (Colombia). En la Universidad Mariana coordinó la internacionalización de Ingeniería Mecatrónica y hoy dirige la infraestructura tecnológica y los sistemas de información. Fue además ejecutor técnico del programa nacional de formación en inteligencia artificial Talento Tech (MinTIC)."
+            if es else
+            "He coordinated R&D projects at Trace Technologies (Switzerland) and Kawara Solutions (Colombia). At Universidad Mariana he coordinated internationalization for Mechatronics Engineering and now leads technology infrastructure and information systems. He was also technical lead of Talento Tech, Colombia’s national AI training programme.")
     return layout(lang, "home", f"""{hero}
-<section class="section facts-sec" aria-labelledby="facts-h">
-  <div class="wrap"><h2 id="facts-h" class="visually-hidden">{'En cifras' if es else 'At a glance'}</h2><dl class="facts">{facts_html}</dl></div>
-</section>
-<section class="section" aria-labelledby="dim-h">
+<section class="section" aria-labelledby="pub-h">
   <div class="wrap">
-    <div class="section-head"><div><p class="eyebrow">{'Una trayectoria integrada' if es else 'One integrated path'}</p><h2 id="dim-h">{'Ciencia, tecnología y liderazgo' if es else 'Science, technology and leadership'}</h2></div></div>
-    <div class="dimensions">{dims_html}</div>
-    <p class="continuum">{e(cont)}</p>
-  </div>
-</section>
-<section class="section alt" aria-labelledby="pub-h">
-  <div class="wrap">
-    <div class="section-head"><div><p class="eyebrow">{'Producción reciente' if es else 'Recent work'}</p><h2 id="pub-h">{'Publicaciones destacadas' if es else 'Selected publications'}</h2></div>
-    <a class="arrow-link" href="{url('publications', lang)}">{'Ver las' if es else 'See all'} {S['total']} {'publicaciones y productos' if es else 'publications and outputs'}</a></div>
+    <div class="section-head"><h2 id="pub-h">{'Publicaciones seleccionadas' if es else 'Selected publications'}</h2>
+    <a class="arrow-link" href="{url('publications', lang)}">{'Todas las publicaciones' if es else 'All publications'}</a></div>
     <div class="pub-feature">{feat}</div>
   </div>
 </section>
-<section class="section" aria-labelledby="now-h">
+<section class="section alt" aria-labelledby="now-h">
   <div class="wrap grid-2">
     <div>
-      <p class="eyebrow">{'Experiencia organizacional' if es else 'Organizational experience'}</p>
-      <h2 id="now-h">{'Gestión de tecnología, proyectos y equipos' if es else 'Managing technology, projects and teams'}</h2>
-      <p>{'Coordinación científica y gerencia de proyectos tecnológicos en Trace Technologies (Suiza) y Kawara Solutions (Colombia); coordinación de internacionalización y comités académicos en la Universidad Mariana; ejecución técnica de un programa nacional de formación en inteligencia artificial (Talento Tech, MinTIC); y dirección de la infraestructura tecnológica y los sistemas de información de la Universidad Mariana.' if es else 'Scientific coordination and technology project management at Trace Technologies (Switzerland) and Kawara Solutions (Colombia); internationalization and academic committees at Universidad Mariana; technical lead of a national AI training programme (Talento Tech, Colombian ICT Ministry); and leadership of technology infrastructure and information systems at Universidad Mariana.'}</p>
-      <a class="arrow-link" href="{url('leadership', lang)}">{'Gestión tecnológica' if es else 'Technology management'}</a>
+      <h2 id="now-h">{'Investigación actual' if es else 'Current research'}</h2>
+      <p>{'Proyecto INTI3-217: una arquitectura de aprendizaje profundo multimodal, con regularización fisicomatemática y fisiológica, para reconstruir imágenes electrocardiográficas sin procedimientos invasivos.' if es else 'Project INTI3-217: a multimodal deep-learning architecture with physical-mathematical and physiological regularization to reconstruct electrocardiographic images without invasive procedures.'}</p>
+      <a class="arrow-link" href="{url('research', lang)}#{'proyectos' if es else 'projects'}">{'Proyectos de investigación' if es else 'Research projects'}</a>
     </div>
-    <div class="card">
-      <h3>{'Investigación en curso' if es else 'Current research'}</h3>
-      <p>{'Proyecto INTI3-217: aprendizaje profundo multimodal con regularización fisicomatemática y fisiológica para reconstruir imágenes electrocardiográficas sin procedimientos invasivos.' if es else 'Project INTI3-217: multimodal deep learning with physical-mathematical and physiological regularization to reconstruct electrocardiographic images without invasive procedures.'}</p>
-      <a class="arrow-link" href="{url('projects', lang)}">{e(L['nav']['projects'])}</a>
+    <div>
+      <h2>{'Gestión tecnológica' if es else 'Technology management'}</h2>
+      <p>{e(mgmt)}</p>
+      <a class="arrow-link" href="{url('leadership', lang)}">{e(L['nav']['leadership'])}</a>
     </div>
   </div>
 </section>
@@ -497,6 +551,10 @@ def page_about(lang):
 <a class="arrow-link" href="{url('cv', lang)}">{e(L['nav']['cv'])}</a></aside>"""
     return layout(lang, "about", f"""{head}
 <section class="section"><div class="wrap layout-aside"><div>{fragment(lang, 'about')}</div>{aside}</div></section>
+<section class="section" aria-labelledby="journey-h" id="{'trayectoria' if es else 'journey'}"><div class="wrap">
+  <div class="section-head"><h2 id="journey-h">{'Trayectoria' if es else 'Career timeline'}</h2></div>
+  {timeline_html(lang)}
+</div></section>
 {cta_band(lang)}""")
 
 
@@ -521,31 +579,36 @@ def page_research(lang):
     innov_html = "".join(f'<div class="stat"><b>{e(n)}</b><span>{e(t)}</span></div>' for n, t in innov)
     return layout(lang, "research", f"""{head}
 <section class="section" aria-labelledby="lines-h"><div class="wrap">
-  <div class="section-head"><div><p class="eyebrow">{'Líneas' if es else 'Lines'}</p><h2 id="lines-h">{'Líneas de investigación' if es else 'Research lines'}</h2></div></div>
+  <div class="section-head"><div><h2 id="lines-h">{'Líneas de investigación' if es else 'Research lines'}</h2></div></div>
   <div class="lines">{"".join(lines)}</div>
 </div></section>
+<section class="section" aria-labelledby="proj-h" id="{'proyectos' if es else 'projects'}"><div class="wrap">
+  <div class="section-head"><h2 id="proj-h">{'Proyectos' if es else 'Projects'}</h2><p>{'Cada proyecto se describe con el problema, el método, la contribución personal y los resultados verificables.' if es else 'Each project is described by problem, method, personal contribution and verifiable results.'}</p></div>
+  {projects_html(lang)}
+</div></section>
 <section class="section alt" aria-labelledby="fp-h"><div class="wrap">
-  <div class="section-head"><div><p class="eyebrow">{'Contribuciones' if es else 'Contributions'}</p><h2 id="fp-h">{'Contribuciones científicas destacadas' if es else 'Key scientific contributions'}</h2></div><a class="arrow-link" href="{url('publications', lang)}">{e(L['nav']['publications'])}</a></div>
+  <div class="section-head"><div><h2 id="fp-h">{'Contribuciones científicas destacadas' if es else 'Key scientific contributions'}</h2></div><a class="arrow-link" href="{url('publications', lang)}">{e(L['nav']['publications'])}</a></div>
   <div class="pub-feature">{feat}</div>
 </div></section>
 <section class="section" aria-labelledby="in-h"><div class="wrap">
-  <div class="section-head"><div><p class="eyebrow">{'Innovación' if es else 'Innovation'}</p><h2 id="in-h">{'Desarrollo tecnológico y transferencia' if es else 'Technology development and transfer'}</h2></div></div>
+  <div class="section-head"><div><h2 id="in-h">{'Desarrollo tecnológico y transferencia' if es else 'Technology development and transfer'}</h2></div></div>
   <div class="stat-row">{innov_html}</div>
 </div></section>
 <section class="section" aria-labelledby="talks-h"><div class="wrap">
-  <div class="section-head"><div><p class="eyebrow">{'Divulgación científica' if es else 'Science communication'}</p><h2 id="talks-h">{'Ponencias, conferencias y eventos' if es else 'Talks, lectures and events'}</h2>
+  <div class="section-head"><div><h2 id="talks-h">{'Ponencias, conferencias y eventos' if es else 'Talks, lectures and events'}</h2>
   <p>{(f"{len(ACT['talks'])} registros de participación en congresos, seminarios y eventos en Colombia, Ecuador, España, Argentina, Brasil, Costa Rica, México y Marruecos." if es else f"{len(ACT['talks'])} records of participation in conferences, seminars and events in Colombia, Ecuador, Spain, Argentina, Brazil, Costa Rica, Mexico and Morocco.")}</p></div></div>
   {talks_block(lang)}
   <p class="note mt-1">{e(L['ui']['original_lang'])}</p>
 </div></section>
+{'' if es else f'<section class="section"><div class="wrap"><p class="notice">{GLOSSARY_EN}</p></div></section>'}
 <section class="section" aria-labelledby="areas-h"><div class="wrap grid-2">
-  <div><p class="eyebrow">CvLAC</p><h2 id="areas-h">{'Áreas de actuación' if es else 'Fields of activity'}</h2><ul class="partners">{"".join(f"<li>{e(x)}</li>" for x in PROFILE['cvlac']['areas'][lang])}</ul></div>
-  <div><p class="eyebrow">CvLAC</p><h2>{'Líneas de investigación registradas' if es else 'Registered research lines'}</h2><ul class="partners">{"".join(f"<li>{e(x)}</li>" for x in PROFILE['cvlac']['lines'][lang])}</ul>
+  <div><h2 id="areas-h">{'Áreas de actuación' if es else 'Fields of activity'}</h2><ul class="partners">{"".join(f"<li>{e(x)}</li>" for x in PROFILE['cvlac']['areas'][lang])}</ul></div>
+  <div><h2>{'Líneas de investigación registradas' if es else 'Registered research lines'}</h2><ul class="partners">{"".join(f"<li>{e(x)}</li>" for x in PROFILE['cvlac']['lines'][lang])}</ul>
   <p class="note mt-1">{'Grupo de investigación: GRIM UNIMAR (Universidad Mariana).' if es else 'Research group: GRIM UNIMAR (Universidad Mariana).'}</p></div>
 </div></section>
 <section class="section" aria-labelledby="col-h"><div class="wrap grid-2">
-  <div><p class="eyebrow">{'Redes' if es else 'Networks'}</p><h2 id="col-h">{'Colaboraciones' if es else 'Collaborations'}</h2><ul class="partners">{partners}</ul></div>
-  <div><p class="eyebrow">{'Verificación' if es else 'Verification'}</p><h2>{e(L['ui']['profiles'])}</h2>
+  <div><h2 id="col-h">{'Colaboraciones' if es else 'Collaborations'}</h2><ul class="partners">{partners}</ul></div>
+  <div><h2>{e(L['ui']['profiles'])}</h2>
   <p class="section-intro">{'Toda la producción citada en este sitio puede verificarse en los perfiles académicos y mediante sus DOI.' if es else 'All outputs cited on this site can be verified through scholarly profiles and their DOIs.'}</p>
   <ul class="profiles">{profiles}</ul></div>
 </div></section>
@@ -562,11 +625,8 @@ def page_leadership(lang):
 {cta_band(lang)}""")
 
 
-def page_projects(lang):
-    es = lang == "es"; L = I18N[lang]; u = L["ui"]
-    head = page_head(lang, "projects", L["pages"]["projects"]["title"],
-                     "Proyectos científicos, tecnológicos y académicos, descritos con el problema, el método, mi contribución y los resultados que pueden verificarse." if es else "Scientific, technological and academic projects, described by problem, method, my contribution and verifiable results.",
-                     L["nav"]["projects"])
+def projects_html(lang):
+    L = I18N[lang]; u = L["ui"]
     areas = list(dict.fromkeys(p["area"] for p in PROJECTS))
     chips = f'<button type="button" class="chip" data-area-chip="" aria-pressed="true">{e(u["filter_all"])}</button>' + "".join(
         f'<button type="button" class="chip" data-area-chip="{a}" aria-pressed="false">{e(L["areas"][a])}</button>' for a in areas)
@@ -581,19 +641,15 @@ def page_projects(lang):
   <dl><dt>{e(u['role'])}</dt><dd>{e(p['role'][lang])}</dd><dt>{e(u['partners'])}</dt><dd>{e(p['partners'])}</dd></dl></div>
   <div class="project-body"><h3>{e(c['title'])}</h3>{official}<dl>{rows}</dl></div>
 </article>""")
-    return layout(lang, "projects", f"""{head}
-<section class="section"><div class="wrap">
-  <div class="project-filter" id="project-filter" role="group" aria-label="{e(u['filter_topic'])}" hidden>{chips}<span id="proj-count" class="visually-hidden" aria-live="polite"></span></div>
-  <h2 class="visually-hidden">{e(L['pages']['projects']['title'])}</h2><div class="projects">{"".join(cards)}</div>
-</div></section>
-{cta_band(lang)}""")
+    return f"""<div class="project-filter" id="project-filter" role="group" aria-label="{e(u['filter_topic'])}" hidden>{chips}<span id="proj-count" class="visually-hidden" aria-live="polite"></span></div>
+  <div class="projects">{"".join(cards)}</div>"""
 
 
 def page_publications(lang):
     es = lang == "es"; L = I18N[lang]; u = L["ui"]; S = stats()
     head = page_head(lang, "publications", L["pages"]["publications"]["title"],
-                     (f"{S['journal']} artículos en revistas, {S['conference']} en congresos internacionales, {S['chapters']} capítulos, una patente y software registrado. Los títulos se conservan en su idioma original." if es else
-                      f"{S['journal']} journal articles, {S['conference']} international conference papers, {S['chapters']} chapters, a patent and registered software. Titles are kept in their original language."),
+                     (f"{S['journal']} artículos en revistas, {S['conference']} en congresos internacionales y {S['chapters']} capítulos. La producción técnica (patente, software y prototipos) se consulta en el filtro «Ámbito». Los títulos se conservan en su idioma original." if es else
+                      f"{S['journal']} journal articles, {S['conference']} international conference papers and {S['chapters']} chapters. Technical output (patent, software and prototypes) is under the “Scope” filter. Titles are kept in their original language."),
                      L["nav"]["publications"])
     years = sorted({p["year"] for p in PUBS}, reverse=True)
     types = [t for t in L["pub_types"] if any(p["type"] == t for p in PUBS)]
@@ -607,6 +663,7 @@ def page_publications(lang):
         groups.append(f'<section class="year-group" aria-labelledby="y{y}"><h2 id="y{y}">{y}</h2><ul class="pub-list">{items}</ul></section>')
     controls = f"""<div class="pub-controls" id="pub-controls" role="search" hidden>
   <div class="field"><label for="pub-q">{e(u['search'])}</label><input id="pub-q" type="search" autocomplete="off"></div>
+  <div class="field"><label for="pub-scope">{e(u['pub_scope'])}</label><select id="pub-scope"><option value="sci">{e(u['scope_sci'])} ({sum(1 for p in PUBS if p['type'] not in TECH_TYPES)})</option><option value="tech">{e(u['scope_tech'])} ({sum(1 for p in PUBS if p['type'] in TECH_TYPES)})</option><option value="">{e(u['filter_all'])} ({len(PUBS)})</option></select></div>
   <div class="field"><label for="pub-year">{e(u['filter_year'])}</label><select id="pub-year"><option value="">{e(u['filter_all'])}</option>{yopts}</select></div>
   <div class="field"><label for="pub-type">{e(u['filter_type'])}</label><select id="pub-type"><option value="">{e(u['filter_all'])}</option>{topts}</select></div>
   <fieldset class="topic-chips"><legend>{e(u['filter_topic'])}</legend>{chips}</fieldset>
@@ -639,13 +696,14 @@ def page_teaching(lang):
         rows = []
         for s in sorted([x for x in SUP["supervision"] if x["level"] == level], key=lambda x: -x["year"]):
             hon = f' · {e(u[s["honor"]])}' if s["honor"] else ""
-            rows.append(f'<li><span class="y">{s["year"]}</span><div>{e(s["title"])}<span class="m">{e(u[s["role"]])} · {e(s["institution"])}{hon}</span></div></li>')
+            ttl = (f'{e(s["title_en"])}<span class="m" lang="es">{e(s["title"])}</span>' if (not es and s.get("title_en")) else e(s["title"]))
+            rows.append(f'<li><span class="y">{s["year"]}</span><div>{ttl}<span class="m">{e(u[s["role"]])} · {e(s["institution"])}{hon}</span></div></li>')
         return "".join(rows)
     note = ("Por respeto a la privacidad de los estudiantes, se muestran títulos e instituciones sin nombres propios. Los títulos se conservan en su idioma original." if es else
-            "To respect students’ privacy, titles and institutions are shown without names. Titles are kept in their original language.")
+            "To respect students’ privacy, titles and institutions are shown without names. Master’s thesis titles are translated, with the original Spanish title below; other titles, talks and thesis committees are listed in their original language.")
     return layout(lang, "teaching", f"""{head}
 <section class="section" aria-labelledby="sup-h"><div class="wrap">
-  <div class="section-head"><div><p class="eyebrow">{'Formación de talento' if es else 'Talent development'}</p><h2 id="sup-h">{'Dirección de trabajos de grado y de máster' if es else 'Thesis supervision'}</h2></div></div>
+  <div class="section-head"><div><h2 id="sup-h">{'Dirección de trabajos de grado y de máster' if es else 'Thesis supervision'}</h2></div></div>
   <div class="stat-row">{st_html}</div>
   <details class="disclosure"><summary>{e(u['master'])} ({S['sup_master']})</summary><div class="inner"><ul class="thesis-list">{thesis_list('master')}</ul></div></details>
   <details class="disclosure"><summary>{e(u['undergrad'])} ({S['sup_ug']})</summary><div class="inner"><ul class="thesis-list">{thesis_list('undergrad')}</ul></div></details>
@@ -653,26 +711,23 @@ def page_teaching(lang):
   <p class="note mt-1">{e(note)}</p>
 </div></section>
 <section class="section" aria-labelledby="ev-h"><div class="wrap">
-  <div class="section-head"><div><p class="eyebrow">{'Servicio académico' if es else 'Academic service'}</p><h2 id="ev-h">{'Evaluación de proyectos, revistas y semilleros' if es else 'Evaluation of projects, journals and student research'}</h2></div></div>
+  <div class="section-head"><div><h2 id="ev-h">{'Evaluación de proyectos, revistas y semilleros' if es else 'Evaluation of projects, journals and student research'}</h2></div></div>
   <details class="disclosure" open><summary>{'Comités y actividades de evaluación' if es else 'Committees and evaluation activities'} ({len(ACT['evaluation'])})</summary><div class="inner"><ul class="thesis-list">{evaluation_list(lang)}</ul></div></details>
 </div></section>
 <section class="section" aria-labelledby="ap-h"><div class="wrap grid-2">
-  <div><p class="eyebrow">{'Docencia' if es else 'Teaching'}</p><h2 id="ap-h">{'Vinculaciones docentes' if es else 'Teaching appointments'}</h2><ul class="def-list">{appts}</ul></div>
-  <div><p class="eyebrow">{'Contenidos' if es else 'Content'}</p><h2>{'Autoría de contenidos académicos' if es else 'Academic content authoring'}</h2><ul class="def-list">{auth}</ul></div>
+  <div><h2 id="ap-h">{'Vinculaciones docentes' if es else 'Teaching appointments'}</h2><ul class="def-list">{appts}</ul></div>
+  <div><h2>{'Autoría de contenidos académicos' if es else 'Academic content authoring'}</h2><ul class="def-list">{auth}</ul></div>
 </div></section>
 <section class="section" aria-labelledby="co-h"><div class="wrap">
-  <p class="eyebrow">{'Asignaturas' if es else 'Courses'}</p><h2 id="co-h">{'Asignaturas impartidas' if es else 'Courses taught'}</h2>
+  <h2 id="co-h">{'Asignaturas impartidas' if es else 'Courses taught'}</h2>
   <ul class="course-list">{courses}</ul>
   <p class="mt-1">{e(PROFILE['teaching_extra'][lang])}</p>
 </div></section>
 {cta_band(lang)}""")
 
 
-def page_journey(lang):
-    es = lang == "es"; L = I18N[lang]
-    head = page_head(lang, "journey", L["pages"]["journey"]["title"],
-                     "Los hitos de formación, investigación, docencia y gestión que conectan la ingeniería con el liderazgo tecnológico." if es else "Milestones in education, research, teaching and management that connect engineering with technology leadership.",
-                     L["nav"]["journey"])
+def timeline_html(lang):
+    L = I18N[lang]
     items = []
     for t in sorted(TIMELINE, key=lambda x: (-int(x["start"][:4]), x.get("now") is not True)):
         c = t[lang]
@@ -684,9 +739,7 @@ def page_journey(lang):
             when = t["start"]
         txt = f"<p>{e(c['text'])}</p>" if c["text"] else ""
         items.append(f'<li class="tl{" now" if t.get("now") else ""}"><div class="when">{when}</div><div><span class="tag">{e(L["kinds"][t["kind"]])}</span><h3>{e(c["title"])}</h3><p class="org">{e(c["org"])}</p>{txt}</div></li>')
-    return layout(lang, "journey", f"""{head}
-<section class="section"><div class="wrap"><h2 class="visually-hidden">{'Hitos' if es else 'Milestones'}</h2><ol class="timeline">{"".join(items)}</ol></div></section>
-{cta_band(lang)}""")
+    return f'<ol class="timeline">{"".join(items)}</ol>'
 
 
 def page_collaborate(lang):
@@ -749,7 +802,7 @@ def page_cv(lang):
         if items:
             prod += f'<h3 class="cv-sub">{e(L["pub_types"][ty])} ({len(items)})</h3><ol class="cv-pubs">' + "".join(f"<li>{e(citation(p))}</li>" for p in items) + "</ol>"
     def thes(level):
-        return "<ol class=\"cv-pubs\">" + "".join(f'<li>{s["year"]}. {e(s["title"])}. {e(u[s["role"]])} · {e(s["institution"])}{" · " + e(u[s["honor"]]) if s["honor"] else ""}.</li>' for s in sorted([x for x in SUP["supervision"] if x["level"] == level], key=lambda x: -x["year"])) + "</ol>"
+        return "<ol class=\"cv-pubs\">" + "".join(f'<li>{s["year"]}. {e(s["title_en"]) + " [" + e(s["title"]) + "]" if (not es and s.get("title_en")) else e(s["title"])}. {e(u[s["role"]])} · {e(s["institution"])}{" · " + e(u[s["honor"]]) if s["honor"] else ""}.</li>' for s in sorted([x for x in SUP["supervision"] if x["level"] == level], key=lambda x: -x["year"])) + "</ol>"
     jury = "<ol class=\"cv-pubs\">" + "".join(f'<li>{s["year"]}. {e(s["title"])}. {e(u[s["level"]])} · {e(s["institution"])}.</li>' for s in sorted(SUP["jury"], key=lambda x: -x["year"])) + "</ol>"
     talks = ""
     for k in ("invited", "talk", "poster", "organization"):
@@ -758,6 +811,9 @@ def page_cv(lang):
     evals = "<ol class=\"cv-pubs\">" + "".join(f'<li>{(e(v["date"][:7]) + ". ") if v["date"] else ""}{e(v["kind"])}: {e(v["text"])}.</li>' for v in ACT["evaluation"]) + "</ol>"
     refs = "".join(f'<li><strong>{e(r["name"])}</strong> — {e(r["role"][lang])}, {e(r["org"])}</li>' for r in PROFILE["references"])
     contact_line = f'{PROFILE["email"]} · {PROFILE["site_url"].replace("https://", "")} · ORCID 0000-0002-4342-0238 · {PROFILE["location"][lang]}'
+    _pl = {x["id"]: x["url"] for x in PROFILE["profiles"] if x["url"]}
+    if _pl.get("scholar"): contact_line += " · Google Scholar: " + _pl["scholar"].replace("https://", "")
+    if _pl.get("linkedin"): contact_line += " · LinkedIn: " + _pl["linkedin"].replace("https://www.", "").rstrip("/")
     toc_items = [("edu", "Formación" if es else "Education"), ("pos", "Cargos" if es else "Positions"), ("exp", "Experiencia" if es else "Experience"),
                  ("proj", "Proyectos" if es else "Projects"), ("hon", "Distinciones" if es else "Honours"), ("prod", "Producción" if es else "Outputs"),
                  ("sup", "Trabajos dirigidos" if es else "Supervision"), ("talks", "Ponencias" if es else "Talks"), ("eval", "Evaluación" if es else "Review"), ("ref", "Referencias" if es else "References")]
@@ -786,14 +842,42 @@ def page_cv(lang):
   </div>
   {toc}
   <p class="print-only">{e(contact_line)}</p>
+  {'' if es else f'<p class="notice no-print">{GLOSSARY_EN}</p>'}
   {body}
 </div></section>""")
+
+
+GLOSSARY_EN = ("<strong>About Colombian research terms.</strong> MinCiencias is Colombia’s Ministry of Science, Technology and Innovation. "
+               "CvLAC is its national registry of researcher CVs. Senior Researcher (IS) is the highest regular category in its national researcher evaluation. "
+               "GRIM UNIMAR is the research group at Universidad Mariana where this work is registered.")
+
+
+def page_bio(lang):
+    es = lang == "es"; L = I18N[lang]; u = L["ui"]
+    other = "en" if es else "es"
+    head = page_head(lang, "bio", L["pages"]["bio"]["title"],
+                     "Textos oficiales para presentaciones, programas de eventos, convocatorias y prensa. Pueden usarse sin pedir autorización." if es else
+                     "Official texts for introductions, event programmes, calls and media. They may be used without asking for permission.")
+    blocks = []
+    for k in ("50", "100", "250"):
+        for lg in (lang, other):
+            txt = PROFILE["bios"][lg][k]
+            n = len(txt.split())
+            paras = "".join(f"<p>{e(p)}</p>" for p in txt.split("\n\n"))
+            lname = ("Español" if lg == "es" else "English")
+            blocks.append(f'''<article class="bio-card" lang="{lg}"><div class="bio-meta"><h2>{n} {e(u["words"])} · {lname}</h2>
+<button type="button" class="copy-cite js-only" data-cite="{e(txt)}">{e(u["copy"])}<span class="visually-hidden">: {n} {e(u["words"])}, {lname}</span></button></div>{paras}</article>''')
+    photo = f'''<div class="bio-photo"><img src="/assets/img/dagoberto-mayorca-800.jpg" width="800" height="1000" alt="{e(PROFILE['name'])}" loading="lazy">
+<p><a class="btn btn-line" href="/assets/img/dagoberto-mayorca-800.jpg" download>{e(u["download_photo"])}</a></p>
+<p class="note">{'Uso libre con el crédito «Dagoberto Mayorca Torres».' if es else 'Free to use with the credit “Dagoberto Mayorca Torres”.'}</p></div>'''
+    return layout(lang, "bio", f"""{head}
+<section class="section"><div class="wrap layout-aside"><div class="bios">{"".join(blocks)}</div>{photo}</div></section>""")
 
 
 def page_404(lang):
     es = lang == "es"; L = I18N[lang]
     body = f"""<section class="section notfound"><div class="wrap narrow">
-<p class="eyebrow">404</p><h1>{e(L['pages']['404']['title'])}</h1>
+<h1>{e(L['pages']['404']['title'])}</h1>
 <p>{'La dirección puede haber cambiado con la renovación del sitio. Estas son las secciones principales:' if es else 'The address may have changed when the site was redesigned. These are the main sections:'}</p>
 <ul>{"".join(f'<li><a href="{url(k, lang)}">{e(L["nav"][k])}</a></li>' for k in ROUTES)}</ul>
 <p lang="{'en' if es else 'es'}"><a href="{url('home', 'en' if es else 'es')}">{'English version' if es else 'Versión en español'}</a></p>
@@ -808,10 +892,65 @@ def redirect_page(target, lang="en"):
 </head><body><p>This page has moved: <a href="{target}">{t}</a></p></body></html>"""
 
 
+def fmt_date(d, lang):
+    y, m, dd = (int(x) for x in d.split("-"))
+    es_m = ["enero","febrero","marzo","abril","mayo","junio","julio","agosto","septiembre","octubre","noviembre","diciembre"]
+    en_m = ["January","February","March","April","May","June","July","August","September","October","November","December"]
+    return f"{dd} de {es_m[m-1]} de {y}" if lang == "es" else f"{dd} {en_m[m-1]} {y}"
+
+
+def page_notes(lang):
+    es = lang == "es"; L = I18N[lang]
+    head = page_head(lang, "notes", L["pages"]["notes"]["title"],
+                     "Textos breves sobre inteligencia artificial aplicada a la salud, problemas inversos y gestión de tecnología en la universidad." if es else
+                     "Short pieces on artificial intelligence for health, inverse problems and technology management in universities.")
+    mine = [n for n in NOTES if n["lang"] == lang]
+    others = [n for n in NOTES if n["lang"] != lang]
+    def item(n):
+        flag = ' <span class="tag">BORRADOR</span>' if n["status"] == "borrador" else ""
+        return (f'<li class="note-item" lang="{n["lang"]}"><p class="note-date"><time datetime="{n["date"]}">{fmt_date(n["date"], n["lang"])}</time></p>'
+                f'<h2><a href="{note_url(n)}">{e(n["title"])}</a>{flag}</h2><p>{e(n["description"])}</p></li>')
+    body = ""
+    if mine: body += f'<ul class="note-list">{"".join(item(n) for n in mine)}</ul>'
+    if others:
+        body += (f'<h2 class="note-other">{"En inglés" if es else "In Spanish"}</h2>' if mine else
+                 f'<p>{"Por ahora las notas están disponibles en inglés:" if es else "For now, the notes are available in Spanish:"}</p>')
+        body += f'<ul class="note-list">{"".join(item(n) for n in others)}</ul>'
+    return layout(lang, "notes", f"""{head}
+<section class="section"><div class="wrap narrow">{body}</div></section>""")
+
+
+def page_note(n):
+    lang = n["lang"]; es = lang == "es"; L = I18N[lang]; other = "en" if es else "es"
+    tr = next((t for t in NOTES if t["slug"] == n.get("translation") and t["lang"] == other), None)
+    path = note_url(n)
+    draft = ('<p class="notice">Borrador: esta página solo se ve en la vista previa local y no se publica.</p>' if n["status"] == "borrador" else "")
+    tr_link = (f'<p class="note-tr" lang="{other}"><a href="{note_url(tr)}" hreflang="{other}">{"Read in English" if es else "Leer en español"}</a></p>' if tr else "")
+    crumbs = (f'<nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="{url("home", lang)}">{e(L["nav"]["home"])}</a></li>'
+              f'<li><a href="{url("notes", lang)}">{e(L["nav"]["notes"])}</a></li><li aria-current="page">{e(n["title"])}</li></ol></nav>')
+    article_ld = {"@type": "BlogPosting", "@id": abs_url(path) + "#article", "headline": n["title"], "description": n["description"],
+                  "datePublished": n["date"], "dateModified": n.get("updated", n["date"]), "inLanguage": lang,
+                  "author": {"@id": SITE + "/#person"}, "publisher": {"@id": SITE + "/#person"},
+                  "mainEntityOfPage": abs_url(path), "image": SITE + f"/assets/img/og-{lang}.jpg"}
+    body = f"""<article class="note">
+<header class="page-head band"><div class="wrap narrow">{crumbs}
+<h1>{e(n["title"])}</h1>
+<p class="note-byline">{e(PROFILE["name"])} · <time datetime="{n["date"]}">{fmt_date(n["date"], lang)}</time></p>{tr_link}{draft}
+</div></header>
+<div class="section"><div class="wrap narrow prose">{md_to_html(n["body"])}
+<p class="note-back"><a href="{url("notes", lang)}">{"← Todas las notas" if es else "← All notes"}</a></p></div></div>
+</article>"""
+    return layout(lang, "note", body, title=n["title"], description=n["description"], path=path,
+                  alt_path=note_url(tr) if tr else url("notes", other), ld_extra=[article_ld], translated=bool(tr),
+                  robots="noindex,follow" if n["status"] == "borrador" else "index,follow")
+
+
 # --------------------------------------------------------------------------- build
 PAGES = {"home": page_home, "about": page_about, "research": page_research, "leadership": page_leadership,
-         "projects": page_projects, "publications": page_publications, "teaching": page_teaching,
-         "journey": page_journey, "collaborate": page_collaborate, "cv": page_cv}
+         "publications": page_publications, "teaching": page_teaching,
+         "collaborate": page_collaborate, "cv": page_cv, "bio": page_bio}
+if "notes" in ROUTES:
+    PAGES["notes"] = page_notes
 
 
 WRITTEN: set = set()
@@ -848,12 +987,15 @@ def build(publish=False):
         if OUT.exists(): shutil.rmtree(OUT)
         OUT.mkdir(parents=True)
         old = []
+    validate()
     copy_static()
     VER = asset_version()
     write("/assets/img/dipole-field.svg", dipole_field_svg())
     for lang in LANGS:
         for key, fn in PAGES.items():
             write(url(key, lang), fn(lang))
+    for n in NOTES:
+        write(note_url(n), page_note(n))
     write("/404.html", page_404("es"))
     write("/en/404.html", page_404("en"))
     for old_url, new in I18N["legacy_redirects"].items():
@@ -865,6 +1007,9 @@ def build(publish=False):
             alts += f'<xhtml:link rel="alternate" hreflang="x-default" href="{abs_url(url(key, "en"))}"/>'
             pr = "1.0" if key == "home" else "0.8"
             urls.append(f"<url><loc>{abs_url(url(key, lang))}</loc><lastmod>{BUILD_DATE}</lastmod><priority>{pr}</priority>{alts}</url>")
+    for n in NOTES:
+        if n["status"] == "publicado":
+            urls.append(f"<url><loc>{abs_url(note_url(n))}</loc><lastmod>{n.get('updated', n['date'])}</lastmod><priority>0.6</priority></url>")
     write("/sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">' + "".join(urls) + "</urlset>\n")
     write("/robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n")
     write("/CNAME", SITE.replace("https://", "") + "\n")

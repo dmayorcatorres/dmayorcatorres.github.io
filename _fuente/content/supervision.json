@@ -6,7 +6,8 @@
    "role": "director",
    "level": "master",
    "institution": "Universidad Internacional de La Rioja, Máster Universitario en Ingeniería Matemática y Computación, España",
-   "honor": null
+   "honor": null,
+   "title_en": "Sparse-view tomographic reconstruction using a sinusoidal representation informed by the Radon operator"
   },
   {
    "year": 2026,
@@ -14,7 +15,8 @@
    "role": "director",
    "level": "master",
    "institution": "Universidad Internacional de La Rioja, Máster Universitario en Ingeniería Matemática y Computación, España",
-   "honor": null
+   "honor": null,
+   "title_en": "Shock absorber diagnosis system using deep learning on an edge computing platform"
   },
   {
    "year": 2026,
@@ -22,7 +24,8 @@
    "role": "director",
    "level": "master",
    "institution": "Universidad Internacional de La Rioja, Escuela Superior de Ingeniería y Tecnología, España",
-   "honor": null
+   "honor": null,
+   "title_en": "Computational simulation of the Wilberforce pendulum: a comparative study of traditional numerical methods, PINNs and Q-PINNs"
   },
   {
    "year": 2026,
@@ -30,7 +33,8 @@
    "role": "director",
    "level": "master",
    "institution": "Universidad Internacional de La Rioja, Escuela Superior de Ingeniería y Tecnología, España",
-   "honor": null
+   "honor": null,
+   "title_en": "AI-assisted decision-making for medicine import authorization in a health regulatory agency"
   },
   {
    "year": 2026,
@@ -38,7 +42,8 @@
    "role": "director",
    "level": "master",
    "institution": "Universidad Mariana, Maestría en Pedagogía, Colombia",
-   "honor": null
+   "honor": null,
+   "title_en": "A STEAM approach to solving systems of linear equations with ninth-grade mathematics students"
   },
   {
    "year": 2024,
@@ -46,7 +51,8 @@
    "role": "director",
    "level": "master",
    "institution": "Universidad Internacional de La Rioja, Máster Universitario en Ingeniería Matemática y Computación, España",
-   "honor": null
+   "honor": null,
+   "title_en": "Selecting an ideal starting eleven and suitable penalty takers in football"
   },
   {
    "year": 2024,
@@ -54,7 +60,8 @@
    "role": "director",
    "level": "master",
    "institution": "Universidad Internacional de La Rioja, Máster Universitario en Ingeniería Matemática y Computación, España",
-   "honor": null
+   "honor": null,
+   "title_en": "Effects of linear vibrations as a function of aircraft wing aspect ratio"
   },
   {
    "year": 2024,
@@ -62,7 +69,8 @@
    "role": "director",
    "level": "master",
    "institution": "Universidad Internacional de La Rioja, Máster Universitario en Inteligencia Artificial, España",
-   "honor": null
+   "honor": null,
+   "title_en": "Development of a predictive system for early response to cybersecurity incidents"
   },
   {
    "year": 2024,
@@ -70,7 +78,8 @@
    "role": "director",
    "level": "master",
    "institution": "Universidad Internacional de La Rioja, Máster Universitario en Inteligencia Artificial, España",
-   "honor": null
+   "honor": null,
+   "title_en": "Detection of sensitive visual information on social media: a comparative study of convolutional models"
   },
   {
    "year": 2024,
@@ -78,7 +87,8 @@
    "role": "director",
    "level": "master",
    "institution": "Universidad Internacional de La Rioja, Máster Universitario en Inteligencia Artificial, España",
-   "honor": null
+   "honor": null,
+   "title_en": "Development and implementation of a machine learning model to classify underwater sounds in shrimp ponds recorded with a hydrophone"
   },
   {
    "year": 2024,
@@ -86,7 +96,8 @@
    "role": "director",
    "level": "master",
    "institution": "Universidad Internacional de La Rioja, Máster Universitario en Inteligencia Artificial, España",
-   "honor": null
+   "honor": null,
+   "title_en": "Comparison of glioma segmentation models in magnetic resonance images"
   },
   {
    "year": 2024,
@@ -94,7 +105,8 @@
    "role": "director",
    "level": "master",
    "institution": "Universidad Internacional de La Rioja, Máster Universitario en Inteligencia Artificial, España",
-   "honor": null
+   "honor": null,
+   "title_en": "Development of a sports analysis system based on artificial intelligence and computer vision"
   },
   {
    "year": 2023,
@@ -102,7 +114,8 @@
    "role": "director",
    "level": "master",
    "institution": "Universidad Icesi, Maestría en Ciencia de Datos, Cali, Colombia",
-   "honor": null
+   "honor": null,
+   "title_en": "Analysis and forecasting of customer churn in EMCALI telecommunications services using predictive risk models"
   },
   {
    "year": 2022,
@@ -110,7 +123,8 @@
    "role": "codirector",
    "level": "master",
    "institution": "Universidad Internacional de La Rioja, Máster Universitario en Inteligencia Artificial, España",
-   "honor": null
+   "honor": null,
+   "title_en": "Integration of convolutional and recurrent neural network architectures for the inverse electrocardiography problem"
   },
   {
    "year": 2022,
@@ -118,7 +132,8 @@
    "role": "codirector",
    "level": "master",
    "institution": "Universidad Internacional de La Rioja, Máster Universitario en Inteligencia Artificial, Colombia",
-   "honor": null
+   "honor": null,
+   "title_en": "Image super-resolution using fuzzy convolutional neural networks optimized with an evolutionary strategy"
   },
   {
    "year": 2022,
@@ -126,7 +141,8 @@
    "role": "codirector",
    "level": "master",
    "institution": "Universidad Internacional de La Rioja, Máster Universitario en Inteligencia Artificial, Colombia",
-   "honor": null
+   "honor": null,
+   "title_en": "Comparative study of deep learning techniques for the dermatological diagnosis of pigmented lesions"
   },
   {
    "year": 2022,
@@ -134,7 +150,8 @@
    "role": "codirector",
    "level": "master",
    "institution": "Universidad Internacional de La Rioja, Máster Universitario en Inteligencia Artificial, Colombia",
-   "honor": null
+   "honor": null,
+   "title_en": "A case study of data augmentation with deep neural networks: construction typologies for real estate"
   },
   {
    "year": 2022,
@@ -142,7 +159,8 @@
    "role": "codirector",
    "level": "master",
    "institution": "Universidad Internacional de La Rioja, Máster Universitario en Inteligencia Artificial, Colombia",
-   "honor": null
+   "honor": null,
+   "title_en": "Comparison of machine learning and deep learning techniques for air quality prediction"
   },
   {
    "year": 2025,

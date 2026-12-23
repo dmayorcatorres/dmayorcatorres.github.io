@@ -20,6 +20,7 @@ python3 _fuente/tools/check_site.py .      # chequeo de calidad
 4. [Mantenimiento y actualización](docs/04-mantenimiento.md) ← **empiece aquí antes de publicar**
 5. [Informe de pruebas](docs/05-informe-pruebas.md)
 6. [Auditoría de cobertura: hoja de vida y CvLAC](docs/06-auditoria-cobertura.md)
+7. [Guía rápida de edición de contenidos](docs/07-guia-de-edicion.md): ejemplos para copiar
 
 ## Licencias
 

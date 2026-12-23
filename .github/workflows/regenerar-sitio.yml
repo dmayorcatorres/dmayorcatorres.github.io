@@ -5,6 +5,11 @@ name: Regenerar sitio
 
 on:
   workflow_dispatch:
+    inputs:
+      imagenes_y_pdf:
+        description: "Regenerar también la foto, las imágenes para redes y la hoja de vida en PDF (tarda unos 3 minutos). Para cambiar la foto, suba antes el archivo como _fuente/foto-nueva.jpg"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -18,6 +23,25 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Preparar herramientas de imagen y PDF
+        if: ${{ inputs.imagenes_y_pdf }}
+        run: |
+          pip install pillow playwright
+          python3 -m playwright install --with-deps chromium
+      - name: Regenerar foto, imágenes para redes y PDF
+        if: ${{ inputs.imagenes_y_pdf }}
+        working-directory: _fuente
+        run: |
+          if [ -f foto-nueva.jpg ]; then
+            python3 tools/make_images.py foto-nueva.jpg
+            git rm -q --cached foto-nueva.jpg 2>/dev/null || true
+            rm -f foto-nueva.jpg
+          else
+            python3 tools/make_images.py
+          fi
+          python3 tools/build.py
+          python3 tools/make_pdfs.py
+          rm -rf _site
       - name: Generar el sitio en la raíz
         run: python3 _fuente/tools/build.py --publish
       - name: Verificar calidad (enlaces, SEO, datos sensibles)

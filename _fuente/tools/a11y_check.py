@@ -27,7 +27,8 @@ def main():
     srv = http.server.ThreadingHTTPServer(("127.0.0.1", 0), functools.partial(handler, directory=str(SITE)))
     threading.Thread(target=srv.serve_forever, daemon=True).start()
     base = f"http://127.0.0.1:{srv.server_port}"
-    pages = sorted("/" + str(p.relative_to(SITE)).replace("index.html", "") for p in SITE.rglob("index.html"))
+    pages = sorted("/" + str(p.relative_to(SITE)).replace("index.html", "") for p in SITE.rglob("index.html")
+                   if 'http-equiv="refresh"' not in p.read_text(encoding="utf-8"))  # skip redirect stubs
     report, total = [], 0
     with sync_playwright() as pw:
         b = pw.chromium.launch()
